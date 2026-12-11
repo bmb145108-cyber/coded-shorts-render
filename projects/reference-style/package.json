@@ -1,0 +1,1 @@
+{"name":"reference-style","version":"1.0.0","private":true,"scripts":{"studio":"remotion studio src/index.ts","render":"remotion render src/index.ts RefTest ../../output/ref-test.mp4 --codec=h264","still":"remotion still src/index.ts RefTest ../../output/ref-test.png --frame=90"}}
