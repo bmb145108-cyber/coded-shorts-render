@@ -41,6 +41,7 @@ jobs:
             mkdir -p "projects/reference-style/public/$(dirname "$rel")"
             base64 -d "$f" > "projects/reference-style/public/$rel"
           done
+          mkdir -p projects/starter-short/public
           base64 -d assets-b64/panama-voice.mp3.b64 > projects/starter-short/public/panama-voice.mp3
           base64 -d assets-b64/panama-music-sfx.mp3.b64 > projects/starter-short/public/panama-music-sfx.mp3
 
@@ -99,6 +100,7 @@ jobs:
             mkdir -p "projects/reference-style/public/$(dirname "$rel")"
             base64 -d "$f" > "projects/reference-style/public/$rel"
           done
+          mkdir -p projects/starter-short/public
           base64 -d assets-b64/panama-voice.mp3.b64 > projects/starter-short/public/panama-voice.mp3
           base64 -d assets-b64/panama-music-sfx.mp3.b64 > projects/starter-short/public/panama-music-sfx.mp3
 
