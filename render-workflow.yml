@@ -118,13 +118,35 @@ jobs:
           path: output/chunks
           merge-multiple: true
 
+      # ubuntu-latest par ffmpeg hamesha maujood nahi hota
+      # (run 48759591639 concat exit 127 = command not found); apt retry ke saath install.
+      - name: Install ffmpeg
+        run: |
+          if command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null; then
+            ffmpeg -version | head -1
+            exit 0
+          fi
+          for attempt in 1 2 3; do
+            if sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; then
+              break
+            fi
+            echo "apt attempt $attempt failed, retrying..."
+            [ "$attempt" = "3" ] && exit 100
+            sleep $((attempt * 15))
+          done
+          ffmpeg -version | head -1
+          ffprobe -version | head -1
+
       - name: Verify 10 chunks
         run: |
           ls -la output/chunks
+          rm -f /tmp/list.txt
           for i in 0 1 2 3 4 5 6 7 8 9; do
             test -s "output/chunks/chunk-$i.mp4" || { echo "chunk-$i missing"; exit 1; }
-            echo "file 'output/chunks/chunk-$i.mp4'" >> /tmp/list.txt
+            # concat list /tmp mein hai, is liye absolute path lazmi hai
+            echo "file '$PWD/output/chunks/chunk-$i.mp4'" >> /tmp/list.txt
           done
+          cat /tmp/list.txt
 
       # Tez quality: 540x960 render -> lanczos upscale 1080x1920 + halki sharpen
       # Voice/music mix -14 LUFS (local render-panama-fast.sh wali chain)
@@ -133,7 +155,7 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i /tmp/list.txt -c copy output/raw.mp4
           ffmpeg -y -v error -i output/raw.mp4 \
             -i "${{ inputs.voice }}" -i "${{ inputs.music }}" \
-            -filter_complex "[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:0.5:5:5:0.0,fps=30,format=yuv420p[v];[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,acompressor=threshold=-20dB:ratio=3:attack=5:release=150,volume=9dB,alimiter=limit=0.75:level=false,apad=whole_dur=62[vo];[2:a]atrim=0:62,volume=-9dB,afade=t=out:st=60.5:d=1.5[m];[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.8:level=false,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+            -filter_complex "[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:0.5:5:5:0.0,fps=30,format=yuv420p[v];[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,acompressor=threshold=-20dB:ratio=3:attack=5:release=150,volume=9dB,alimiter=limit=0.75:level=false,apad=whole_dur=62[vo];[2:a]atrim=0:62,volume=-19dB,afade=t=out:st=60.5:d=1.5[m];[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.8:level=false,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
             -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 18 \
             -c:a aac -b:a 192k -ar 48000 -movflags +faststart output/final.mp4
           ffprobe -v error -show_entries format=duration,size \
