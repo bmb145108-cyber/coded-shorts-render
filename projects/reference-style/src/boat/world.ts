@@ -338,12 +338,12 @@ export class World {
     R.add(this.car);
     // floating labels (58 FT cross-section, capacity)
     const mkLabel = (tex: THREE.Texture) => {
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(11, 5.5),
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(6.2, 3.1),
         new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
       m.layers.set(NOINK); R.add(m); return m;
     };
     this.label58 = mkLabel(labelTex("boat58", "58 FT"));
-    this.label58.position.set(13, 10.5, 6);
+    this.label58.position.set(0, 15, -4);
     this.labelCap = mkLabel(labelTex("boatCap", "100 FT", "100 TONS"));
     this.labelCap.visible = false;
     // diagram dioramas
@@ -558,7 +558,7 @@ export class World {
     this.label58.lookAt(cam.position);
     this.labelCap.visible = id === 18;
     if (this.labelCap.visible) {
-      this.labelCap.position.set(13, st.boatY + 7, st.boatZ);
+      this.labelCap.position.set(0, st.boatY + 8.5, st.boatZ);
       this.labelCap.lookAt(cam.position);
     }
     // ---- cast + effects (panama placement loop) ----

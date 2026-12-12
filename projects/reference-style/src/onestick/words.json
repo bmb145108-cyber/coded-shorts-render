@@ -1,0 +1,940 @@
+{
+  "words": [
+    {
+      "word": "No",
+      "start": 0.08,
+      "end": 0.64,
+      "probability": 0.337
+    },
+    {
+      "word": "stick,",
+      "start": 0.64,
+      "end": 1.0,
+      "probability": 0.926
+    },
+    {
+      "word": "no",
+      "start": 1.2,
+      "end": 1.32,
+      "probability": 0.995
+    },
+    {
+      "word": "train.",
+      "start": 1.32,
+      "end": 1.74,
+      "probability": 0.997
+    },
+    {
+      "word": "That",
+      "start": 2.3,
+      "end": 2.38,
+      "probability": 0.991
+    },
+    {
+      "word": "was",
+      "start": 2.38,
+      "end": 2.52,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 2.52,
+      "end": 2.7,
+      "probability": 0.995
+    },
+    {
+      "word": "whole",
+      "start": 2.7,
+      "end": 2.96,
+      "probability": 0.986
+    },
+    {
+      "word": "safety",
+      "start": 2.96,
+      "end": 3.32,
+      "probability": 0.993
+    },
+    {
+      "word": "system.",
+      "start": 3.32,
+      "end": 3.86,
+      "probability": 0.998
+    },
+    {
+      "word": "On",
+      "start": 4.36,
+      "end": 4.44,
+      "probability": 0.989
+    },
+    {
+      "word": "a",
+      "start": 4.44,
+      "end": 4.58,
+      "probability": 0.997
+    },
+    {
+      "word": "single",
+      "start": 4.58,
+      "end": 4.84,
+      "probability": 0.999
+    },
+    {
+      "word": "track,",
+      "start": 4.84,
+      "end": 5.26,
+      "probability": 0.987
+    },
+    {
+      "word": "two",
+      "start": 5.46,
+      "end": 5.58,
+      "probability": 0.977
+    },
+    {
+      "word": "trains",
+      "start": 5.58,
+      "end": 6.02,
+      "probability": 0.994
+    },
+    {
+      "word": "used",
+      "start": 6.02,
+      "end": 6.32,
+      "probability": 0.388
+    },
+    {
+      "word": "the",
+      "start": 6.32,
+      "end": 6.54,
+      "probability": 0.999
+    },
+    {
+      "word": "same",
+      "start": 6.54,
+      "end": 6.8,
+      "probability": 0.999
+    },
+    {
+      "word": "rails",
+      "start": 6.8,
+      "end": 7.18,
+      "probability": 0.997
+    },
+    {
+      "word": "in",
+      "start": 7.18,
+      "end": 7.42,
+      "probability": 0.994
+    },
+    {
+      "word": "opposite",
+      "start": 7.42,
+      "end": 7.74,
+      "probability": 0.997
+    },
+    {
+      "word": "directions.",
+      "start": 7.74,
+      "end": 8.42,
+      "probability": 0.994
+    },
+    {
+      "word": "One",
+      "start": 8.98,
+      "end": 9.16,
+      "probability": 0.994
+    },
+    {
+      "word": "mistake",
+      "start": 9.16,
+      "end": 9.58,
+      "probability": 0.988
+    },
+    {
+      "word": "and",
+      "start": 9.58,
+      "end": 9.82,
+      "probability": 0.626
+    },
+    {
+      "word": "they",
+      "start": 9.82,
+      "end": 9.94,
+      "probability": 0.994
+    },
+    {
+      "word": "meet",
+      "start": 9.94,
+      "end": 10.14,
+      "probability": 0.956
+    },
+    {
+      "word": "head-on",
+      "start": 10.14,
+      "end": 10.56,
+      "probability": 0.99
+    },
+    {
+      "word": "at",
+      "start": 10.56,
+      "end": 10.74,
+      "probability": 0.993
+    },
+    {
+      "word": "full",
+      "start": 10.74,
+      "end": 10.94,
+      "probability": 0.999
+    },
+    {
+      "word": "speed.",
+      "start": 10.94,
+      "end": 11.4,
+      "probability": 0.977
+    },
+    {
+      "word": "So",
+      "start": 12.12,
+      "end": 12.24,
+      "probability": 0.992
+    },
+    {
+      "word": "engineers",
+      "start": 12.24,
+      "end": 12.66,
+      "probability": 0.785
+    },
+    {
+      "word": "made",
+      "start": 12.66,
+      "end": 13.04,
+      "probability": 0.998
+    },
+    {
+      "word": "one",
+      "start": 13.04,
+      "end": 13.28,
+      "probability": 0.995
+    },
+    {
+      "word": "wooden",
+      "start": 13.28,
+      "end": 13.58,
+      "probability": 0.996
+    },
+    {
+      "word": "staff",
+      "start": 13.58,
+      "end": 13.92,
+      "probability": 0.994
+    },
+    {
+      "word": "for",
+      "start": 13.92,
+      "end": 14.12,
+      "probability": 0.997
+    },
+    {
+      "word": "each",
+      "start": 14.12,
+      "end": 14.3,
+      "probability": 0.999
+    },
+    {
+      "word": "section",
+      "start": 14.3,
+      "end": 14.7,
+      "probability": 0.998
+    },
+    {
+      "word": "of",
+      "start": 14.7,
+      "end": 14.86,
+      "probability": 0.999
+    },
+    {
+      "word": "line",
+      "start": 14.86,
+      "end": 15.14,
+      "probability": 0.991
+    },
+    {
+      "word": "with",
+      "start": 15.14,
+      "end": 15.34,
+      "probability": 0.899
+    },
+    {
+      "word": "a",
+      "start": 15.34,
+      "end": 15.48,
+      "probability": 0.994
+    },
+    {
+      "word": "brass",
+      "start": 15.48,
+      "end": 15.74,
+      "probability": 0.999
+    },
+    {
+      "word": "plate",
+      "start": 15.74,
+      "end": 16.1,
+      "probability": 0.997
+    },
+    {
+      "word": "naming",
+      "start": 16.1,
+      "end": 16.4,
+      "probability": 0.962
+    },
+    {
+      "word": "both",
+      "start": 16.4,
+      "end": 16.72,
+      "probability": 0.999
+    },
+    {
+      "word": "stations.",
+      "start": 16.72,
+      "end": 17.26,
+      "probability": 0.999
+    },
+    {
+      "word": "Only",
+      "start": 17.94,
+      "end": 18.18,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 18.18,
+      "end": 18.38,
+      "probability": 0.999
+    },
+    {
+      "word": "driver",
+      "start": 18.38,
+      "end": 18.68,
+      "probability": 0.999
+    },
+    {
+      "word": "holding",
+      "start": 18.68,
+      "end": 19.1,
+      "probability": 0.998
+    },
+    {
+      "word": "that",
+      "start": 19.1,
+      "end": 19.38,
+      "probability": 0.997
+    },
+    {
+      "word": "staff",
+      "start": 19.38,
+      "end": 19.76,
+      "probability": 0.997
+    },
+    {
+      "word": "could",
+      "start": 19.76,
+      "end": 19.96,
+      "probability": 0.999
+    },
+    {
+      "word": "enter.",
+      "start": 19.96,
+      "end": 20.38,
+      "probability": 0.999
+    },
+    {
+      "word": "The",
+      "start": 20.94,
+      "end": 21.06,
+      "probability": 0.997
+    },
+    {
+      "word": "other",
+      "start": 21.06,
+      "end": 21.28,
+      "probability": 1.0
+    },
+    {
+      "word": "train",
+      "start": 21.28,
+      "end": 21.6,
+      "probability": 0.998
+    },
+    {
+      "word": "waited",
+      "start": 21.6,
+      "end": 22.06,
+      "probability": 0.991
+    },
+    {
+      "word": "no",
+      "start": 22.06,
+      "end": 22.38,
+      "probability": 0.587
+    },
+    {
+      "word": "matter",
+      "start": 22.38,
+      "end": 22.66,
+      "probability": 1.0
+    },
+    {
+      "word": "how",
+      "start": 22.66,
+      "end": 22.92,
+      "probability": 0.998
+    },
+    {
+      "word": "late",
+      "start": 22.92,
+      "end": 23.16,
+      "probability": 0.999
+    },
+    {
+      "word": "it",
+      "start": 23.16,
+      "end": 23.3,
+      "probability": 0.997
+    },
+    {
+      "word": "was.",
+      "start": 23.3,
+      "end": 23.66,
+      "probability": 1.0
+    },
+    {
+      "word": "When",
+      "start": 24.16,
+      "end": 24.32,
+      "probability": 0.998
+    },
+    {
+      "word": "he",
+      "start": 24.32,
+      "end": 24.44,
+      "probability": 0.998
+    },
+    {
+      "word": "arrived,",
+      "start": 24.44,
+      "end": 24.9,
+      "probability": 0.999
+    },
+    {
+      "word": "he",
+      "start": 25.06,
+      "end": 25.22,
+      "probability": 0.999
+    },
+    {
+      "word": "handed",
+      "start": 25.22,
+      "end": 25.5,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 25.5,
+      "end": 25.7,
+      "probability": 0.999
+    },
+    {
+      "word": "staff",
+      "start": 25.7,
+      "end": 25.98,
+      "probability": 0.999
+    },
+    {
+      "word": "over",
+      "start": 25.98,
+      "end": 26.36,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 26.36,
+      "end": 26.62,
+      "probability": 0.548
+    },
+    {
+      "word": "only",
+      "start": 26.62,
+      "end": 26.9,
+      "probability": 0.992
+    },
+    {
+      "word": "then",
+      "start": 26.9,
+      "end": 27.12,
+      "probability": 0.994
+    },
+    {
+      "word": "could",
+      "start": 27.12,
+      "end": 27.3,
+      "probability": 0.992
+    },
+    {
+      "word": "the",
+      "start": 27.3,
+      "end": 27.44,
+      "probability": 0.999
+    },
+    {
+      "word": "next",
+      "start": 27.44,
+      "end": 27.66,
+      "probability": 0.999
+    },
+    {
+      "word": "train",
+      "start": 27.66,
+      "end": 27.96,
+      "probability": 0.999
+    },
+    {
+      "word": "go.",
+      "start": 27.96,
+      "end": 28.3,
+      "probability": 0.999
+    },
+    {
+      "word": "One",
+      "start": 28.3,
+      "end": 29.04,
+      "probability": 0.316
+    },
+    {
+      "word": "stick",
+      "start": 29.04,
+      "end": 29.36,
+      "probability": 0.994
+    },
+    {
+      "word": "meant",
+      "start": 29.36,
+      "end": 29.6,
+      "probability": 0.987
+    },
+    {
+      "word": "one",
+      "start": 29.6,
+      "end": 29.86,
+      "probability": 0.988
+    },
+    {
+      "word": "train.",
+      "start": 29.86,
+      "end": 30.3,
+      "probability": 0.989
+    },
+    {
+      "word": "Physics",
+      "start": 31.58,
+      "end": 31.68,
+      "probability": 0.941
+    },
+    {
+      "word": "did",
+      "start": 31.68,
+      "end": 31.98,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 31.98,
+      "end": 32.16,
+      "probability": 0.999
+    },
+    {
+      "word": "rest",
+      "start": 32.16,
+      "end": 32.44,
+      "probability": 0.996
+    },
+    {
+      "word": "because",
+      "start": 32.44,
+      "end": 32.8,
+      "probability": 0.875
+    },
+    {
+      "word": "the",
+      "start": 32.8,
+      "end": 33.0,
+      "probability": 0.997
+    },
+    {
+      "word": "stick",
+      "start": 33.0,
+      "end": 33.26,
+      "probability": 0.999
+    },
+    {
+      "word": "could",
+      "start": 33.26,
+      "end": 33.42,
+      "probability": 0.997
+    },
+    {
+      "word": "not",
+      "start": 33.42,
+      "end": 33.62,
+      "probability": 0.998
+    },
+    {
+      "word": "be",
+      "start": 33.62,
+      "end": 33.82,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 33.82,
+      "end": 33.96,
+      "probability": 0.998
+    },
+    {
+      "word": "two",
+      "start": 33.96,
+      "end": 34.22,
+      "probability": 0.99
+    },
+    {
+      "word": "cabs",
+      "start": 34.22,
+      "end": 34.62,
+      "probability": 0.99
+    },
+    {
+      "word": "at",
+      "start": 34.62,
+      "end": 34.78,
+      "probability": 0.998
+    },
+    {
+      "word": "once.",
+      "start": 34.78,
+      "end": 35.24,
+      "probability": 0.999
+    },
+    {
+      "word": "Later,",
+      "start": 35.9,
+      "end": 36.18,
+      "probability": 0.998
+    },
+    {
+      "word": "electric",
+      "start": 36.44,
+      "end": 36.76,
+      "probability": 0.996
+    },
+    {
+      "word": "tablet",
+      "start": 36.76,
+      "end": 37.24,
+      "probability": 0.976
+    },
+    {
+      "word": "machines",
+      "start": 37.24,
+      "end": 37.72,
+      "probability": 0.998
+    },
+    {
+      "word": "locked",
+      "start": 37.72,
+      "end": 38.08,
+      "probability": 0.967
+    },
+    {
+      "word": "together",
+      "start": 38.08,
+      "end": 38.52,
+      "probability": 0.999
+    },
+    {
+      "word": "so",
+      "start": 38.52,
+      "end": 38.84,
+      "probability": 0.602
+    },
+    {
+      "word": "only",
+      "start": 38.84,
+      "end": 39.14,
+      "probability": 0.995
+    },
+    {
+      "word": "one",
+      "start": 39.14,
+      "end": 39.44,
+      "probability": 0.997
+    },
+    {
+      "word": "token",
+      "start": 39.44,
+      "end": 39.8,
+      "probability": 0.997
+    },
+    {
+      "word": "could",
+      "start": 39.8,
+      "end": 40.02,
+      "probability": 0.998
+    },
+    {
+      "word": "ever",
+      "start": 40.02,
+      "end": 40.26,
+      "probability": 0.995
+    },
+    {
+      "word": "come",
+      "start": 40.26,
+      "end": 40.5,
+      "probability": 0.999
+    },
+    {
+      "word": "out.",
+      "start": 40.5,
+      "end": 40.82,
+      "probability": 0.999
+    },
+    {
+      "word": "In",
+      "start": 41.32,
+      "end": 41.52,
+      "probability": 0.995
+    },
+    {
+      "word": "1921",
+      "start": 41.52,
+      "end": 42.2,
+      "probability": 0.994
+    },
+    {
+      "word": "at",
+      "start": 42.2,
+      "end": 42.7,
+      "probability": 0.672
+    },
+    {
+      "word": "Abermule,",
+      "start": 42.7,
+      "end": 43.28,
+      "probability": 0.747
+    },
+    {
+      "word": "a",
+      "start": 43.58,
+      "end": 43.76,
+      "probability": 0.998
+    },
+    {
+      "word": "driver",
+      "start": 43.76,
+      "end": 44.12,
+      "probability": 0.999
+    },
+    {
+      "word": "was",
+      "start": 44.12,
+      "end": 44.4,
+      "probability": 0.999
+    },
+    {
+      "word": "handed",
+      "start": 44.4,
+      "end": 44.78,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 44.78,
+      "end": 45.02,
+      "probability": 0.998
+    },
+    {
+      "word": "wrong",
+      "start": 45.02,
+      "end": 45.3,
+      "probability": 0.998
+    },
+    {
+      "word": "tablet,",
+      "start": 45.3,
+      "end": 45.92,
+      "probability": 0.994
+    },
+    {
+      "word": "never",
+      "start": 46.18,
+      "end": 46.4,
+      "probability": 0.999
+    },
+    {
+      "word": "checked",
+      "start": 46.4,
+      "end": 46.74,
+      "probability": 0.999
+    },
+    {
+      "word": "it,",
+      "start": 46.74,
+      "end": 47.0,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 47.16,
+      "end": 47.28,
+      "probability": 0.999
+    },
+    {
+      "word": "17",
+      "start": 47.28,
+      "end": 47.76,
+      "probability": 0.943
+    },
+    {
+      "word": "people",
+      "start": 47.76,
+      "end": 48.18,
+      "probability": 1.0
+    },
+    {
+      "word": "died.",
+      "start": 48.18,
+      "end": 48.58,
+      "probability": 0.999
+    },
+    {
+      "word": "The",
+      "start": 49.2,
+      "end": 49.44,
+      "probability": 0.999
+    },
+    {
+      "word": "rule",
+      "start": 49.44,
+      "end": 49.7,
+      "probability": 0.92
+    },
+    {
+      "word": "still",
+      "start": 49.7,
+      "end": 50.04,
+      "probability": 0.999
+    },
+    {
+      "word": "survives",
+      "start": 50.04,
+      "end": 50.68,
+      "probability": 0.999
+    },
+    {
+      "word": "on",
+      "start": 50.68,
+      "end": 50.96,
+      "probability": 0.999
+    },
+    {
+      "word": "quiet",
+      "start": 50.96,
+      "end": 51.38,
+      "probability": 0.986
+    },
+    {
+      "word": "branch",
+      "start": 51.38,
+      "end": 51.68,
+      "probability": 0.986
+    },
+    {
+      "word": "lines",
+      "start": 51.68,
+      "end": 52.08,
+      "probability": 0.997
+    },
+    {
+      "word": "today.",
+      "start": 52.08,
+      "end": 52.5,
+      "probability": 0.996
+    },
+    {
+      "word": "A",
+      "start": 53.12,
+      "end": 53.22,
+      "probability": 0.676
+    },
+    {
+      "word": "hundred",
+      "start": 53.22,
+      "end": 53.56,
+      "probability": 0.97
+    },
+    {
+      "word": "tons",
+      "start": 53.56,
+      "end": 53.92,
+      "probability": 0.97
+    },
+    {
+      "word": "of",
+      "start": 53.92,
+      "end": 54.2,
+      "probability": 0.999
+    },
+    {
+      "word": "steel",
+      "start": 54.2,
+      "end": 54.68,
+      "probability": 0.996
+    },
+    {
+      "word": "stopped",
+      "start": 54.68,
+      "end": 55.32,
+      "probability": 0.723
+    },
+    {
+      "word": "by",
+      "start": 55.32,
+      "end": 55.64,
+      "probability": 0.999
+    },
+    {
+      "word": "one",
+      "start": 55.64,
+      "end": 55.92,
+      "probability": 0.999
+    },
+    {
+      "word": "piece",
+      "start": 55.92,
+      "end": 56.14,
+      "probability": 0.999
+    },
+    {
+      "word": "of",
+      "start": 56.14,
+      "end": 56.34,
+      "probability": 1.0
+    },
+    {
+      "word": "wood.",
+      "start": 56.34,
+      "end": 56.64,
+      "probability": 0.999
+    }
+  ]
+}

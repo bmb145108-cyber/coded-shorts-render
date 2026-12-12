@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt, sepiaK, fadeK } from "./story";
+import wordsData from "./words.json";
 
 export const STICK_FRAMES = TOTAL;
 
@@ -108,29 +109,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// caption chunks timed to script beats until Kokoro word timings exist
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["No stick,", 0, 0.9], ["no train.", 0.9, 1.8], ["That was the", 1.8, 2.5], ["whole safety system.", 2.5, 3.6],
-  ["On a single track,", 3.6, 5.0], ["two trains use", 5.0, 6.0], ["the same rails", 6.0, 7.0],
-  ["in opposite directions.", 7.0, 8.4], ["One mistake,", 8.4, 9.4], ["and they meet", 9.4, 10.4],
-  ["head-on at full speed.", 10.4, 12.0],
-  ["So engineers made", 12.0, 13.2], ["one wooden staff", 13.2, 14.4], ["for each section", 14.4, 15.6],
-  ["of line,", 15.6, 16.2], ["with a brass plate", 16.2, 17.4], ["naming both stations.", 17.4, 19.0],
-  ["Only the driver", 19.0, 20.0], ["holding that staff", 20.0, 21.2], ["could enter.", 21.2, 22.2],
-  ["The other train waited,", 22.2, 23.6], ["no matter", 23.6, 24.4], ["how late it was.", 24.4, 25.8],
-  ["When he arrived,", 25.8, 27.0], ["he handed", 27.0, 27.8], ["the staff over,", 27.8, 29.0],
-  ["and only then", 29.0, 30.0], ["could the next train go.", 30.0, 31.6],
-  ["One stick", 31.6, 32.4], ["meant one train.", 32.4, 33.6], ["Physics did the rest,", 33.6, 35.0],
-  ["because the stick", 35.0, 36.0], ["could not be", 36.0, 36.8], ["in two cabs at once.", 36.8, 38.4],
-  ["Later, electric", 38.4, 39.4], ["tablet machines", 39.4, 40.6], ["locked together,", 40.6, 41.8],
-  ["so only one token", 41.8, 43.0], ["could ever come out.", 43.0, 44.6],
-  ["In 1921", 44.6, 45.6], ["at Abermule,", 45.6, 46.6], ["a driver was handed", 46.6, 48.0],
-  ["the wrong tablet,", 48.0, 49.0], ["never checked it,", 49.0, 50.2],
-  ["and seventeen", 50.2, 51.2], ["people died.", 51.2, 52.4],
-  ["The rule still survives", 52.4, 54.0], ["on quiet branch lines", 54.0, 55.4], ["today.", 55.4, 56.2],
-  ["A hundred tons", 56.2, 57.2], ["of steel,", 57.2, 58.0], ["stopped by one", 58.0, 59.0],
-  ["piece of wood.", 59.0, 60.2],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;
@@ -149,7 +135,7 @@ const Overlay: React.FC = () => {
     <>
       {sepia > 0 && <AbsoluteFill style={{ background: "rgba(146,104,52,0.38)", opacity: sepia, mixBlendMode: "multiply" }} />}
       {fade > 0 && <AbsoluteFill style={{ background: "#000", opacity: fade }} />}
-      {t >= 49.6 && t < 51.4 && (
+      {t >= 47.2 && t < 49.0 && (
         <div style={{ position: "absolute", left: 60, right: 60, top: "42%", textAlign: "center", color: "#f5eedd", fontFamily: "'Archivo Black', sans-serif", fontSize: 64, textShadow: "0 4px 16px rgba(0,0,0,0.7)" }}>17 lives</div>
       )}
       {chunk && (

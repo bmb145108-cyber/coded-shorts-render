@@ -214,7 +214,7 @@ const dolly = (pos: V3, look: V3, k: number, rest: Partial<Cam> = {}): Shot =>
 // framings: Lancaster ~19 m long, dam crest 24 m; subject large, moonlit
 // reservoir breathing around it. 1 hook: low side-track with the skipping drum
 const C1 = (f: number) => { const t = T(f), d = drumPos(t), p = planePos(t);
-  return dolly([d[0] + 17, 4.5, d[2] + 9], [(d[0] + p[0]) / 2, 7.5, d[2] - 8], pushK(f, 0, 0.0022, 0.005, 30), { fov: 44 }); };
+  return dolly([d[0] + 25, 7, d[2] + 16], [(d[0] + p[0]) / 2, 8, d[2] - 4], pushK(f, 0, 0.0016, 0.003, 30), { fov: 48 }); };
 // 2 dam wall close: drum strikes, searchlights sweep
 const C2 = (f: number) => { const d = drumPos(T(f));
   return dolly([16, 9, DAM_Z + 34], [d[0], 5, DAM_Z + 2], pushK(f, S(3), 0.002), { fov: 42, roll: 0.02 }); };
@@ -252,7 +252,7 @@ const C13 = (f: number) => { const p = planePos(T(f));
   return dolly([p[0] + 17, 9, p[2] - 8], [p[0], 8, p[2] - 14], pushK(f, S(36), 0.002), { fov: 42 }); };
 // 14 the real release, slow feel: drum drops, first skip crown
 const C14 = (f: number) => { const d = drumPos(T(f)), p = planePos(T(f));
-  return dolly([d[0] + 16, 6, d[2] + 10], [(d[0] + p[0]) / 2, 7, d[2] - 8], pushK(f, S(39), 0.0022, 0.005, 28), { fov: 44 }); };
+  return dolly([d[0] + 24, 7.5, d[2] + 15], [(d[0] + p[0]) / 2, 8, d[2] - 4], pushK(f, S(39), 0.0016, 0.003, 28), { fov: 48 }); };
 // 15 tracking behind the drum over the nets, dam growing
 const C15 = (f: number) => { const d = drumPos(T(f));
   return dolly([d[0] + 9.5, 5.5, d[2] + 15], [d[0], 4.5, DAM_Z + 4], pushK(f, S(42), 0.0018), { fov: 42, roll: 0.02 }); };
@@ -270,7 +270,7 @@ const C19 = (f: number) => { const [cx, , cz] = AIRFIELD_C, u = glide((f - S(54)
     look: [cx - 4, 3, cz + 4] as V3, fov: 44, roll: 0 }; };
 // 20 loop echo: hook framing again, now it makes sense
 const C20 = (f: number) => { const t = T(f), d = drumPos(t), p = planePos(t);
-  return dolly([d[0] + 17, 4.5, d[2] + 9], [(d[0] + p[0]) / 2, 7.5, d[2] - 8], pushK(f, S(57), 0.002), { fov: 44 }); };
+  return dolly([d[0] + 25, 7, d[2] + 16], [(d[0] + p[0]) / 2, 8, d[2] - 4], pushK(f, S(57), 0.0016), { fov: 48 }); };
 // 21/22 subscribe: Wallis tosses the marble, waves at camera
 const C21 = (f: number) => { const w = wallisPos(T(f));
   return dolly([w[0] + 5.5, 3.4, w[2] - 8], [w[0] - 0.6, 2.2, w[2]], pushK(f, S(60), 0.0024), { fov: 40 }); };

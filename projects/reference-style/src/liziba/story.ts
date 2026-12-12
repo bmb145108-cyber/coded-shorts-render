@@ -239,7 +239,12 @@ export const kickAt = (t: number) => {
   return a;
 };
 export const camAt = (id: number, f: number): Cam => {
-  const c = run(CAMS[id], f), a = kickAt(T(f));
+  const raw = run(CAMS[id], f);
+  // vertical frame: horizontal FOV is narrow, pull cameras back so building/train/labels fit
+  const pull: Record<number, number> = {1:1.9,2:1.5,3:1.9,4:1.7,5:1.7,6:1.6,7:1.8,8:1.5,9:1.3,10:1.7,11:1.7,12:1.6,13:1.7,14:2.3,15:1.5,16:1.7,17:1.5,18:1.6,19:2.2,20:1.5,21:1.9};
+  const k = pull[id] ?? 1.6;
+  const c: Cam = { ...raw, pos: raw.pos.map((v,i)=> raw.look[i] + (v-raw.look[i])*k) as V3 };
+  const a = kickAt(T(f));
   if (!a) return c;
   const d: V3 = [c.look[0] - c.pos[0], c.look[1] - c.pos[1], c.look[2] - c.pos[2]];
   const L = Math.hypot(...d), h = Math.hypot(d[0], d[2]) || 1;

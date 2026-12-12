@@ -207,8 +207,14 @@ export const kickAt = (t: number) => {
   }
   return a;
 };
+// framing fix 2026-12-12: per-shot pull-back (labels cropped, wall shots)
+const PULL: Record<number, number> = { 1: 1.35, 2: 1.15, 3: 1.45, 4: 1.4, 5: 1.3, 6: 1.3, 7: 1.45, 8: 1.45, 9: 1.4, 10: 1.45, 11: 1.4, 12: 1.25, 13: 1.4, 14: 1.4, 15: 1.3, 16: 1.4, 17: 1.3, 18: 1.2, 19: 1.35, 20: 1.4, 21: 1.2 };
 export const camAt = (id: number, f: number): Cam => {
-  const c = run(CAMS[id], f), a = kickAt(T(f));
+  const raw = run(CAMS[id], f), k = PULL[id] ?? 1.35;
+  const p = raw.pos.map((v, i) => raw.look[i] + (v - raw.look[i]) * k) as V3;
+  p[1] += 5; // lift above foreground trees/walls
+  const c: Cam = { ...raw, pos: p };
+  const a = kickAt(T(f));
   if (!a) return c;
   const d: V3 = [c.look[0] - c.pos[0], c.look[1] - c.pos[1], c.look[2] - c.pos[2]];
   const L = Math.hypot(...d), h = Math.hypot(d[0], d[2]) || 1;

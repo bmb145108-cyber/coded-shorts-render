@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const SHIPCUT_FRAMES = TOTAL;
 
@@ -108,37 +109,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// caption chunks timed to script beats until Kokoro word timings exist
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["They sawed", 0, 1], ["a cruise ship", 1, 2], ["in half,", 2, 2.7],
-  ["just to make", 2.7, 3.4], ["it longer.", 3.4, 4.2],
-  ["In 2005,", 4.2, 5.2], ["Enchantment of the Seas", 5.2, 6.8],
-  ["entered a dry dock", 6.8, 8], ["in Rotterdam.", 8, 9],
-  ["Workers marked", 9, 10], ["one line", 10, 10.8],
-  ["across the middle,", 10.8, 12], ["then cut through", 12, 13],
-  ["two thousand feet", 13, 14.2], ["of steel", 14.2, 15],
-  ["with torches", 15, 16], ["and giant", 16, 16.8], ["circular saws.", 16.8, 18],
-  ["Six days later,", 18, 19.4], ["the bow was pulled", 19.4, 20.8],
-  ["eighty feet away", 20.8, 22.2], ["on skids,", 22.2, 23],
-  ["leaving a gap", 23, 24], ["in the ship.", 24, 24.8],
-  ["Then a brand new", 24.8, 26], ["seventy-three foot", 26, 27.2],
-  ["section floated in", 27.2, 28.4], ["from Finland.", 28.4, 29.4],
-  ["It weighed almost", 29.4, 30.6], ["three thousand tons,", 30.6, 32],
-  ["and it already held", 32, 33.2], ["one hundred fifty-one", 33.2, 34.6],
-  ["cabins.", 34.6, 35.4], ["Cranes lowered it", 35.4, 36.6],
-  ["into the gap,", 36.6, 37.6], ["laser measurements", 37.6, 38.8],
-  ["lined up", 38.8, 39.6], ["every deck,", 39.6, 40.4],
-  ["and welders stitched", 40.4, 41.6], ["the ship", 41.6, 42.2],
-  ["back together,", 42.2, 43.2], ["reconnecting", 43.2, 44.2],
-  ["thirteen hundred", 44.2, 45.2], ["cables, pipes", 45.2, 46.2],
-  ["and ducts, twice.", 46.2, 47.4], ["Why seventy-three feet?", 47.4, 48.8],
-  ["Any longer,", 48.8, 49.6], ["and she would", 49.6, 50.4],
-  ["no longer fit", 50.4, 51.4], ["through the Panama", 51.4, 52.4],
-  ["Canal locks.", 52.4, 53.4], ["The whole operation", 53.4, 54.6],
-  ["took just", 54.6, 55.4], ["thirty-one days.", 55.4, 56.8],
-  ["Then the longer ship", 56.8, 58], ["sailed away again,", 58, 59.2],
-  ["carrying three hundred", 59.2, 60.4], ["more passengers,", 60.4, 61.4],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

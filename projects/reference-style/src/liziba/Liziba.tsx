@@ -19,6 +19,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const LIZIBA_FRAMES = TOTAL;
 
@@ -113,40 +114,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// TODO: caption chunks timed to script beats until Kokoro voice + faster-whisper
-// word timings exist; then replace CHUNKS with words.json like panama/Panama.tsx.
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["The train doesn't", 0.0, 1.0], ["stop at", 1.0, 1.7], ["the building.", 1.7, 2.6],
-  ["It drives straight", 2.7, 3.7], ["through it.", 3.7, 4.5],
-  ["In Chongqing, China,", 4.9, 6.1], ["a monorail passes", 6.1, 7.2],
-  ["through floors six,", 7.2, 8.3], ["seven and eight", 8.3, 9.3],
-  ["of a nineteen-storey", 9.3, 10.3], ["apartment block.", 10.3, 11.3],
-  ["People live", 11.5, 12.3], ["above the tracks.", 12.3, 13.4],
-  ["Shops sit", 13.5, 14.2], ["below them.", 14.2, 15.0],
-  ["And the station", 15.2, 16.1], ["is inside", 16.1, 16.8], ["their home.", 16.8, 17.6],
-  ["It looks like", 17.9, 18.7], ["engineers punched", 18.7, 19.7],
-  ["a hole through", 19.7, 20.6], ["somebody's living room.", 20.6, 21.9],
-  ["They didn't.", 22.1, 22.9], ["The building and", 23.0, 23.9],
-  ["station were designed", 23.9, 25.1], ["together, on", 25.1, 25.9],
-  ["the same blueprint.", 25.9, 27.0],
-  ["Chongqing is squeezed", 27.3, 28.4], ["between mountains", 28.4, 29.4],
-  ["and rivers,", 29.4, 30.2], ["so flat land", 30.2, 31.1], ["is precious.", 31.1, 32.0],
-  ["Demolishing homes or", 32.3, 33.4], ["tunnelling through rock", 33.4, 34.6],
-  ["would have cost", 34.6, 35.5], ["far more.", 35.5, 36.2],
-  ["Instead, the track", 36.5, 37.4], ["stands on", 37.4, 38.2],
-  ["its own pillars,", 38.2, 39.1], ["separated from", 39.1, 40.1],
-  ["the apartments by", 40.1, 41.0], ["a twenty-centimetre gap.", 41.0, 42.4],
-  ["The train also", 42.7, 43.6], ["rides on", 43.6, 44.3],
-  ["rubber tyres,", 44.3, 45.2], ["not steel wheels.", 45.2, 46.2],
-  ["So when it", 46.4, 47.2], ["glides through,", 47.2, 48.1],
-  ["residents hear about", 48.1, 49.1], ["sixty decibels,", 49.1, 50.1],
-  ["roughly a dishwasher.", 50.1, 51.3],
-  ["The building", 51.5, 52.2], ["barely shakes.", 52.2, 53.0],
-  ["Dinner stays", 53.2, 53.9], ["on the table.", 53.9, 54.7],
-  ["Their commute?", 54.9, 55.7],
-  ["Take the lift", 55.9, 56.8], ["downstairs, and catch", 56.8, 58.0],
-  ["the train inside", 58.0, 59.1], ["their own building.", 59.1, 60.4],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

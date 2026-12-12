@@ -1,0 +1,804 @@
+{
+ "words": [
+  {
+   "word": "The",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": "front",
+   "start": 0.44,
+   "end": 0.64
+  },
+  {
+   "word": "of",
+   "start": 0.64,
+   "end": 0.78
+  },
+  {
+   "word": "this",
+   "start": 0.78,
+   "end": 0.94
+  },
+  {
+   "word": "train",
+   "start": 0.94,
+   "end": 1.26
+  },
+  {
+   "word": "is",
+   "start": 1.26,
+   "end": 1.48
+  },
+  {
+   "word": "leaving",
+   "start": 1.48,
+   "end": 1.72
+  },
+  {
+   "word": "The",
+   "start": 1.72,
+   "end": 1.94
+  },
+  {
+   "word": "mountain,",
+   "start": 1.94,
+   "end": 2.28
+  },
+  {
+   "word": "while",
+   "start": 2.56,
+   "end": 2.76
+  },
+  {
+   "word": "The",
+   "start": 2.76,
+   "end": 2.9
+  },
+  {
+   "word": "back",
+   "start": 2.9,
+   "end": 3.08
+  },
+  {
+   "word": "is",
+   "start": 3.08,
+   "end": 3.28
+  },
+  {
+   "word": "still",
+   "start": 3.28,
+   "end": 3.46
+  },
+  {
+   "word": "going",
+   "start": 3.46,
+   "end": 3.8
+  },
+  {
+   "word": "in.",
+   "start": 3.8,
+   "end": 4.06
+  },
+  {
+   "word": "It",
+   "start": 4.92,
+   "end": 5.08
+  },
+  {
+   "word": "is",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "word": "passing",
+   "start": 5.2,
+   "end": 5.5
+  },
+  {
+   "word": "over",
+   "start": 5.5,
+   "end": 5.78
+  },
+  {
+   "word": "itself,",
+   "start": 5.78,
+   "end": 6.14
+  },
+  {
+   "word": "on",
+   "start": 6.14,
+   "end": 6.5
+  },
+  {
+   "word": "purpose.",
+   "start": 6.5,
+   "end": 6.9
+  },
+  {
+   "word": "In",
+   "start": 7.88,
+   "end": 8.0
+  },
+  {
+   "word": "Canada's",
+   "start": 8.0,
+   "end": 8.54
+  },
+  {
+   "word": "Rockies,",
+   "start": 8.54,
+   "end": 8.82
+  },
+  {
+   "word": "trains",
+   "start": 9.42,
+   "end": 9.58
+  },
+  {
+   "word": "dropped",
+   "start": 9.58,
+   "end": 9.92
+  },
+  {
+   "word": "down",
+   "start": 9.92,
+   "end": 10.22
+  },
+  {
+   "word": "The",
+   "start": 10.22,
+   "end": 10.38
+  },
+  {
+   "word": "Big",
+   "start": 10.38,
+   "end": 10.52
+  },
+  {
+   "word": "Hill,",
+   "start": 10.52,
+   "end": 10.76
+  },
+  {
+   "word": "a",
+   "start": 11.16,
+   "end": 11.24
+  },
+  {
+   "word": "slope",
+   "start": 11.24,
+   "end": 11.52
+  },
+  {
+   "word": "of",
+   "start": 11.52,
+   "end": 11.72
+  },
+  {
+   "word": "four",
+   "start": 11.72,
+   "end": 12.08
+  },
+  {
+   "word": "point",
+   "start": 12.08,
+   "end": 12.44
+  },
+  {
+   "word": "five",
+   "start": 12.44,
+   "end": 12.8
+  },
+  {
+   "word": "percent.",
+   "start": 12.8,
+   "end": 13.16
+  },
+  {
+   "word": "That",
+   "start": 13.76,
+   "end": 14.04
+  },
+  {
+   "word": "is",
+   "start": 14.04,
+   "end": 14.2
+  },
+  {
+   "word": "twice",
+   "start": 14.2,
+   "end": 14.46
+  },
+  {
+   "word": "what",
+   "start": 14.46,
+   "end": 14.72
+  },
+  {
+   "word": "a",
+   "start": 14.72,
+   "end": 14.82
+  },
+  {
+   "word": "main",
+   "start": 14.82,
+   "end": 15.06
+  },
+  {
+   "word": "line",
+   "start": 15.06,
+   "end": 15.34
+  },
+  {
+   "word": "should",
+   "start": 15.34,
+   "end": 15.56
+  },
+  {
+   "word": "climb.",
+   "start": 15.56,
+   "end": 15.92
+  },
+  {
+   "word": "The",
+   "start": 16.4,
+   "end": 16.58
+  },
+  {
+   "word": "first",
+   "start": 16.58,
+   "end": 16.8
+  },
+  {
+   "word": "train",
+   "start": 16.8,
+   "end": 17.1
+  },
+  {
+   "word": "down",
+   "start": 17.1,
+   "end": 17.4
+  },
+  {
+   "word": "ran",
+   "start": 17.4,
+   "end": 17.64
+  },
+  {
+   "word": "away,",
+   "start": 17.64,
+   "end": 18.02
+  },
+  {
+   "word": "and",
+   "start": 18.3,
+   "end": 18.44
+  },
+  {
+   "word": "three",
+   "start": 18.44,
+   "end": 18.68
+  },
+  {
+   "word": "men",
+   "start": 18.68,
+   "end": 18.86
+  },
+  {
+   "word": "died.",
+   "start": 18.86,
+   "end": 19.2
+  },
+  {
+   "word": "For",
+   "start": 20.1,
+   "end": 20.28
+  },
+  {
+   "word": "twenty-five",
+   "start": 20.28,
+   "end": 20.7
+  },
+  {
+   "word": "years,",
+   "start": 20.7,
+   "end": 21.16
+  },
+  {
+   "word": "descents",
+   "start": 21.56,
+   "end": 21.76
+  },
+  {
+   "word": "needed",
+   "start": 21.76,
+   "end": 22.06
+  },
+  {
+   "word": "extra",
+   "start": 22.06,
+   "end": 22.54
+  },
+  {
+   "word": "engines,",
+   "start": 22.54,
+   "end": 23.04
+  },
+  {
+   "word": "brake",
+   "start": 23.3,
+   "end": 23.46
+  },
+  {
+   "word": "tests,",
+   "start": 23.46,
+   "end": 23.82
+  },
+  {
+   "word": "and",
+   "start": 23.98,
+   "end": 24.06
+  },
+  {
+   "word": "runaway",
+   "start": 24.06,
+   "end": 24.38
+  },
+  {
+   "word": "tracks.",
+   "start": 24.38,
+   "end": 24.78
+  },
+  {
+   "word": "Then",
+   "start": 24.78,
+   "end": 25.9
+  },
+  {
+   "word": "engineer",
+   "start": 25.9,
+   "end": 26.38
+  },
+  {
+   "word": "John",
+   "start": 26.38,
+   "end": 26.74
+  },
+  {
+   "word": "Schwitzer",
+   "start": 26.74,
+   "end": 27.14
+  },
+  {
+   "word": "borrowed",
+   "start": 27.14,
+   "end": 27.46
+  },
+  {
+   "word": "a",
+   "start": 27.46,
+   "end": 27.66
+  },
+  {
+   "word": "Swiss",
+   "start": 27.66,
+   "end": 27.86
+  },
+  {
+   "word": "trick:",
+   "start": 27.86,
+   "end": 28.24
+  },
+  {
+   "word": "make",
+   "start": 28.72,
+   "end": 28.78
+  },
+  {
+   "word": "The",
+   "start": 28.78,
+   "end": 28.96
+  },
+  {
+   "word": "mountain",
+   "start": 28.96,
+   "end": 29.3
+  },
+  {
+   "word": "longer.",
+   "start": 29.3,
+   "end": 29.8
+  },
+  {
+   "word": "In",
+   "start": 30.76,
+   "end": 30.84
+  },
+  {
+   "word": "1909,",
+   "start": 30.84,
+   "end": 31.6
+  },
+  {
+   "word": "crews",
+   "start": 32.18,
+   "end": 32.28
+  },
+  {
+   "word": "finished",
+   "start": 32.28,
+   "end": 32.62
+  },
+  {
+   "word": "two",
+   "start": 32.62,
+   "end": 32.96
+  },
+  {
+   "word": "spiral",
+   "start": 32.96,
+   "end": 33.36
+  },
+  {
+   "word": "tunnels.",
+   "start": 33.36,
+   "end": 33.82
+  },
+  {
+   "word": "The",
+   "start": 34.48,
+   "end": 34.58
+  },
+  {
+   "word": "train",
+   "start": 34.58,
+   "end": 34.82
+  },
+  {
+   "word": "corkscrews",
+   "start": 34.82,
+   "end": 35.66
+  },
+  {
+   "word": "inside",
+   "start": 35.66,
+   "end": 36.0
+  },
+  {
+   "word": "rock",
+   "start": 36.0,
+   "end": 36.4
+  },
+  {
+   "word": "for",
+   "start": 36.4,
+   "end": 36.64
+  },
+  {
+   "word": "almost",
+   "start": 36.64,
+   "end": 37.0
+  },
+  {
+   "word": "a",
+   "start": 37.0,
+   "end": 37.2
+  },
+  {
+   "word": "kilometre,",
+   "start": 37.2,
+   "end": 37.8
+  },
+  {
+   "word": "emerging",
+   "start": 38.04,
+   "end": 38.38
+  },
+  {
+   "word": "fifteen",
+   "start": 38.38,
+   "end": 38.88
+  },
+  {
+   "word": "metres",
+   "start": 38.88,
+   "end": 39.2
+  },
+  {
+   "word": "higher,",
+   "start": 39.2,
+   "end": 39.7
+  },
+  {
+   "word": "heading",
+   "start": 40.04,
+   "end": 40.24
+  },
+  {
+   "word": "back",
+   "start": 40.24,
+   "end": 40.56
+  },
+  {
+   "word": "The",
+   "start": 40.56,
+   "end": 40.74
+  },
+  {
+   "word": "way",
+   "start": 40.74,
+   "end": 40.88
+  },
+  {
+   "word": "it",
+   "start": 40.88,
+   "end": 41.04
+  },
+  {
+   "word": "came.",
+   "start": 41.04,
+   "end": 41.34
+  },
+  {
+   "word": "Then",
+   "start": 42.2,
+   "end": 42.44
+  },
+  {
+   "word": "it",
+   "start": 42.44,
+   "end": 42.56
+  },
+  {
+   "word": "crosses",
+   "start": 42.56,
+   "end": 42.86
+  },
+  {
+   "word": "The",
+   "start": 42.86,
+   "end": 43.14
+  },
+  {
+   "word": "river",
+   "start": 43.14,
+   "end": 43.38
+  },
+  {
+   "word": "and",
+   "start": 43.38,
+   "end": 43.84
+  },
+  {
+   "word": "repeats",
+   "start": 43.84,
+   "end": 44.2
+  },
+  {
+   "word": "it",
+   "start": 44.2,
+   "end": 44.46
+  },
+  {
+   "word": "in",
+   "start": 44.46,
+   "end": 44.68
+  },
+  {
+   "word": "The",
+   "start": 44.68,
+   "end": 44.8
+  },
+  {
+   "word": "opposite",
+   "start": 44.8,
+   "end": 45.16
+  },
+  {
+   "word": "mountain.",
+   "start": 45.16,
+   "end": 45.68
+  },
+  {
+   "word": "The",
+   "start": 46.48,
+   "end": 46.7
+  },
+  {
+   "word": "longer",
+   "start": 46.7,
+   "end": 47.0
+  },
+  {
+   "word": "route",
+   "start": 47.0,
+   "end": 47.3
+  },
+  {
+   "word": "cut",
+   "start": 47.3,
+   "end": 47.52
+  },
+  {
+   "word": "The",
+   "start": 47.52,
+   "end": 47.68
+  },
+  {
+   "word": "grade",
+   "start": 47.68,
+   "end": 47.9
+  },
+  {
+   "word": "to",
+   "start": 47.9,
+   "end": 48.12
+  },
+  {
+   "word": "two",
+   "start": 48.12,
+   "end": 48.285
+  },
+  {
+   "word": "point",
+   "start": 48.285,
+   "end": 48.45
+  },
+  {
+   "word": "two",
+   "start": 48.45,
+   "end": 48.615
+  },
+  {
+   "word": "percent.",
+   "start": 48.615,
+   "end": 48.78
+  },
+  {
+   "word": "So",
+   "start": 49.64,
+   "end": 50.18
+  },
+  {
+   "word": "one",
+   "start": 50.18,
+   "end": 50.44
+  },
+  {
+   "word": "freight",
+   "start": 50.44,
+   "end": 50.74
+  },
+  {
+   "word": "train",
+   "start": 50.74,
+   "end": 51.1
+  },
+  {
+   "word": "can",
+   "start": 51.1,
+   "end": 51.32
+  },
+  {
+   "word": "be",
+   "start": 51.32,
+   "end": 51.5
+  },
+  {
+   "word": "inside",
+   "start": 51.5,
+   "end": 51.82
+  },
+  {
+   "word": "The",
+   "start": 51.82,
+   "end": 52.02
+  },
+  {
+   "word": "mountain,",
+   "start": 52.02,
+   "end": 52.38
+  },
+  {
+   "word": "over",
+   "start": 52.72,
+   "end": 52.92
+  },
+  {
+   "word": "The",
+   "start": 52.92,
+   "end": 53.06
+  },
+  {
+   "word": "river,",
+   "start": 53.06,
+   "end": 53.28
+  },
+  {
+   "word": "and",
+   "start": 53.74,
+   "end": 53.84
+  },
+  {
+   "word": "above",
+   "start": 53.84,
+   "end": 54.04
+  },
+  {
+   "word": "itself,",
+   "start": 54.04,
+   "end": 54.46
+  },
+  {
+   "word": "all",
+   "start": 54.46,
+   "end": 54.82
+  },
+  {
+   "word": "at",
+   "start": 54.82,
+   "end": 54.96
+  },
+  {
+   "word": "once.",
+   "start": 54.96,
+   "end": 55.3
+  },
+  {
+   "word": "The",
+   "start": 56.18,
+   "end": 56.32
+  },
+  {
+   "word": "mountain",
+   "start": 56.32,
+   "end": 56.58
+  },
+  {
+   "word": "never",
+   "start": 56.58,
+   "end": 56.9
+  },
+  {
+   "word": "got",
+   "start": 56.9,
+   "end": 57.16
+  },
+  {
+   "word": "shorter.",
+   "start": 57.16,
+   "end": 57.58
+  },
+  {
+   "word": "The",
+   "start": 57.98,
+   "end": 58.1
+  },
+  {
+   "word": "train",
+   "start": 58.1,
+   "end": 58.38
+  },
+  {
+   "word": "just",
+   "start": 58.38,
+   "end": 58.64
+  },
+  {
+   "word": "learned",
+   "start": 58.64,
+   "end": 58.94
+  },
+  {
+   "word": "to",
+   "start": 58.94,
+   "end": 59.14
+  },
+  {
+   "word": "loop.",
+   "start": 59.14,
+   "end": 59.36
+  }
+ ]
+}

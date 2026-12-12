@@ -19,6 +19,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const BOMB_FRAMES = TOTAL;
 
@@ -113,51 +114,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// TODO(voice): replace estimated chunk timings with faster-whisper words.json
-// once Kokoro voice is generated (Panama pattern). Text = script narration.
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  { text: "The bomb had to bounce", a: 0.09, b: 1.56 },
-  { text: "like a stone,", a: 1.56, b: 2.57 },
-  { text: "or the dam would", a: 2.57, b: 3.67 },
-  { text: "never break.", a: 3.67, b: 4.68 },
-  { text: "In May nineteen forty-three,", a: 4.68, b: 6.42 },
-  { text: "Britain tried exactly that.", a: 6.42, b: 8.07 },
-  { text: "The target: a German dam,", a: 8.07, b: 9.72 },
-  { text: "guarded by torpedo nets", a: 9.72, b: 11.37 },
-  { text: "and guns.", a: 11.37, b: 12.2 },
-  { text: "A normal bomb exploded", a: 12.2, b: 13.75 },
-  { text: "too far away.", a: 13.75, b: 14.85 },
-  { text: "A torpedo hit the nets.", a: 14.85, b: 16.5 },
-  { text: "Engineer Barnes Wallis had", a: 16.5, b: 18.16 },
-  { text: "a stranger answer:", a: 18.16, b: 19.44 },
-  { text: "make the bomb skip.", a: 19.44, b: 20.91 },
-  { text: "His Upkeep was a four-ton", a: 20.91, b: 22.56 },
-  { text: "steel drum, spun backwards", a: 22.56, b: 24.21 },
-  { text: "five hundred times a minute.", a: 24.21, b: 26.04 },
-  { text: "A Lancaster released it", a: 26.04, b: 27.51 },
-  { text: "sixty feet above the water,", a: 27.51, b: 29.34 },
-  { text: "at two hundred thirty-two", a: 29.34, b: 30.99 },
-  { text: "miles per hour.", a: 30.99, b: 32.09 },
-  { text: "Too high, it sank.", a: 32.09, b: 33.38 },
-  { text: "Too low, it could", a: 33.38, b: 34.66 },
-  { text: "smash the plane.", a: 34.66, b: 35.76 },
-  { text: "Then physics took over.", a: 35.76, b: 37.23 },
-  { text: "The drum skipped over the nets,", a: 37.23, b: 39.24 },
-  { text: "struck the dam, and backspin", a: 39.24, b: 41.08 },
-  { text: "hugged the wall as it sank.", a: 41.08, b: 42.91 },
-  { text: "Underwater, beside the base,", a: 42.91, b: 44.75 },
-  { text: "it exploded.", a: 44.75, b: 45.85 },
-  { text: "That night, the Möhne and", a: 45.85, b: 47.5 },
-  { text: "Eder dams broke.", a: 47.5, b: 48.78 },
-  { text: "The Sorpe survived.", a: 48.78, b: 50.25 },
-  { text: "Eight of nineteen Lancasters", a: 50.25, b: 51.9 },
-  { text: "never returned.", a: 51.9, b: 53.18 },
-  { text: "It worked because a bomb behaved", a: 53.18, b: 55.02 },
-  { text: "like a skipping stone.", a: 55.02, b: 56.3 },
-  { text: "Subscribe for machines", a: 56.3, b: 57.4 },
-  { text: "that sound fake,", a: 57.4, b: 58.5 },
-  { text: "but are real.", a: 58.5, b: 59.6 },
-];
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

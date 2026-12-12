@@ -152,7 +152,7 @@ const dolly = (pos: V3, look: V3, k: number, rest: Partial<Cam> = {}): Shot =>
 
 // 1 hook: low side angle, nose-up car on the near-wall slope, driver gripping
 const C1 = (f: number) => { const t = T(f), c = carPos(t), d = driverPos(t);
-  return dolly([c[0] + 15, c[1] - 2.5, c[2] + 13], [d[0] - 1, d[1] + 0.6, d[2] + 2], pushK(f, 0, 0.0022), { fov: 44, roll: -0.03 }); };
+  return dolly([c[0] + 23, c[1] - 1.5, c[2] + 19], [d[0] - 2, d[1] + 0.2, d[2] + 2], pushK(f, 0, 0.0022), { fov: 44, roll: -0.03 }); };
 // 2 wide pull-back: tiny red car on the huge face, lake far below
 const C2 = (f: number) => { const t = T(f), u = glide((f - S(3)) / S(3));
   return { pos: [38 + u * 42, 6 + u * 26, 52 + u * 46] as V3,
@@ -173,9 +173,9 @@ const C7 = (f: number) => { const l = locherPos();
   return dolly([l[0] + 6.5, l[1] + 3.2, l[2] - 9], [l[0] - 1.2, l[1] + 1.6, l[2]], pushK(f, S(19), 0.0024), { fov: 40 }); };
 // 8 top-down glide along the flat rack, teeth left and right
 const C8 = (f: number) => { const t = T(f), u = glide((f - S(22)) / S(4));
-  const z = carZ(t) + 14 - u * 26, p = slopePt(0, z, 7.5);
-  return { pos: [p[0] + 3.5, p[1], p[2] + 6] as V3,
-    look: slopePt(0, z - 4, 0.2), fov: 42, roll: 0 }; };
+  const z = carZ(t) + 17 - u * 9, p = slopePt(0, z, 10);
+  return { pos: [p[0] + 8, p[1], p[2] + 7] as V3,
+    look: slopePt(0, z - 5, 0.2), fov: 42, roll: 0 }; };
 // 9 under-car x-ray: horizontal cogwheels clamp the rack from both sides
 const C9 = (f: number) => { const t = T(f), c = carPos(t);
   return { pos: [c[0] + 8.5, c[1] - 2.6, c[2] + 8] as V3, look: [c[0], c[1] - 1.1, c[2] - 2] as V3, fov: 40, roll: 0.02 }; };
@@ -207,11 +207,11 @@ const C17 = (f: number) => { const u = glide((f - S(53)) / S(3));
     look: [-24, 6, -8] as V3, fov: 44, roll: 0 }; };
 // 18 hero low payoff: car bites up the face toward the summit station
 const C18 = (f: number) => { const t = T(f), c = carPos(t);
-  return { pos: [c[0] + 13, c[1] - 5.5, c[2] + 15] as V3,
-    look: [c[0], c[1] + 3.2, c[2] - 9] as V3, fov: 44, roll: -0.02 }; };
+  return { pos: [c[0] - 22, c[1] - 1, c[2] + 24] as V3,
+    look: [c[0], c[1] + 2.2, c[2] - 6] as V3, fov: 44, roll: -0.02 }; };
 // 19 loop echo: hook framing, car one metre higher
 const C19 = (f: number) => { const t = T(f), c = carPos(Math.min(t, 61.4)), d = driverPos(Math.min(t, 61.4));
-  return dolly([c[0] + 15, c[1] - 2.5, c[2] + 13], [d[0] - 1, d[1] + 0.6, d[2] + 2], pushK(f, S(59), 0.0022), { fov: 44, roll: -0.03 }); };
+  return dolly([c[0] + 23, c[1] - 1.5, c[2] + 19], [d[0] - 2, d[1] + 0.2, d[2] + 2], pushK(f, S(59), 0.0022), { fov: 44, roll: -0.03 }); };
 
 const CAMS: Record<number, Key[]> = Object.fromEntries(
   [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19]

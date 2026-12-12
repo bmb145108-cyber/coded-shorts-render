@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const ONEWING_FRAMES = TOTAL;
 
@@ -108,30 +109,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// caption chunks timed to script beats until Kokoro word timings exist
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["This boat just", 0, 1.1], ["left the water", 1.1, 2.2], ["and climbed a hill", 3.0, 4.2],
-  ["on railway tracks.", 4.2, 5.2], ["In Canada,", 5.2, 6.2], ["the river drops", 6.2, 7.3],
-  ["fifty-eight feet", 7.3, 8.6], ["over granite.", 8.6, 10.2],
-  ["A normal lock", 11, 12.2], ["would fill a chamber,", 12.2, 13.6],
-  ["lift the boat,", 14, 15.2], ["and open the gates.", 15.2, 16.8],
-  ["But here,", 17, 17.9], ["the boat drives", 17.9, 19], ["into a cradle", 19, 20.2],
-  ["hiding underwater.", 20.2, 21.8], ["Straps hug", 23, 24.2], ["its hull.", 24.2, 25.4],
-  ["Cables tighten.", 26, 27.4], ["And the boat rises,", 29, 30.4], ["dripping,", 30.4, 31.1],
-  ["into the air.", 31.1, 32.2], ["Now it is riding", 32.2, 33.4],
-  ["a three-storey", 33.4, 34.4], ["railway carriage,", 34.4, 35.6],
-  ["up the hill,", 35.6, 36.6], ["across a road,", 36.6, 37.8],
-  ["with no water", 38, 39.2], ["underneath.", 39.2, 40.4],
-  ["The trick is", 41, 42.1], ["two sets", 42.1, 43], ["of tracks.", 43, 44],
-  ["Front and back wheels", 44, 45.5], ["follow different rails,", 45.5, 47],
-  ["keeping the boat", 47, 48.2], ["perfectly level.", 48.2, 49.6],
-  ["This carriage can carry", 50, 51.3], ["boats one hundred", 51.3, 52.3],
-  ["feet long,", 52.3, 53], ["weighing one hundred tons.", 53, 54.4],
-  ["Why not build", 54.4, 55.2], ["a lock?", 55.2, 55.9],
-  ["a water highway", 56.4, 57.3], ["for sea lampreys,", 57.3, 58.4],
-  ["any lamprey stuck", 58.4, 59.2], ["falls off", 59.2, 59.9],
-  ["splashes back in,", 60.2, 61.1], ["and sails away", 61.1, 62],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

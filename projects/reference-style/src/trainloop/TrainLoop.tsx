@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const TRAINLOOP_FRAMES = TOTAL;
 
@@ -108,33 +109,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// TODO: caption timings estimated from script beats; replace with Kokoro+faster-whisper words.json when voice exists
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["The front of", 0, 1.0], ["this train is", 1.0, 2.0], ["leaving the mountain,", 2.0, 3.2],
-  ["while the back", 3.2, 4.2], ["is still going in.", 4.2, 5.6],
-  ["It is passing", 5.6, 6.6], ["over itself,", 6.6, 7.6], ["on purpose.", 7.6, 8.6],
-  ["In Canada's Rockies,", 8.6, 10.0], ["trains dropped down", 10.0, 11.2],
-  ["the Big Hill,", 11.2, 12.2], ["four point five percent.", 12.2, 13.8],
-  ["Twice what", 13.8, 14.8], ["a main line", 14.8, 15.8], ["should climb.", 15.8, 16.8],
-  ["The first train", 16.8, 17.8], ["ran away.", 17.8, 18.8], ["Three men died.", 18.8, 20.0],
-  ["For twenty-five years,", 20.0, 21.4], ["extra engines,", 21.4, 22.4],
-  ["brake tests,", 22.4, 23.4], ["and runaway tracks.", 23.4, 24.8],
-  ["Then engineer Schwitzer", 24.8, 26.2], ["borrowed a Swiss trick:", 26.2, 27.8],
-  ["make the mountain", 27.8, 28.8], ["longer.", 28.8, 29.6],
-  ["In 1909,", 29.6, 30.6], ["two spiral tunnels.", 30.6, 32.0],
-  ["The train corkscrews", 32.0, 33.2], ["inside rock", 33.2, 34.2],
-  ["almost a kilometre,", 34.2, 35.6], ["fifteen metres higher,", 35.6, 37.0],
-  ["heading back", 37.0, 38.0], ["the way it came.", 38.0, 39.2],
-  ["Then it crosses", 39.2, 40.2], ["the river", 40.2, 41.0],
-  ["and repeats it", 41.0, 42.0], ["in the opposite mountain.", 42.0, 43.6],
-  ["The longer route", 43.6, 44.8], ["cut the grade", 44.8, 45.8],
-  ["to two point two percent.", 45.8, 47.4],
-  ["One freight train", 47.4, 48.6], ["inside the mountain,", 48.6, 49.8],
-  ["over the river,", 49.8, 50.8], ["and above itself,", 50.8, 52.0],
-  ["all at once.", 52.0, 53.0],
-  ["The mountain", 53.0, 54.0], ["never got shorter.", 54.0, 55.2],
-  ["The train just", 55.2, 56.2], ["learned to loop.", 56.2, 57.6],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

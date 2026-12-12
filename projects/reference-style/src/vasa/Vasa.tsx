@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const VASA_FRAMES = TOTAL;
 
@@ -108,26 +109,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// caption chunks timed to script beats until Kokoro word timings exist
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["Sweden's mightiest warship", 0, 1.4], ["sailed thirteen hundred", 1.4, 2.5], ["metres, then fell over.", 2.5, 3.8],
-  ["In 1628,", 4.2, 5.0], ["King Gustavus Adolphus", 5.0, 6.4], ["wanted the Baltic's", 6.4, 7.4], ["most powerful ship.", 7.4, 8.8],
-  ["Vasa was sixty-nine", 9.2, 10.4], ["metres long,", 10.4, 11.2], ["over fifty metres tall,", 11.2, 12.8],
-  ["with sixty-four", 13.2, 14.2], ["bronze cannons", 14.2, 15.2], ["and hundreds of sculptures.", 15.2, 17.0],
-  ["But too much weight", 17.4, 18.6], ["sat high above", 18.6, 19.6], ["the water,", 19.6, 20.3],
-  ["and too little hull", 20.6, 21.8], ["below it.", 21.8, 22.6],
-  ["Before sailing,", 23.2, 24.1], ["thirty men ran", 24.1, 25.2], ["across her deck.", 25.2, 26.4],
-  ["She rolled so badly,", 26.8, 28.0], ["the admiral stopped", 28.0, 29.0], ["the test,", 29.0, 29.6],
-  ["fearing she might sink", 29.9, 31.1], ["at the quay.", 31.1, 32.0], ["She sailed anyway.", 32.4, 33.6],
-  ["Crowds watched", 33.9, 34.8], ["four sails open", 34.8, 35.9], ["and cannons salute", 35.9, 37.0],
-  ["through open gunports.", 37.0, 38.3], ["One gust pushed", 38.7, 39.7], ["her sideways.", 39.7, 40.6],
-  ["She recovered.", 41.0, 42.0], ["A stronger gust", 42.4, 43.5], ["pushed her lower", 43.5, 44.4],
-  ["gunports underwater,", 44.4, 45.7], ["and the sea", 46.0, 46.8], ["rushed inside.", 46.8, 47.9],
-  ["Within minutes,", 48.3, 49.3], ["Sweden's floating fortress", 49.3, 50.7], ["rested thirty-two metres", 50.7, 52.0],
-  ["below the harbour.", 52.0, 53.1], ["About thirty", 53.5, 54.4], ["people died.", 54.4, 55.4],
-  ["Three hundred thirty-three", 55.8, 57.1], ["years later,", 57.1, 58.0], ["Vasa rose again,", 58.0, 59.1],
-  ["almost complete,", 59.1, 60.0], ["and became a museum.", 60.0, 61.2],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

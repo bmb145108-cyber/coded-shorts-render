@@ -7,15 +7,15 @@ on:
       composition:
         description: "Remotion composition id (PanamaStills, DDTank, Boat, Tsar...)"
         required: true
-        default: "PanamaStills"
+        default: "Boat"
       voice:
         description: "Voice wav path repo mein"
         required: true
-        default: "projects/starter-short/public/panama-voice.mp3"
+        default: "projects/starter-short/public/boat-voice.mp3"
       music:
         description: "Music/SFX wav path repo mein"
         required: true
-        default: "projects/starter-short/public/panama-music-sfx.mp3"
+        default: "projects/starter-short/public/boat-music-sfx.mp3"
       concurrency:
         description: "Remotion concurrency (public 4 vCPU = 3, private 2 vCPU = 2)"
         required: true
@@ -42,8 +42,9 @@ jobs:
             base64 -d "$f" > "projects/reference-style/public/$rel"
           done
           mkdir -p projects/starter-short/public
-          base64 -d assets-b64/panama-voice.mp3.b64 > projects/starter-short/public/panama-voice.mp3
-          base64 -d assets-b64/panama-music-sfx.mp3.b64 > projects/starter-short/public/panama-music-sfx.mp3
+          for f in assets-b64/*.mp3.b64; do
+            base64 -d "$f" > "projects/starter-short/public/$(basename "${f%.b64}")"
+          done
 
       - uses: actions/setup-node@v4
         with:
@@ -109,8 +110,9 @@ jobs:
             base64 -d "$f" > "projects/reference-style/public/$rel"
           done
           mkdir -p projects/starter-short/public
-          base64 -d assets-b64/panama-voice.mp3.b64 > projects/starter-short/public/panama-voice.mp3
-          base64 -d assets-b64/panama-music-sfx.mp3.b64 > projects/starter-short/public/panama-music-sfx.mp3
+          for f in assets-b64/*.mp3.b64; do
+            base64 -d "$f" > "projects/starter-short/public/$(basename "${f%.b64}")"
+          done
 
       - uses: actions/download-artifact@v4
         with:
@@ -155,7 +157,7 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i /tmp/list.txt -c copy output/raw.mp4
           ffmpeg -y -v error -i output/raw.mp4 \
             -i "${{ inputs.voice }}" -i "${{ inputs.music }}" \
-            -filter_complex "[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:0.5:5:5:0.0,fps=30,format=yuv420p[v];[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,acompressor=threshold=-20dB:ratio=3:attack=5:release=150,volume=9dB,alimiter=limit=0.75:level=false,apad=whole_dur=62[vo];[2:a]atrim=0:62,volume=-19dB,afade=t=out:st=60.5:d=1.5[m];[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.8:level=false,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
+            -filter_complex "[0:v]scale=1080:1920:flags=lanczos,unsharp=5:5:0.5:5:5:0.0,fps=30,format=yuv420p[v];[1:a]aresample=48000,pan=stereo|c0=c0|c1=c0,acompressor=threshold=-20dB:ratio=3:attack=5:release=150,volume=9dB,alimiter=limit=0.75:level=false,apad=whole_dur=62[vo];[2:a]atrim=0:62,volume=-20dB,afade=t=out:st=60.5:d=1.5[m];[vo][m]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.8:level=false,loudnorm=I=-14:TP=-1.5:LRA=11[a]" \
             -map "[v]" -map "[a]" -c:v libx264 -preset veryfast -crf 18 \
             -c:a aac -b:a 192k -ar 48000 -movflags +faststart output/final.mp4
           ffprobe -v error -show_entries format=duration,size \

@@ -137,7 +137,7 @@ const dolly = (pos: V3, look: V3, k: number, rest: Partial<Cam> = {}): Shot =>
   ({ pos: [look[0] + (pos[0] - look[0]) * k, look[1] + (pos[1] - look[1]) * k, look[2] + (pos[2] - look[2]) * k], look, ...rest });
 
 // 1 hook: cab close-up, signalman holds the staff up, train held
-const C1 = (f: number) => dolly([13, 4.5, 20], [1.5, 2.6, 34], pushK(f, 0, 0.0022), { fov: 42 });
+const C1 = (f: number) => dolly([16.5, 5.2, 15], [-1.2, 2.6, 34], pushK(f, 0, 0.0022), { fov: 46 });
 // 2 aerial: one track through the valley, both trains approaching
 const C2 = (f: number) => { const u = glide((f - S(3)) / S(3));
   return { pos: [30 + u * 22, 30 + u * 20, 44 + u * 26] as V3, look: [0, 1, -2] as V3, fov: 44, roll: 0 }; };
@@ -147,7 +147,7 @@ const C3 = (f: number) => dolly([11, 3.2, -1], [0, 2.4, 0], pushK(f, S(6), 0.002
 const C4 = (f: number) => { const e = engineerPos();
   return dolly([e[0] + 8, e[1] + 3, e[2] - 10], [e[0] + 1, e[1] + 1.2, e[2] + 1], pushK(f, S(9), 0.0022), { fov: 40 }); };
 // 5 staff close-up: brass plate turns to camera on the bench
-const C5 = (f: number) => dolly([-1.5, 3.4, 24.5], [-4.4, 2.3, 30.5], pushK(f, S(12), 0.0028), { fov: 38 });
+const C5 = (f: number) => dolly([0.5, 4.6, 19], [-4.4, 2.3, 30.5], pushK(f, S(12), 0.0028), { fov: 42 });
 // 6 rule: signalman hands staff to driver A, train starts
 const C6 = (f: number) => { const t = T(f);
   return dolly([14, 4.2, trainAZ(t) - 12], [1.5, 2.6, trainAZ(t) + 3], pushK(f, S(15), 0.0018), { fov: 42 }); };
@@ -184,7 +184,7 @@ const C18 = (f: number) => { const t = T(f);
 // 19 payoff wide: huge loco held by the staff in the foreground
 const C19 = (f: number) => dolly([6.5, 2.2, 22], [0, 3.2, 34], pushK(f, S(54), 0.0018), { fov: 44 });
 // 20 loop echo: hook framing returns
-const C20 = (f: number) => dolly([13, 4.5, 20], [1.5, 2.6, 34], pushK(f, S(57), 0.0016), { fov: 42 });
+const C20 = (f: number) => dolly([16.5, 5.2, 15], [-1.2, 2.6, 34], pushK(f, S(57), 0.0016), { fov: 46 });
 
 const CAMS: Record<number, Key[]> = Object.fromEntries(
   [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20]

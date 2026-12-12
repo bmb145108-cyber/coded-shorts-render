@@ -1,0 +1,970 @@
+{
+  "words": [
+    {
+      "word": "The",
+      "start": 0.05,
+      "end": 0.53,
+      "probability": 0.87
+    },
+    {
+      "word": "river",
+      "start": 0.53,
+      "end": 0.73,
+      "probability": 0.974
+    },
+    {
+      "word": "stopped",
+      "start": 0.73,
+      "end": 1.09,
+      "probability": 0.97
+    },
+    {
+      "word": "the",
+      "start": 1.09,
+      "end": 1.33,
+      "probability": 0.999
+    },
+    {
+      "word": "army,",
+      "start": 1.33,
+      "end": 1.73,
+      "probability": 0.779
+    },
+    {
+      "word": "so",
+      "start": 2.19,
+      "end": 2.39,
+      "probability": 0.997
+    },
+    {
+      "word": "this",
+      "start": 2.39,
+      "end": 2.59,
+      "probability": 0.996
+    },
+    {
+      "word": "tank",
+      "start": 2.59,
+      "end": 2.85,
+      "probability": 0.998
+    },
+    {
+      "word": "unfolded",
+      "start": 2.85,
+      "end": 3.45,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 3.45,
+      "end": 3.65,
+      "probability": 0.998
+    },
+    {
+      "word": "bridge.",
+      "start": 3.65,
+      "end": 3.95,
+      "probability": 0.999
+    },
+    {
+      "word": "It",
+      "start": 4.59,
+      "end": 4.73,
+      "probability": 0.994
+    },
+    {
+      "word": "sounds",
+      "start": 4.73,
+      "end": 5.03,
+      "probability": 0.997
+    },
+    {
+      "word": "fake,",
+      "start": 5.03,
+      "end": 5.37,
+      "probability": 0.998
+    },
+    {
+      "word": "but",
+      "start": 5.49,
+      "end": 5.61,
+      "probability": 0.999
+    },
+    {
+      "word": "this",
+      "start": 5.61,
+      "end": 5.85,
+      "probability": 0.998
+    },
+    {
+      "word": "is",
+      "start": 5.85,
+      "end": 5.99,
+      "probability": 0.996
+    },
+    {
+      "word": "an",
+      "start": 5.99,
+      "end": 6.21,
+      "probability": 0.996
+    },
+    {
+      "word": "armored",
+      "start": 6.21,
+      "end": 6.53,
+      "probability": 0.646
+    },
+    {
+      "word": "vehicle",
+      "start": 6.53,
+      "end": 6.93,
+      "probability": 0.944
+    },
+    {
+      "word": "-launched",
+      "start": 6.93,
+      "end": 7.43,
+      "probability": 0.912
+    },
+    {
+      "word": "bridge,",
+      "start": 7.43,
+      "end": 7.79,
+      "probability": 0.998
+    },
+    {
+      "word": "or",
+      "start": 8.03,
+      "end": 8.07,
+      "probability": 0.998
+    },
+    {
+      "word": "AVLB.",
+      "start": 8.07,
+      "end": 8.83,
+      "probability": 0.698
+    },
+    {
+      "word": "Engineers",
+      "start": 9.61,
+      "end": 9.97,
+      "probability": 0.99
+    },
+    {
+      "word": "took",
+      "start": 9.97,
+      "end": 10.31,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 10.31,
+      "end": 10.47,
+      "probability": 0.998
+    },
+    {
+      "word": "tank,",
+      "start": 10.47,
+      "end": 10.77,
+      "probability": 0.999
+    },
+    {
+      "word": "removed",
+      "start": 10.99,
+      "end": 11.33,
+      "probability": 0.997
+    },
+    {
+      "word": "its",
+      "start": 11.33,
+      "end": 11.57,
+      "probability": 0.989
+    },
+    {
+      "word": "turret",
+      "start": 11.57,
+      "end": 11.95,
+      "probability": 1.0
+    },
+    {
+      "word": "and",
+      "start": 11.95,
+      "end": 12.21,
+      "probability": 0.993
+    },
+    {
+      "word": "gun,",
+      "start": 12.21,
+      "end": 12.49,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 12.69,
+      "end": 12.79,
+      "probability": 0.999
+    },
+    {
+      "word": "stacked",
+      "start": 12.79,
+      "end": 13.09,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 13.09,
+      "end": 13.31,
+      "probability": 0.997
+    },
+    {
+      "word": "folding",
+      "start": 13.31,
+      "end": 13.71,
+      "probability": 0.998
+    },
+    {
+      "word": "steel",
+      "start": 13.71,
+      "end": 14.11,
+      "probability": 0.987
+    },
+    {
+      "word": "bridge",
+      "start": 14.11,
+      "end": 14.45,
+      "probability": 0.999
+    },
+    {
+      "word": "on",
+      "start": 14.45,
+      "end": 14.69,
+      "probability": 0.998
+    },
+    {
+      "word": "top",
+      "start": 14.69,
+      "end": 14.97,
+      "probability": 0.997
+    },
+    {
+      "word": "instead.",
+      "start": 14.97,
+      "end": 15.45,
+      "probability": 0.973
+    },
+    {
+      "word": "At",
+      "start": 16.07,
+      "end": 16.29,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 16.29,
+      "end": 16.41,
+      "probability": 0.999
+    },
+    {
+      "word": "gap,",
+      "start": 16.41,
+      "end": 16.65,
+      "probability": 0.991
+    },
+    {
+      "word": "the",
+      "start": 16.77,
+      "end": 16.87,
+      "probability": 0.999
+    },
+    {
+      "word": "crew",
+      "start": 16.87,
+      "end": 17.07,
+      "probability": 0.998
+    },
+    {
+      "word": "stays",
+      "start": 17.07,
+      "end": 17.43,
+      "probability": 0.999
+    },
+    {
+      "word": "inside",
+      "start": 17.43,
+      "end": 17.91,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 17.91,
+      "end": 18.13,
+      "probability": 0.998
+    },
+    {
+      "word": "armor.",
+      "start": 18.13,
+      "end": 18.41,
+      "probability": 0.981
+    },
+    {
+      "word": "A",
+      "start": 18.99,
+      "end": 19.19,
+      "probability": 0.999
+    },
+    {
+      "word": "spade",
+      "start": 19.19,
+      "end": 19.57,
+      "probability": 0.994
+    },
+    {
+      "word": "digs",
+      "start": 19.57,
+      "end": 19.95,
+      "probability": 0.998
+    },
+    {
+      "word": "in,",
+      "start": 19.95,
+      "end": 20.29,
+      "probability": 0.986
+    },
+    {
+      "word": "hydraulics",
+      "start": 20.43,
+      "end": 20.99,
+      "probability": 0.998
+    },
+    {
+      "word": "lift,",
+      "start": 20.99,
+      "end": 21.29,
+      "probability": 0.996
+    },
+    {
+      "word": "and",
+      "start": 21.61,
+      "end": 21.79,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 21.79,
+      "end": 21.91,
+      "probability": 0.998
+    },
+    {
+      "word": "bridge",
+      "start": 21.91,
+      "end": 22.17,
+      "probability": 1.0
+    },
+    {
+      "word": "opens",
+      "start": 22.17,
+      "end": 22.61,
+      "probability": 0.999
+    },
+    {
+      "word": "like",
+      "start": 22.61,
+      "end": 22.91,
+      "probability": 0.988
+    },
+    {
+      "word": "a",
+      "start": 22.91,
+      "end": 23.07,
+      "probability": 1.0
+    },
+    {
+      "word": "pocket",
+      "start": 23.07,
+      "end": 23.37,
+      "probability": 1.0
+    },
+    {
+      "word": "knife.",
+      "start": 23.37,
+      "end": 23.65,
+      "probability": 0.709
+    },
+    {
+      "word": "In",
+      "start": 23.65,
+      "end": 24.43,
+      "probability": 0.749
+    },
+    {
+      "word": "under",
+      "start": 24.43,
+      "end": 24.65,
+      "probability": 0.995
+    },
+    {
+      "word": "5",
+      "start": 24.65,
+      "end": 24.99,
+      "probability": 0.322
+    },
+    {
+      "word": "minutes,",
+      "start": 24.99,
+      "end": 25.39,
+      "probability": 0.98
+    },
+    {
+      "word": "a",
+      "start": 25.65,
+      "end": 25.71,
+      "probability": 0.993
+    },
+    {
+      "word": "26",
+      "start": 25.71,
+      "end": 26.27,
+      "probability": 0.992
+    },
+    {
+      "word": "-meter",
+      "start": 26.27,
+      "end": 26.53,
+      "probability": 0.731
+    },
+    {
+      "word": "span",
+      "start": 26.53,
+      "end": 27.05,
+      "probability": 0.998
+    },
+    {
+      "word": "drops",
+      "start": 27.05,
+      "end": 27.43,
+      "probability": 0.997
+    },
+    {
+      "word": "across",
+      "start": 27.43,
+      "end": 27.81,
+      "probability": 0.997
+    },
+    {
+      "word": "a",
+      "start": 27.81,
+      "end": 28.07,
+      "probability": 0.997
+    },
+    {
+      "word": "ditch",
+      "start": 28.07,
+      "end": 28.29,
+      "probability": 1.0
+    },
+    {
+      "word": "up",
+      "start": 28.29,
+      "end": 28.53,
+      "probability": 0.965
+    },
+    {
+      "word": "to",
+      "start": 28.53,
+      "end": 28.71,
+      "probability": 0.998
+    },
+    {
+      "word": "24",
+      "start": 28.71,
+      "end": 29.25,
+      "probability": 0.995
+    },
+    {
+      "word": "meters",
+      "start": 29.25,
+      "end": 29.53,
+      "probability": 0.972
+    },
+    {
+      "word": "wide.",
+      "start": 29.53,
+      "end": 30.05,
+      "probability": 0.997
+    },
+    {
+      "word": "Then",
+      "start": 31.17,
+      "end": 31.41,
+      "probability": 0.994
+    },
+    {
+      "word": "70",
+      "start": 31.41,
+      "end": 31.85,
+      "probability": 0.818
+    },
+    {
+      "word": "-ton",
+      "start": 31.85,
+      "end": 32.03,
+      "probability": 0.945
+    },
+    {
+      "word": "tanks",
+      "start": 32.03,
+      "end": 32.49,
+      "probability": 0.993
+    },
+    {
+      "word": "roll",
+      "start": 32.49,
+      "end": 32.79,
+      "probability": 0.998
+    },
+    {
+      "word": "over",
+      "start": 32.79,
+      "end": 33.19,
+      "probability": 0.997
+    },
+    {
+      "word": "it,",
+      "start": 33.19,
+      "end": 33.39,
+      "probability": 0.997
+    },
+    {
+      "word": "one",
+      "start": 33.53,
+      "end": 33.71,
+      "probability": 0.998
+    },
+    {
+      "word": "after",
+      "start": 33.71,
+      "end": 33.99,
+      "probability": 0.999
+    },
+    {
+      "word": "another,",
+      "start": 33.99,
+      "end": 34.37,
+      "probability": 0.995
+    },
+    {
+      "word": "while",
+      "start": 34.55,
+      "end": 34.69,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 34.69,
+      "end": 34.87,
+      "probability": 0.998
+    },
+    {
+      "word": "bridge",
+      "start": 34.87,
+      "end": 35.07,
+      "probability": 0.995
+    },
+    {
+      "word": "sits",
+      "start": 35.07,
+      "end": 35.37,
+      "probability": 0.998
+    },
+    {
+      "word": "there",
+      "start": 35.37,
+      "end": 35.67,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 35.67,
+      "end": 35.85,
+      "probability": 0.993
+    },
+    {
+      "word": "takes",
+      "start": 35.85,
+      "end": 36.07,
+      "probability": 0.998
+    },
+    {
+      "word": "it.",
+      "start": 36.07,
+      "end": 36.37,
+      "probability": 1.0
+    },
+    {
+      "word": "When",
+      "start": 36.83,
+      "end": 37.01,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 37.01,
+      "end": 37.13,
+      "probability": 0.999
+    },
+    {
+      "word": "army",
+      "start": 37.13,
+      "end": 37.43,
+      "probability": 0.692
+    },
+    {
+      "word": "is",
+      "start": 37.43,
+      "end": 37.63,
+      "probability": 0.998
+    },
+    {
+      "word": "across,",
+      "start": 37.63,
+      "end": 38.05,
+      "probability": 0.993
+    },
+    {
+      "word": "the",
+      "start": 38.51,
+      "end": 38.61,
+      "probability": 0.998
+    },
+    {
+      "word": "bridge",
+      "start": 38.61,
+      "end": 38.83,
+      "probability": 0.99
+    },
+    {
+      "word": "tank",
+      "start": 38.83,
+      "end": 39.15,
+      "probability": 0.992
+    },
+    {
+      "word": "drives",
+      "start": 39.15,
+      "end": 39.57,
+      "probability": 0.998
+    },
+    {
+      "word": "over",
+      "start": 39.57,
+      "end": 39.93,
+      "probability": 0.999
+    },
+    {
+      "word": "its",
+      "start": 39.93,
+      "end": 40.11,
+      "probability": 0.987
+    },
+    {
+      "word": "own",
+      "start": 40.11,
+      "end": 40.41,
+      "probability": 0.996
+    },
+    {
+      "word": "bridge,",
+      "start": 40.41,
+      "end": 40.87,
+      "probability": 1.0
+    },
+    {
+      "word": "turns",
+      "start": 41.29,
+      "end": 41.61,
+      "probability": 0.999
+    },
+    {
+      "word": "around",
+      "start": 41.61,
+      "end": 42.05,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 42.05,
+      "end": 42.33,
+      "probability": 0.424
+    },
+    {
+      "word": "picks",
+      "start": 42.33,
+      "end": 42.53,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 42.53,
+      "end": 42.73,
+      "probability": 0.997
+    },
+    {
+      "word": "whole",
+      "start": 42.73,
+      "end": 42.95,
+      "probability": 0.999
+    },
+    {
+      "word": "thing",
+      "start": 42.95,
+      "end": 43.21,
+      "probability": 0.998
+    },
+    {
+      "word": "back",
+      "start": 43.21,
+      "end": 43.51,
+      "probability": 0.996
+    },
+    {
+      "word": "up.",
+      "start": 43.51,
+      "end": 43.79,
+      "probability": 0.999
+    },
+    {
+      "word": "In",
+      "start": 44.35,
+      "end": 44.53,
+      "probability": 0.998
+    },
+    {
+      "word": "under",
+      "start": 44.53,
+      "end": 44.79,
+      "probability": 0.998
+    },
+    {
+      "word": "10",
+      "start": 44.79,
+      "end": 45.05,
+      "probability": 0.946
+    },
+    {
+      "word": "minutes,",
+      "start": 45.05,
+      "end": 45.39,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 45.45,
+      "end": 45.63,
+      "probability": 0.999
+    },
+    {
+      "word": "road",
+      "start": 45.63,
+      "end": 45.87,
+      "probability": 1.0
+    },
+    {
+      "word": "is",
+      "start": 45.87,
+      "end": 46.09,
+      "probability": 0.998
+    },
+    {
+      "word": "gone",
+      "start": 46.09,
+      "end": 46.39,
+      "probability": 1.0
+    },
+    {
+      "word": "and",
+      "start": 46.39,
+      "end": 46.67,
+      "probability": 0.724
+    },
+    {
+      "word": "it",
+      "start": 46.67,
+      "end": 46.77,
+      "probability": 0.987
+    },
+    {
+      "word": "is",
+      "start": 46.77,
+      "end": 46.93,
+      "probability": 0.994
+    },
+    {
+      "word": "ready",
+      "start": 46.93,
+      "end": 47.17,
+      "probability": 0.999
+    },
+    {
+      "word": "for",
+      "start": 47.17,
+      "end": 47.41,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 47.41,
+      "end": 47.53,
+      "probability": 0.999
+    },
+    {
+      "word": "next",
+      "start": 47.53,
+      "end": 47.77,
+      "probability": 0.999
+    },
+    {
+      "word": "river.",
+      "start": 47.77,
+      "end": 48.09,
+      "probability": 0.995
+    },
+    {
+      "word": "The",
+      "start": 48.61,
+      "end": 48.83,
+      "probability": 0.998
+    },
+    {
+      "word": "strongest",
+      "start": 48.83,
+      "end": 49.25,
+      "probability": 0.999
+    },
+    {
+      "word": "tank",
+      "start": 49.25,
+      "end": 49.65,
+      "probability": 0.997
+    },
+    {
+      "word": "here",
+      "start": 49.65,
+      "end": 49.95,
+      "probability": 0.974
+    },
+    {
+      "word": "never",
+      "start": 49.95,
+      "end": 50.25,
+      "probability": 0.998
+    },
+    {
+      "word": "fired",
+      "start": 50.25,
+      "end": 50.67,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 50.67,
+      "end": 50.93,
+      "probability": 0.997
+    },
+    {
+      "word": "shot.",
+      "start": 50.93,
+      "end": 51.19,
+      "probability": 1.0
+    },
+    {
+      "word": "It",
+      "start": 51.19,
+      "end": 51.81,
+      "probability": 0.549
+    },
+    {
+      "word": "just",
+      "start": 51.81,
+      "end": 52.01,
+      "probability": 0.973
+    },
+    {
+      "word": "carried",
+      "start": 52.01,
+      "end": 52.41,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 52.41,
+      "end": 52.61,
+      "probability": 0.995
+    },
+    {
+      "word": "way",
+      "start": 52.61,
+      "end": 52.79,
+      "probability": 0.996
+    },
+    {
+      "word": "across.",
+      "start": 52.79,
+      "end": 53.31,
+      "probability": 0.995
+    },
+    {
+      "word": "Subscribe",
+      "start": 54.13,
+      "end": 54.51,
+      "probability": 0.993
+    },
+    {
+      "word": "for",
+      "start": 54.51,
+      "end": 54.79,
+      "probability": 0.996
+    },
+    {
+      "word": "machines",
+      "start": 54.79,
+      "end": 55.21,
+      "probability": 0.991
+    },
+    {
+      "word": "that",
+      "start": 55.21,
+      "end": 55.59,
+      "probability": 0.997
+    },
+    {
+      "word": "sound",
+      "start": 55.59,
+      "end": 56.01,
+      "probability": 0.991
+    },
+    {
+      "word": "fake",
+      "start": 56.01,
+      "end": 56.35,
+      "probability": 0.993
+    },
+    {
+      "word": "but",
+      "start": 56.35,
+      "end": 56.67,
+      "probability": 0.593
+    },
+    {
+      "word": "are",
+      "start": 56.67,
+      "end": 56.85,
+      "probability": 0.99
+    },
+    {
+      "word": "real.",
+      "start": 56.85,
+      "end": 57.17,
+      "probability": 0.987
+    }
+  ]
+}

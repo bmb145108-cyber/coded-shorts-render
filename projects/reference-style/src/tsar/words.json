@@ -1,0 +1,916 @@
+{
+  "words": [
+    {
+      "word": "Russia",
+      "start": 0.08,
+      "end": 0.72,
+      "probability": 0.903
+    },
+    {
+      "word": "built",
+      "start": 0.72,
+      "end": 0.92,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 0.92,
+      "end": 1.12,
+      "probability": 0.997
+    },
+    {
+      "word": "tank",
+      "start": 1.12,
+      "end": 1.34,
+      "probability": 0.998
+    },
+    {
+      "word": "on",
+      "start": 1.34,
+      "end": 1.6,
+      "probability": 0.997
+    },
+    {
+      "word": "bicycle",
+      "start": 1.6,
+      "end": 2.02,
+      "probability": 0.995
+    },
+    {
+      "word": "wheels",
+      "start": 2.02,
+      "end": 2.48,
+      "probability": 0.997
+    },
+    {
+      "word": "taller",
+      "start": 2.48,
+      "end": 2.82,
+      "probability": 0.974
+    },
+    {
+      "word": "than",
+      "start": 2.82,
+      "end": 3.12,
+      "probability": 0.998
+    },
+    {
+      "word": "a",
+      "start": 3.12,
+      "end": 3.24,
+      "probability": 0.997
+    },
+    {
+      "word": "house.",
+      "start": 3.24,
+      "end": 3.58,
+      "probability": 0.999
+    },
+    {
+      "word": "It",
+      "start": 4.12,
+      "end": 4.26,
+      "probability": 0.994
+    },
+    {
+      "word": "got",
+      "start": 4.26,
+      "end": 4.42,
+      "probability": 0.998
+    },
+    {
+      "word": "stuck",
+      "start": 4.42,
+      "end": 4.72,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 4.72,
+      "end": 4.92,
+      "probability": 0.999
+    },
+    {
+      "word": "minutes.",
+      "start": 4.92,
+      "end": 5.3,
+      "probability": 0.999
+    },
+    {
+      "word": "It",
+      "start": 5.82,
+      "end": 5.96,
+      "probability": 0.992
+    },
+    {
+      "word": "sounds",
+      "start": 5.96,
+      "end": 6.26,
+      "probability": 0.998
+    },
+    {
+      "word": "fake,",
+      "start": 6.26,
+      "end": 6.6,
+      "probability": 0.998
+    },
+    {
+      "word": "but",
+      "start": 6.84,
+      "end": 6.9,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 6.9,
+      "end": 7.04,
+      "probability": 0.984
+    },
+    {
+      "word": "1915,",
+      "start": 7.04,
+      "end": 7.72,
+      "probability": 0.997
+    },
+    {
+      "word": "this",
+      "start": 8.18,
+      "end": 8.26,
+      "probability": 0.998
+    },
+    {
+      "word": "was",
+      "start": 8.26,
+      "end": 8.46,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 8.46,
+      "end": 8.68,
+      "probability": 0.997
+    },
+    {
+      "word": "Tsar",
+      "start": 8.68,
+      "end": 8.94,
+      "probability": 0.697
+    },
+    {
+      "word": "Tank.",
+      "start": 8.94,
+      "end": 9.3,
+      "probability": 0.597
+    },
+    {
+      "word": "Engineer",
+      "start": 10.38,
+      "end": 10.38,
+      "probability": 0.958
+    },
+    {
+      "word": "Nikolai",
+      "start": 10.38,
+      "end": 10.86,
+      "probability": 0.792
+    },
+    {
+      "word": "Lebedenko",
+      "start": 10.86,
+      "end": 11.36,
+      "probability": 0.87
+    },
+    {
+      "word": "skipped",
+      "start": 11.36,
+      "end": 11.76,
+      "probability": 0.996
+    },
+    {
+      "word": "tracks.",
+      "start": 11.76,
+      "end": 12.24,
+      "probability": 0.99
+    },
+    {
+      "word": "Two",
+      "start": 12.86,
+      "end": 13.04,
+      "probability": 0.993
+    },
+    {
+      "word": "spoked",
+      "start": 13.04,
+      "end": 13.34,
+      "probability": 0.589
+    },
+    {
+      "word": "wheels",
+      "start": 13.34,
+      "end": 13.76,
+      "probability": 0.703
+    },
+    {
+      "word": "stood",
+      "start": 13.76,
+      "end": 14.04,
+      "probability": 0.985
+    },
+    {
+      "word": "9",
+      "start": 14.04,
+      "end": 14.4,
+      "probability": 0.379
+    },
+    {
+      "word": "meters",
+      "start": 14.4,
+      "end": 14.68,
+      "probability": 0.844
+    },
+    {
+      "word": "tall,",
+      "start": 14.68,
+      "end": 15.18,
+      "probability": 0.997
+    },
+    {
+      "word": "meant",
+      "start": 15.4,
+      "end": 15.52,
+      "probability": 0.995
+    },
+    {
+      "word": "to",
+      "start": 15.52,
+      "end": 15.7,
+      "probability": 0.998
+    },
+    {
+      "word": "roll",
+      "start": 15.7,
+      "end": 15.94,
+      "probability": 0.998
+    },
+    {
+      "word": "over",
+      "start": 15.94,
+      "end": 16.24,
+      "probability": 0.996
+    },
+    {
+      "word": "trenches",
+      "start": 16.24,
+      "end": 16.62,
+      "probability": 0.984
+    },
+    {
+      "word": "and",
+      "start": 16.62,
+      "end": 16.96,
+      "probability": 0.963
+    },
+    {
+      "word": "barbed",
+      "start": 16.96,
+      "end": 17.32,
+      "probability": 0.998
+    },
+    {
+      "word": "wire.",
+      "start": 17.32,
+      "end": 17.7,
+      "probability": 0.992
+    },
+    {
+      "word": "Between",
+      "start": 18.38,
+      "end": 18.62,
+      "probability": 0.997
+    },
+    {
+      "word": "them",
+      "start": 18.62,
+      "end": 18.9,
+      "probability": 0.997
+    },
+    {
+      "word": "hung",
+      "start": 18.9,
+      "end": 19.1,
+      "probability": 0.89
+    },
+    {
+      "word": "an",
+      "start": 19.1,
+      "end": 19.28,
+      "probability": 0.993
+    },
+    {
+      "word": "armored",
+      "start": 19.28,
+      "end": 19.62,
+      "probability": 0.989
+    },
+    {
+      "word": "hull",
+      "start": 19.62,
+      "end": 20.0,
+      "probability": 0.994
+    },
+    {
+      "word": "12",
+      "start": 20.0,
+      "end": 20.58,
+      "probability": 0.816
+    },
+    {
+      "word": "meters",
+      "start": 20.58,
+      "end": 20.9,
+      "probability": 0.988
+    },
+    {
+      "word": "wide,",
+      "start": 20.9,
+      "end": 21.38,
+      "probability": 0.998
+    },
+    {
+      "word": "about",
+      "start": 21.54,
+      "end": 21.72,
+      "probability": 0.999
+    },
+    {
+      "word": "60",
+      "start": 21.72,
+      "end": 22.16,
+      "probability": 0.985
+    },
+    {
+      "word": "tons.",
+      "start": 22.16,
+      "end": 22.48,
+      "probability": 0.981
+    },
+    {
+      "word": "Two",
+      "start": 22.48,
+      "end": 23.48,
+      "probability": 0.371
+    },
+    {
+      "word": "Maybach",
+      "start": 23.48,
+      "end": 23.96,
+      "probability": 0.785
+    },
+    {
+      "word": "engines,",
+      "start": 23.96,
+      "end": 24.42,
+      "probability": 0.937
+    },
+    {
+      "word": "240",
+      "start": 24.82,
+      "end": 25.52,
+      "probability": 0.979
+    },
+    {
+      "word": "horsepower",
+      "start": 25.52,
+      "end": 26.08,
+      "probability": 0.794
+    },
+    {
+      "word": "each,",
+      "start": 26.08,
+      "end": 26.5,
+      "probability": 0.997
+    },
+    {
+      "word": "should",
+      "start": 26.94,
+      "end": 27.12,
+      "probability": 0.997
+    },
+    {
+      "word": "have",
+      "start": 27.12,
+      "end": 27.26,
+      "probability": 0.914
+    },
+    {
+      "word": "driven",
+      "start": 27.26,
+      "end": 27.54,
+      "probability": 0.993
+    },
+    {
+      "word": "it",
+      "start": 27.54,
+      "end": 27.74,
+      "probability": 0.978
+    },
+    {
+      "word": "at",
+      "start": 27.74,
+      "end": 27.88,
+      "probability": 0.994
+    },
+    {
+      "word": "17",
+      "start": 27.88,
+      "end": 28.48,
+      "probability": 0.977
+    },
+    {
+      "word": "kilometers",
+      "start": 28.48,
+      "end": 28.96,
+      "probability": 0.708
+    },
+    {
+      "word": "an",
+      "start": 28.96,
+      "end": 29.36,
+      "probability": 0.921
+    },
+    {
+      "word": "hour.",
+      "start": 29.36,
+      "end": 29.7,
+      "probability": 0.999
+    },
+    {
+      "word": "But",
+      "start": 30.7,
+      "end": 30.9,
+      "probability": 0.963
+    },
+    {
+      "word": "steering",
+      "start": 30.9,
+      "end": 31.34,
+      "probability": 0.967
+    },
+    {
+      "word": "depended",
+      "start": 31.34,
+      "end": 31.78,
+      "probability": 0.994
+    },
+    {
+      "word": "on",
+      "start": 31.78,
+      "end": 32.04,
+      "probability": 0.997
+    },
+    {
+      "word": "one",
+      "start": 32.04,
+      "end": 32.3,
+      "probability": 0.994
+    },
+    {
+      "word": "tiny",
+      "start": 32.3,
+      "end": 32.64,
+      "probability": 0.98
+    },
+    {
+      "word": "rear",
+      "start": 32.64,
+      "end": 32.9,
+      "probability": 0.996
+    },
+    {
+      "word": "roller",
+      "start": 32.9,
+      "end": 33.26,
+      "probability": 0.988
+    },
+    {
+      "word": "1.5",
+      "start": 33.26,
+      "end": 33.94,
+      "probability": 0.99
+    },
+    {
+      "word": "meters",
+      "start": 33.94,
+      "end": 34.18,
+      "probability": 0.957
+    },
+    {
+      "word": "high.",
+      "start": 34.18,
+      "end": 34.62,
+      "probability": 0.998
+    },
+    {
+      "word": "At",
+      "start": 35.1,
+      "end": 35.3,
+      "probability": 0.993
+    },
+    {
+      "word": "its",
+      "start": 35.3,
+      "end": 35.44,
+      "probability": 0.983
+    },
+    {
+      "word": "first",
+      "start": 35.44,
+      "end": 35.64,
+      "probability": 0.997
+    },
+    {
+      "word": "test",
+      "start": 35.64,
+      "end": 35.96,
+      "probability": 0.998
+    },
+    {
+      "word": "near",
+      "start": 35.96,
+      "end": 36.2,
+      "probability": 0.982
+    },
+    {
+      "word": "Moscow,",
+      "start": 36.2,
+      "end": 36.64,
+      "probability": 0.998
+    },
+    {
+      "word": "that",
+      "start": 37.08,
+      "end": 37.32,
+      "probability": 0.993
+    },
+    {
+      "word": "roller",
+      "start": 37.32,
+      "end": 37.62,
+      "probability": 0.998
+    },
+    {
+      "word": "sank",
+      "start": 37.62,
+      "end": 37.96,
+      "probability": 0.999
+    },
+    {
+      "word": "into",
+      "start": 37.96,
+      "end": 38.24,
+      "probability": 0.996
+    },
+    {
+      "word": "soft",
+      "start": 38.24,
+      "end": 38.6,
+      "probability": 0.998
+    },
+    {
+      "word": "ground",
+      "start": 38.6,
+      "end": 38.98,
+      "probability": 0.998
+    },
+    {
+      "word": "almost",
+      "start": 38.98,
+      "end": 39.42,
+      "probability": 0.992
+    },
+    {
+      "word": "immediately.",
+      "start": 39.42,
+      "end": 40.0,
+      "probability": 0.999
+    },
+    {
+      "word": "The",
+      "start": 40.64,
+      "end": 40.82,
+      "probability": 0.996
+    },
+    {
+      "word": "giant",
+      "start": 40.82,
+      "end": 41.12,
+      "probability": 0.977
+    },
+    {
+      "word": "wheels",
+      "start": 41.12,
+      "end": 41.4,
+      "probability": 0.279
+    },
+    {
+      "word": "spun,",
+      "start": 41.4,
+      "end": 41.84,
+      "probability": 0.999
+    },
+    {
+      "word": "engines",
+      "start": 42.28,
+      "end": 42.46,
+      "probability": 0.932
+    },
+    {
+      "word": "strained,",
+      "start": 42.46,
+      "end": 43.02,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 43.2,
+      "end": 43.32,
+      "probability": 0.998
+    },
+    {
+      "word": "60",
+      "start": 43.32,
+      "end": 43.64,
+      "probability": 0.94
+    },
+    {
+      "word": "tons",
+      "start": 43.64,
+      "end": 43.96,
+      "probability": 0.945
+    },
+    {
+      "word": "went",
+      "start": 43.96,
+      "end": 44.24,
+      "probability": 0.998
+    },
+    {
+      "word": "nowhere.",
+      "start": 44.24,
+      "end": 44.66,
+      "probability": 0.988
+    },
+    {
+      "word": "The",
+      "start": 45.18,
+      "end": 45.36,
+      "probability": 0.998
+    },
+    {
+      "word": "project",
+      "start": 45.36,
+      "end": 45.68,
+      "probability": 0.999
+    },
+    {
+      "word": "was",
+      "start": 45.68,
+      "end": 45.94,
+      "probability": 0.999
+    },
+    {
+      "word": "canceled",
+      "start": 45.94,
+      "end": 46.36,
+      "probability": 0.708
+    },
+    {
+      "word": "within",
+      "start": 46.36,
+      "end": 46.68,
+      "probability": 0.996
+    },
+    {
+      "word": "weeks.",
+      "start": 46.68,
+      "end": 47.1,
+      "probability": 1.0
+    },
+    {
+      "word": "The",
+      "start": 47.64,
+      "end": 47.78,
+      "probability": 0.998
+    },
+    {
+      "word": "tank",
+      "start": 47.78,
+      "end": 48.0,
+      "probability": 0.998
+    },
+    {
+      "word": "rusted",
+      "start": 48.0,
+      "end": 48.36,
+      "probability": 0.987
+    },
+    {
+      "word": "in",
+      "start": 48.36,
+      "end": 48.56,
+      "probability": 0.992
+    },
+    {
+      "word": "the",
+      "start": 48.56,
+      "end": 48.68,
+      "probability": 0.999
+    },
+    {
+      "word": "forest",
+      "start": 48.68,
+      "end": 49.04,
+      "probability": 0.997
+    },
+    {
+      "word": "until",
+      "start": 49.04,
+      "end": 49.36,
+      "probability": 0.997
+    },
+    {
+      "word": "1923,",
+      "start": 49.36,
+      "end": 50.18,
+      "probability": 0.999
+    },
+    {
+      "word": "then",
+      "start": 50.62,
+      "end": 50.9,
+      "probability": 0.998
+    },
+    {
+      "word": "cut",
+      "start": 50.9,
+      "end": 51.12,
+      "probability": 0.996
+    },
+    {
+      "word": "up",
+      "start": 51.12,
+      "end": 51.28,
+      "probability": 0.997
+    },
+    {
+      "word": "for",
+      "start": 51.28,
+      "end": 51.48,
+      "probability": 0.998
+    },
+    {
+      "word": "scrap.",
+      "start": 51.48,
+      "end": 51.8,
+      "probability": 0.996
+    },
+    {
+      "word": "The",
+      "start": 51.8,
+      "end": 52.56,
+      "probability": 0.506
+    },
+    {
+      "word": "biggest",
+      "start": 52.56,
+      "end": 52.86,
+      "probability": 0.998
+    },
+    {
+      "word": "wheels",
+      "start": 52.86,
+      "end": 53.22,
+      "probability": 0.998
+    },
+    {
+      "word": "ever",
+      "start": 53.22,
+      "end": 53.58,
+      "probability": 0.996
+    },
+    {
+      "word": "fitted",
+      "start": 53.58,
+      "end": 53.9,
+      "probability": 0.997
+    },
+    {
+      "word": "to",
+      "start": 53.9,
+      "end": 54.12,
+      "probability": 0.997
+    },
+    {
+      "word": "a",
+      "start": 54.12,
+      "end": 54.24,
+      "probability": 0.996
+    },
+    {
+      "word": "tank",
+      "start": 54.24,
+      "end": 54.52,
+      "probability": 0.996
+    },
+    {
+      "word": "were",
+      "start": 54.52,
+      "end": 54.72,
+      "probability": 0.994
+    },
+    {
+      "word": "defeated",
+      "start": 54.72,
+      "end": 55.12,
+      "probability": 0.997
+    },
+    {
+      "word": "by",
+      "start": 55.12,
+      "end": 55.4,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 55.4,
+      "end": 55.56,
+      "probability": 0.999
+    },
+    {
+      "word": "smallest",
+      "start": 55.56,
+      "end": 56.0,
+      "probability": 0.997
+    },
+    {
+      "word": "one.",
+      "start": 56.0,
+      "end": 56.46,
+      "probability": 0.994
+    },
+    {
+      "word": "Subscribe",
+      "start": 57.02,
+      "end": 57.4,
+      "probability": 0.993
+    },
+    {
+      "word": "for",
+      "start": 57.4,
+      "end": 57.68,
+      "probability": 0.995
+    },
+    {
+      "word": "machines",
+      "start": 57.68,
+      "end": 58.12,
+      "probability": 0.993
+    },
+    {
+      "word": "that",
+      "start": 58.12,
+      "end": 58.46,
+      "probability": 0.998
+    },
+    {
+      "word": "sound",
+      "start": 58.46,
+      "end": 58.84,
+      "probability": 0.993
+    },
+    {
+      "word": "fake,",
+      "start": 58.84,
+      "end": 59.22,
+      "probability": 0.996
+    },
+    {
+      "word": "but",
+      "start": 59.48,
+      "end": 59.54,
+      "probability": 0.998
+    },
+    {
+      "word": "are",
+      "start": 59.54,
+      "end": 59.7,
+      "probability": 0.992
+    },
+    {
+      "word": "real.",
+      "start": 59.7,
+      "end": 60.02,
+      "probability": 0.993
+    }
+  ]
+}

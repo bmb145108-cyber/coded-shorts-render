@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const PILATUS_FRAMES = TOTAL;
 
@@ -108,34 +109,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// caption chunks timed to script beats until Kokoro word timings exist
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["For every two metres", 0, 1.2], ["forward, this train", 1.2, 2.2],
-  ["climbs one metre up.", 2.2, 3.4], ["This is Switzerland's", 3.4, 4.4],
-  ["Pilatus Railway,", 4.4, 5.4], ["the steepest cogwheel", 5.4, 6.6],
-  ["railway on Earth,", 6.6, 7.6], ["forty-eight percent.", 7.6, 8.8],
-  ["A normal train", 9, 10], ["would simply", 10, 10.9],
-  ["slide backwards.", 10.9, 12], ["Even a normal", 12, 12.9],
-  ["cogwheel train", 12.9, 13.9], ["has a problem here:", 13.9, 15],
-  ["its gear can climb", 15, 16.1], ["out of the rack,", 16.1, 17.1],
-  ["losing drive", 17.1, 18], ["and brakes.", 18, 18.9],
-  ["So engineer", 19, 19.8], ["Eduard Locher", 19.8, 20.8],
-  ["turned it sideways.", 20.8, 22], ["His rack sits flat", 22, 23.2],
-  ["between the rails,", 23.2, 24.2], ["teeth facing", 24.2, 25.1],
-  ["left and right.", 25.1, 26], ["Two horizontal", 26, 27],
-  ["cogwheels grip it", 27, 28.1], ["from both sides,", 28.1, 29.1],
-  ["pulling the car uphill", 29.1, 30.4], ["and locking it", 30.4, 31.4],
-  ["to the track,", 31.4, 32.3], ["even in brutal", 32.3, 33.2],
-  ["mountain wind.", 33.2, 34.2], ["The line climbs", 37, 38],
-  ["1,635 metres", 38, 39.2], ["in under", 39.2, 40],
-  ["five kilometres.", 40, 41.2], ["It opened in", 44, 45],
-  ["eighteen eighty-nine,", 45, 46.4], ["still uses Locher's", 47, 48.1],
-  ["system today,", 48.1, 49.1], ["forty-six passengers", 50, 51.3],
-  ["per car.", 51.3, 52.2], ["Other trains conquer", 53, 54.2],
-  ["mountains by going", 54.2, 55.2], ["around them.", 55.2, 56.1],
-  ["This one just bites", 56.1, 57.3], ["the mountain,", 57.3, 58.2],
-  ["and climbs straight", 58.2, 59.3], ["up its face.", 59.3, 60.4],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

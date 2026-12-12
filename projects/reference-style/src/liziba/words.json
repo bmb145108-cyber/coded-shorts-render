@@ -1,0 +1,928 @@
+{
+  "words": [
+    {
+      "word": "The",
+      "start": 0.05,
+      "end": 0.53,
+      "probability": 0.648
+    },
+    {
+      "word": "train",
+      "start": 0.53,
+      "end": 0.85,
+      "probability": 0.984
+    },
+    {
+      "word": "doesn't",
+      "start": 0.85,
+      "end": 1.21,
+      "probability": 0.985
+    },
+    {
+      "word": "stop",
+      "start": 1.21,
+      "end": 1.47,
+      "probability": 0.999
+    },
+    {
+      "word": "at",
+      "start": 1.47,
+      "end": 1.61,
+      "probability": 0.993
+    },
+    {
+      "word": "the",
+      "start": 1.61,
+      "end": 1.71,
+      "probability": 0.998
+    },
+    {
+      "word": "building,",
+      "start": 1.71,
+      "end": 2.03,
+      "probability": 0.998
+    },
+    {
+      "word": "it",
+      "start": 2.45,
+      "end": 2.59,
+      "probability": 0.979
+    },
+    {
+      "word": "drives",
+      "start": 2.59,
+      "end": 2.91,
+      "probability": 0.985
+    },
+    {
+      "word": "straight",
+      "start": 2.91,
+      "end": 3.31,
+      "probability": 0.996
+    },
+    {
+      "word": "through",
+      "start": 3.31,
+      "end": 3.63,
+      "probability": 0.99
+    },
+    {
+      "word": "it.",
+      "start": 3.63,
+      "end": 4.05,
+      "probability": 0.993
+    },
+    {
+      "word": "In",
+      "start": 4.35,
+      "end": 4.51,
+      "probability": 0.991
+    },
+    {
+      "word": "Chongqing,",
+      "start": 4.51,
+      "end": 4.99,
+      "probability": 0.967
+    },
+    {
+      "word": "China,",
+      "start": 5.13,
+      "end": 5.35,
+      "probability": 0.995
+    },
+    {
+      "word": "a",
+      "start": 5.65,
+      "end": 5.71,
+      "probability": 0.996
+    },
+    {
+      "word": "monorail",
+      "start": 5.71,
+      "end": 6.17,
+      "probability": 0.988
+    },
+    {
+      "word": "passes",
+      "start": 6.17,
+      "end": 6.53,
+      "probability": 0.998
+    },
+    {
+      "word": "through",
+      "start": 6.53,
+      "end": 6.91,
+      "probability": 0.99
+    },
+    {
+      "word": "floors",
+      "start": 6.91,
+      "end": 7.19,
+      "probability": 0.992
+    },
+    {
+      "word": "six,",
+      "start": 7.19,
+      "end": 7.61,
+      "probability": 0.732
+    },
+    {
+      "word": "seven",
+      "start": 7.83,
+      "end": 8.01,
+      "probability": 0.947
+    },
+    {
+      "word": "and",
+      "start": 8.17,
+      "end": 8.19,
+      "probability": 0.952
+    },
+    {
+      "word": "eight",
+      "start": 8.19,
+      "end": 8.35,
+      "probability": 0.996
+    },
+    {
+      "word": "of",
+      "start": 8.35,
+      "end": 8.47,
+      "probability": 0.992
+    },
+    {
+      "word": "a",
+      "start": 8.47,
+      "end": 8.61,
+      "probability": 0.987
+    },
+    {
+      "word": "nineteen-storey",
+      "start": 8.61,
+      "end": 9.43,
+      "probability": 0.957
+    },
+    {
+      "word": "apartment",
+      "start": 9.43,
+      "end": 9.95,
+      "probability": 0.998
+    },
+    {
+      "word": "block.",
+      "start": 9.95,
+      "end": 10.37,
+      "probability": 0.998
+    },
+    {
+      "word": "People",
+      "start": 10.89,
+      "end": 11.07,
+      "probability": 0.997
+    },
+    {
+      "word": "live",
+      "start": 11.07,
+      "end": 11.33,
+      "probability": 0.998
+    },
+    {
+      "word": "above",
+      "start": 11.33,
+      "end": 11.63,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 11.63,
+      "end": 11.81,
+      "probability": 0.997
+    },
+    {
+      "word": "tracks,",
+      "start": 11.81,
+      "end": 12.17,
+      "probability": 0.994
+    },
+    {
+      "word": "shops",
+      "start": 12.81,
+      "end": 12.87,
+      "probability": 0.994
+    },
+    {
+      "word": "sit",
+      "start": 12.87,
+      "end": 13.21,
+      "probability": 0.996
+    },
+    {
+      "word": "below",
+      "start": 13.21,
+      "end": 13.55,
+      "probability": 0.996
+    },
+    {
+      "word": "them,",
+      "start": 13.55,
+      "end": 13.87,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 14.01,
+      "end": 14.27,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 14.27,
+      "end": 14.43,
+      "probability": 0.997
+    },
+    {
+      "word": "station",
+      "start": 14.43,
+      "end": 14.83,
+      "probability": 0.998
+    },
+    {
+      "word": "is",
+      "start": 14.83,
+      "end": 15.05,
+      "probability": 0.998
+    },
+    {
+      "word": "inside",
+      "start": 15.05,
+      "end": 15.53,
+      "probability": 0.997
+    },
+    {
+      "word": "their",
+      "start": 15.53,
+      "end": 15.79,
+      "probability": 0.994
+    },
+    {
+      "word": "home.",
+      "start": 15.79,
+      "end": 16.09,
+      "probability": 0.998
+    },
+    {
+      "word": "It",
+      "start": 16.61,
+      "end": 16.71,
+      "probability": 0.997
+    },
+    {
+      "word": "looks",
+      "start": 16.71,
+      "end": 16.89,
+      "probability": 0.998
+    },
+    {
+      "word": "like",
+      "start": 16.89,
+      "end": 17.17,
+      "probability": 0.999
+    },
+    {
+      "word": "engineers",
+      "start": 17.17,
+      "end": 17.69,
+      "probability": 0.993
+    },
+    {
+      "word": "punched",
+      "start": 17.69,
+      "end": 18.11,
+      "probability": 0.993
+    },
+    {
+      "word": "a",
+      "start": 18.11,
+      "end": 18.31,
+      "probability": 0.999
+    },
+    {
+      "word": "hole",
+      "start": 18.31,
+      "end": 18.59,
+      "probability": 0.998
+    },
+    {
+      "word": "through",
+      "start": 18.59,
+      "end": 18.89,
+      "probability": 0.997
+    },
+    {
+      "word": "somebody's",
+      "start": 18.89,
+      "end": 19.45,
+      "probability": 0.995
+    },
+    {
+      "word": "living",
+      "start": 19.45,
+      "end": 19.65,
+      "probability": 1.0
+    },
+    {
+      "word": "room.",
+      "start": 19.65,
+      "end": 20.05,
+      "probability": 0.999
+    },
+    {
+      "word": "They",
+      "start": 20.59,
+      "end": 20.75,
+      "probability": 0.985
+    },
+    {
+      "word": "didn't.",
+      "start": 20.75,
+      "end": 21.17,
+      "probability": 1.0
+    },
+    {
+      "word": "The",
+      "start": 21.63,
+      "end": 21.85,
+      "probability": 0.997
+    },
+    {
+      "word": "building",
+      "start": 21.85,
+      "end": 22.19,
+      "probability": 0.997
+    },
+    {
+      "word": "and",
+      "start": 22.19,
+      "end": 22.41,
+      "probability": 0.999
+    },
+    {
+      "word": "station",
+      "start": 22.41,
+      "end": 22.83,
+      "probability": 0.995
+    },
+    {
+      "word": "were",
+      "start": 22.83,
+      "end": 23.07,
+      "probability": 0.998
+    },
+    {
+      "word": "designed",
+      "start": 23.07,
+      "end": 23.47,
+      "probability": 0.993
+    },
+    {
+      "word": "together",
+      "start": 23.47,
+      "end": 23.85,
+      "probability": 0.998
+    },
+    {
+      "word": "on",
+      "start": 23.85,
+      "end": 24.13,
+      "probability": 0.946
+    },
+    {
+      "word": "the",
+      "start": 24.13,
+      "end": 24.29,
+      "probability": 0.999
+    },
+    {
+      "word": "same",
+      "start": 24.29,
+      "end": 24.59,
+      "probability": 1.0
+    },
+    {
+      "word": "blueprint.",
+      "start": 24.59,
+      "end": 25.03,
+      "probability": 0.988
+    },
+    {
+      "word": "Chongqing",
+      "start": 25.03,
+      "end": 26.21,
+      "probability": 0.779
+    },
+    {
+      "word": "is",
+      "start": 26.21,
+      "end": 26.39,
+      "probability": 0.995
+    },
+    {
+      "word": "squeezed",
+      "start": 26.39,
+      "end": 26.81,
+      "probability": 0.991
+    },
+    {
+      "word": "between",
+      "start": 26.81,
+      "end": 27.33,
+      "probability": 0.997
+    },
+    {
+      "word": "mountains",
+      "start": 27.33,
+      "end": 27.79,
+      "probability": 0.992
+    },
+    {
+      "word": "and",
+      "start": 27.79,
+      "end": 28.09,
+      "probability": 0.999
+    },
+    {
+      "word": "rivers,",
+      "start": 28.09,
+      "end": 28.39,
+      "probability": 0.998
+    },
+    {
+      "word": "so",
+      "start": 28.69,
+      "end": 28.91,
+      "probability": 0.998
+    },
+    {
+      "word": "flat",
+      "start": 28.91,
+      "end": 29.31,
+      "probability": 0.995
+    },
+    {
+      "word": "land",
+      "start": 29.31,
+      "end": 29.65,
+      "probability": 0.964
+    },
+    {
+      "word": "is",
+      "start": 29.65,
+      "end": 29.89,
+      "probability": 0.998
+    },
+    {
+      "word": "precious.",
+      "start": 29.89,
+      "end": 30.33,
+      "probability": 0.999
+    },
+    {
+      "word": "Demolishing",
+      "start": 31.55,
+      "end": 32.01,
+      "probability": 0.978
+    },
+    {
+      "word": "homes",
+      "start": 32.01,
+      "end": 32.53,
+      "probability": 0.999
+    },
+    {
+      "word": "or",
+      "start": 32.53,
+      "end": 32.79,
+      "probability": 0.944
+    },
+    {
+      "word": "tunnelling",
+      "start": 32.79,
+      "end": 33.29,
+      "probability": 0.96
+    },
+    {
+      "word": "through",
+      "start": 33.29,
+      "end": 33.49,
+      "probability": 0.996
+    },
+    {
+      "word": "rock",
+      "start": 33.49,
+      "end": 33.81,
+      "probability": 0.984
+    },
+    {
+      "word": "would",
+      "start": 33.81,
+      "end": 34.01,
+      "probability": 0.994
+    },
+    {
+      "word": "have",
+      "start": 34.01,
+      "end": 34.13,
+      "probability": 0.92
+    },
+    {
+      "word": "cost",
+      "start": 34.13,
+      "end": 34.41,
+      "probability": 0.994
+    },
+    {
+      "word": "far",
+      "start": 34.41,
+      "end": 34.79,
+      "probability": 0.998
+    },
+    {
+      "word": "more.",
+      "start": 34.79,
+      "end": 35.17,
+      "probability": 0.999
+    },
+    {
+      "word": "Instead,",
+      "start": 35.73,
+      "end": 36.13,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 36.23,
+      "end": 36.41,
+      "probability": 0.999
+    },
+    {
+      "word": "track",
+      "start": 36.41,
+      "end": 36.65,
+      "probability": 0.96
+    },
+    {
+      "word": "stands",
+      "start": 36.65,
+      "end": 37.01,
+      "probability": 0.998
+    },
+    {
+      "word": "on",
+      "start": 37.01,
+      "end": 37.23,
+      "probability": 0.998
+    },
+    {
+      "word": "its",
+      "start": 37.23,
+      "end": 37.39,
+      "probability": 0.987
+    },
+    {
+      "word": "own",
+      "start": 37.39,
+      "end": 37.69,
+      "probability": 0.997
+    },
+    {
+      "word": "pillars,",
+      "start": 37.69,
+      "end": 38.17,
+      "probability": 0.995
+    },
+    {
+      "word": "separated",
+      "start": 38.33,
+      "end": 38.87,
+      "probability": 0.996
+    },
+    {
+      "word": "from",
+      "start": 38.87,
+      "end": 39.17,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 39.17,
+      "end": 39.29,
+      "probability": 0.991
+    },
+    {
+      "word": "apartments",
+      "start": 39.29,
+      "end": 39.71,
+      "probability": 0.984
+    },
+    {
+      "word": "by",
+      "start": 39.71,
+      "end": 40.01,
+      "probability": 0.993
+    },
+    {
+      "word": "a",
+      "start": 40.01,
+      "end": 40.15,
+      "probability": 0.995
+    },
+    {
+      "word": "twenty-centimetre",
+      "start": 40.15,
+      "end": 40.91,
+      "probability": 0.96
+    },
+    {
+      "word": "gap.",
+      "start": 40.91,
+      "end": 41.39,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 41.99,
+      "end": 42.21,
+      "probability": 0.998
+    },
+    {
+      "word": "train",
+      "start": 42.21,
+      "end": 42.49,
+      "probability": 0.998
+    },
+    {
+      "word": "also",
+      "start": 42.49,
+      "end": 42.87,
+      "probability": 0.997
+    },
+    {
+      "word": "rides",
+      "start": 42.87,
+      "end": 43.27,
+      "probability": 1.0
+    },
+    {
+      "word": "on",
+      "start": 43.27,
+      "end": 43.53,
+      "probability": 0.999
+    },
+    {
+      "word": "rubber",
+      "start": 43.53,
+      "end": 43.81,
+      "probability": 0.999
+    },
+    {
+      "word": "tyres,",
+      "start": 43.81,
+      "end": 44.35,
+      "probability": 0.988
+    },
+    {
+      "word": "not",
+      "start": 44.51,
+      "end": 44.67,
+      "probability": 0.999
+    },
+    {
+      "word": "steel",
+      "start": 44.67,
+      "end": 45.09,
+      "probability": 0.999
+    },
+    {
+      "word": "wheels.",
+      "start": 45.09,
+      "end": 45.53,
+      "probability": 0.996
+    },
+    {
+      "word": "So",
+      "start": 46.15,
+      "end": 46.35,
+      "probability": 0.987
+    },
+    {
+      "word": "when",
+      "start": 46.35,
+      "end": 46.45,
+      "probability": 0.811
+    },
+    {
+      "word": "it",
+      "start": 46.45,
+      "end": 46.61,
+      "probability": 0.999
+    },
+    {
+      "word": "glides",
+      "start": 46.61,
+      "end": 46.93,
+      "probability": 0.999
+    },
+    {
+      "word": "through,",
+      "start": 46.93,
+      "end": 47.35,
+      "probability": 0.994
+    },
+    {
+      "word": "residents",
+      "start": 47.61,
+      "end": 47.85,
+      "probability": 0.999
+    },
+    {
+      "word": "hear",
+      "start": 47.85,
+      "end": 48.21,
+      "probability": 0.992
+    },
+    {
+      "word": "about",
+      "start": 48.21,
+      "end": 48.51,
+      "probability": 0.998
+    },
+    {
+      "word": "sixty",
+      "start": 48.51,
+      "end": 48.95,
+      "probability": 0.988
+    },
+    {
+      "word": "decibels,",
+      "start": 48.95,
+      "end": 49.47,
+      "probability": 0.99
+    },
+    {
+      "word": "roughly",
+      "start": 49.69,
+      "end": 49.97,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 49.97,
+      "end": 50.17,
+      "probability": 0.995
+    },
+    {
+      "word": "dishwasher.",
+      "start": 50.17,
+      "end": 50.67,
+      "probability": 0.988
+    },
+    {
+      "word": "The",
+      "start": 50.67,
+      "end": 51.45,
+      "probability": 0.534
+    },
+    {
+      "word": "building",
+      "start": 51.45,
+      "end": 51.81,
+      "probability": 0.986
+    },
+    {
+      "word": "barely",
+      "start": 51.81,
+      "end": 52.27,
+      "probability": 0.998
+    },
+    {
+      "word": "shakes,",
+      "start": 52.27,
+      "end": 52.79,
+      "probability": 0.998
+    },
+    {
+      "word": "dinner",
+      "start": 53.41,
+      "end": 53.53,
+      "probability": 0.973
+    },
+    {
+      "word": "stays",
+      "start": 53.53,
+      "end": 53.99,
+      "probability": 0.997
+    },
+    {
+      "word": "on",
+      "start": 53.99,
+      "end": 54.27,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 54.27,
+      "end": 54.39,
+      "probability": 0.998
+    },
+    {
+      "word": "table.",
+      "start": 54.39,
+      "end": 54.75,
+      "probability": 0.999
+    },
+    {
+      "word": "Their",
+      "start": 55.21,
+      "end": 55.39,
+      "probability": 0.913
+    },
+    {
+      "word": "commute.",
+      "start": 55.39,
+      "end": 55.69,
+      "probability": 0.779
+    },
+    {
+      "word": "Take",
+      "start": 56.29,
+      "end": 56.57,
+      "probability": 0.994
+    },
+    {
+      "word": "the",
+      "start": 56.57,
+      "end": 56.79,
+      "probability": 0.997
+    },
+    {
+      "word": "lift",
+      "start": 56.79,
+      "end": 57.03,
+      "probability": 0.965
+    },
+    {
+      "word": "downstairs",
+      "start": 57.03,
+      "end": 57.67,
+      "probability": 0.944
+    },
+    {
+      "word": "and",
+      "start": 57.67,
+      "end": 58.11,
+      "probability": 0.922
+    },
+    {
+      "word": "catch",
+      "start": 58.11,
+      "end": 58.31,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 58.31,
+      "end": 58.55,
+      "probability": 0.999
+    },
+    {
+      "word": "train",
+      "start": 58.55,
+      "end": 58.91,
+      "probability": 0.998
+    },
+    {
+      "word": "inside",
+      "start": 58.91,
+      "end": 59.33,
+      "probability": 0.993
+    },
+    {
+      "word": "their",
+      "start": 59.33,
+      "end": 59.57,
+      "probability": 0.992
+    },
+    {
+      "word": "own",
+      "start": 59.57,
+      "end": 59.81,
+      "probability": 0.998
+    },
+    {
+      "word": "building.",
+      "start": 59.81,
+      "end": 60.19,
+      "probability": 0.999
+    }
+  ]
+}

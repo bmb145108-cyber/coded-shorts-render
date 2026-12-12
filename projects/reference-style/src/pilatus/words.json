@@ -1,0 +1,916 @@
+{
+ "words": [
+  {
+   "word": "For",
+   "start": 0.02,
+   "end": 0.46,
+   "probability": 0.589
+  },
+  {
+   "word": "every",
+   "start": 0.46,
+   "end": 0.74,
+   "probability": 0.997
+  },
+  {
+   "word": "two",
+   "start": 0.74,
+   "end": 1.02,
+   "probability": 0.601
+  },
+  {
+   "word": "metres",
+   "start": 1.02,
+   "end": 1.28,
+   "probability": 0.893
+  },
+  {
+   "word": "forward,",
+   "start": 1.28,
+   "end": 1.7,
+   "probability": 0.993
+  },
+  {
+   "word": "this",
+   "start": 1.9,
+   "end": 1.98,
+   "probability": 0.994
+  },
+  {
+   "word": "train",
+   "start": 1.98,
+   "end": 2.28,
+   "probability": 0.993
+  },
+  {
+   "word": "climbs",
+   "start": 2.28,
+   "end": 2.64,
+   "probability": 0.996
+  },
+  {
+   "word": "one",
+   "start": 2.64,
+   "end": 2.92,
+   "probability": 0.93
+  },
+  {
+   "word": "metre",
+   "start": 2.92,
+   "end": 3.18,
+   "probability": 0.985
+  },
+  {
+   "word": "up.",
+   "start": 3.18,
+   "end": 3.54,
+   "probability": 0.998
+  },
+  {
+   "word": "This",
+   "start": 4.08,
+   "end": 4.18,
+   "probability": 0.993
+  },
+  {
+   "word": "is",
+   "start": 4.18,
+   "end": 4.38,
+   "probability": 0.999
+  },
+  {
+   "word": "Switzerland's",
+   "start": 4.38,
+   "end": 5.04,
+   "probability": 0.986
+  },
+  {
+   "word": "Pilatus",
+   "start": 5.04,
+   "end": 5.46,
+   "probability": 0.822
+  },
+  {
+   "word": "Railway,",
+   "start": 5.46,
+   "end": 5.88,
+   "probability": 0.572
+  },
+  {
+   "word": "the",
+   "start": 6.5,
+   "end": 6.58,
+   "probability": 0.995
+  },
+  {
+   "word": "steepest",
+   "start": 6.58,
+   "end": 7.18,
+   "probability": 0.999
+  },
+  {
+   "word": "cogwheel",
+   "start": 7.18,
+   "end": 7.54,
+   "probability": 0.966
+  },
+  {
+   "word": "railway",
+   "start": 7.54,
+   "end": 8.04,
+   "probability": 0.991
+  },
+  {
+   "word": "on",
+   "start": 8.04,
+   "end": 8.34,
+   "probability": 0.998
+  },
+  {
+   "word": "Earth,",
+   "start": 8.34,
+   "end": 8.6,
+   "probability": 0.42
+  },
+  {
+   "word": "with",
+   "start": 8.92,
+   "end": 9.12,
+   "probability": 0.998
+  },
+  {
+   "word": "a",
+   "start": 9.12,
+   "end": 9.26,
+   "probability": 0.996
+  },
+  {
+   "word": "maximum",
+   "start": 9.26,
+   "end": 9.7,
+   "probability": 0.998
+  },
+  {
+   "word": "gradient",
+   "start": 9.7,
+   "end": 10.16,
+   "probability": 0.995
+  },
+  {
+   "word": "of",
+   "start": 10.16,
+   "end": 10.44,
+   "probability": 0.998
+  },
+  {
+   "word": "48%.",
+   "start": 10.44,
+   "end": 11.54,
+   "probability": 0.863
+  },
+  {
+   "word": "A",
+   "start": 11.54,
+   "end": 12.14,
+   "probability": 0.994
+  },
+  {
+   "word": "normal",
+   "start": 12.14,
+   "end": 12.46,
+   "probability": 0.999
+  },
+  {
+   "word": "train",
+   "start": 12.46,
+   "end": 12.86,
+   "probability": 0.997
+  },
+  {
+   "word": "would",
+   "start": 12.86,
+   "end": 13.08,
+   "probability": 0.996
+  },
+  {
+   "word": "simply",
+   "start": 13.08,
+   "end": 13.42,
+   "probability": 0.998
+  },
+  {
+   "word": "slide",
+   "start": 13.42,
+   "end": 13.78,
+   "probability": 0.998
+  },
+  {
+   "word": "backwards.",
+   "start": 13.78,
+   "end": 14.3,
+   "probability": 0.994
+  },
+  {
+   "word": "Even",
+   "start": 14.98,
+   "end": 15.18,
+   "probability": 0.996
+  },
+  {
+   "word": "a",
+   "start": 15.18,
+   "end": 15.36,
+   "probability": 0.998
+  },
+  {
+   "word": "normal",
+   "start": 15.36,
+   "end": 15.7,
+   "probability": 0.997
+  },
+  {
+   "word": "cogwheel",
+   "start": 15.7,
+   "end": 16.24,
+   "probability": 0.985
+  },
+  {
+   "word": "train",
+   "start": 16.24,
+   "end": 16.6,
+   "probability": 0.998
+  },
+  {
+   "word": "has",
+   "start": 16.6,
+   "end": 16.86,
+   "probability": 0.998
+  },
+  {
+   "word": "a",
+   "start": 16.86,
+   "end": 17.0,
+   "probability": 0.999
+  },
+  {
+   "word": "problem",
+   "start": 17.0,
+   "end": 17.3,
+   "probability": 1.0
+  },
+  {
+   "word": "here.",
+   "start": 17.3,
+   "end": 17.64,
+   "probability": 0.991
+  },
+  {
+   "word": "On",
+   "start": 18.06,
+   "end": 18.18,
+   "probability": 0.996
+  },
+  {
+   "word": "a",
+   "start": 18.18,
+   "end": 18.32,
+   "probability": 0.997
+  },
+  {
+   "word": "slope",
+   "start": 18.32,
+   "end": 18.52,
+   "probability": 0.999
+  },
+  {
+   "word": "this",
+   "start": 18.52,
+   "end": 18.78,
+   "probability": 0.995
+  },
+  {
+   "word": "steep,",
+   "start": 18.78,
+   "end": 19.16,
+   "probability": 0.998
+  },
+  {
+   "word": "its",
+   "start": 19.5,
+   "end": 19.68,
+   "probability": 0.947
+  },
+  {
+   "word": "gear",
+   "start": 19.68,
+   "end": 19.94,
+   "probability": 0.998
+  },
+  {
+   "word": "can",
+   "start": 19.94,
+   "end": 20.18,
+   "probability": 0.998
+  },
+  {
+   "word": "climb",
+   "start": 20.18,
+   "end": 20.44,
+   "probability": 0.999
+  },
+  {
+   "word": "out",
+   "start": 20.44,
+   "end": 20.62,
+   "probability": 0.999
+  },
+  {
+   "word": "of",
+   "start": 20.62,
+   "end": 20.72,
+   "probability": 0.992
+  },
+  {
+   "word": "the",
+   "start": 20.72,
+   "end": 20.82,
+   "probability": 0.997
+  },
+  {
+   "word": "toothed",
+   "start": 20.82,
+   "end": 21.18,
+   "probability": 0.99
+  },
+  {
+   "word": "rack,",
+   "start": 21.18,
+   "end": 21.48,
+   "probability": 0.994
+  },
+  {
+   "word": "losing",
+   "start": 21.96,
+   "end": 22.2,
+   "probability": 0.988
+  },
+  {
+   "word": "both",
+   "start": 22.2,
+   "end": 22.54,
+   "probability": 0.999
+  },
+  {
+   "word": "drive",
+   "start": 22.54,
+   "end": 23.0,
+   "probability": 0.992
+  },
+  {
+   "word": "and",
+   "start": 23.0,
+   "end": 23.4,
+   "probability": 0.996
+  },
+  {
+   "word": "brakes.",
+   "start": 23.4,
+   "end": 23.74,
+   "probability": 0.896
+  },
+  {
+   "word": "So",
+   "start": 24.4,
+   "end": 24.62,
+   "probability": 0.996
+  },
+  {
+   "word": "engineer",
+   "start": 24.62,
+   "end": 25.06,
+   "probability": 0.664
+  },
+  {
+   "word": "Eduard",
+   "start": 25.06,
+   "end": 25.6,
+   "probability": 0.766
+  },
+  {
+   "word": "Locher",
+   "start": 25.6,
+   "end": 26.02,
+   "probability": 0.586
+  },
+  {
+   "word": "turned",
+   "start": 26.02,
+   "end": 26.32,
+   "probability": 0.993
+  },
+  {
+   "word": "the",
+   "start": 26.32,
+   "end": 26.5,
+   "probability": 0.998
+  },
+  {
+   "word": "whole",
+   "start": 26.5,
+   "end": 26.72,
+   "probability": 0.998
+  },
+  {
+   "word": "idea",
+   "start": 26.72,
+   "end": 27.18,
+   "probability": 0.999
+  },
+  {
+   "word": "sideways.",
+   "start": 27.18,
+   "end": 27.64,
+   "probability": 0.988
+  },
+  {
+   "word": "His",
+   "start": 28.38,
+   "end": 28.98,
+   "probability": 0.095
+  },
+  {
+   "word": "rack",
+   "start": 28.98,
+   "end": 29.28,
+   "probability": 0.953
+  },
+  {
+   "word": "sits",
+   "start": 29.28,
+   "end": 29.56,
+   "probability": 0.993
+  },
+  {
+   "word": "flat",
+   "start": 29.56,
+   "end": 29.92,
+   "probability": 0.995
+  },
+  {
+   "word": "between",
+   "start": 29.92,
+   "end": 30.22,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 30.22,
+   "end": 30.36,
+   "probability": 0.996
+  },
+  {
+   "word": "rails,",
+   "start": 30.36,
+   "end": 30.76,
+   "probability": 0.998
+  },
+  {
+   "word": "with",
+   "start": 31.08,
+   "end": 31.2,
+   "probability": 0.995
+  },
+  {
+   "word": "teeth",
+   "start": 31.2,
+   "end": 31.5,
+   "probability": 0.998
+  },
+  {
+   "word": "facing",
+   "start": 31.5,
+   "end": 31.9,
+   "probability": 0.997
+  },
+  {
+   "word": "left",
+   "start": 31.9,
+   "end": 32.18,
+   "probability": 0.995
+  },
+  {
+   "word": "and",
+   "start": 32.18,
+   "end": 32.44,
+   "probability": 0.997
+  },
+  {
+   "word": "right.",
+   "start": 32.44,
+   "end": 32.72,
+   "probability": 0.999
+  },
+  {
+   "word": "Two",
+   "start": 33.38,
+   "end": 33.54,
+   "probability": 0.992
+  },
+  {
+   "word": "horizontal",
+   "start": 33.54,
+   "end": 34.12,
+   "probability": 0.996
+  },
+  {
+   "word": "cogwheels",
+   "start": 34.12,
+   "end": 34.8,
+   "probability": 0.765
+  },
+  {
+   "word": "grip",
+   "start": 34.8,
+   "end": 35.04,
+   "probability": 0.998
+  },
+  {
+   "word": "it",
+   "start": 35.04,
+   "end": 35.18,
+   "probability": 0.996
+  },
+  {
+   "word": "from",
+   "start": 35.18,
+   "end": 35.36,
+   "probability": 0.997
+  },
+  {
+   "word": "both",
+   "start": 35.36,
+   "end": 35.58,
+   "probability": 0.999
+  },
+  {
+   "word": "sides,",
+   "start": 35.58,
+   "end": 36.1,
+   "probability": 0.999
+  },
+  {
+   "word": "pulling",
+   "start": 36.44,
+   "end": 36.64,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 36.64,
+   "end": 36.84,
+   "probability": 0.999
+  },
+  {
+   "word": "car",
+   "start": 36.84,
+   "end": 37.02,
+   "probability": 0.998
+  },
+  {
+   "word": "uphill",
+   "start": 37.02,
+   "end": 37.42,
+   "probability": 0.995
+  },
+  {
+   "word": "and",
+   "start": 37.42,
+   "end": 37.66,
+   "probability": 0.977
+  },
+  {
+   "word": "locking",
+   "start": 37.66,
+   "end": 37.94,
+   "probability": 0.999
+  },
+  {
+   "word": "it",
+   "start": 37.94,
+   "end": 38.12,
+   "probability": 0.981
+  },
+  {
+   "word": "to",
+   "start": 38.12,
+   "end": 38.24,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 38.24,
+   "end": 38.34,
+   "probability": 0.998
+  },
+  {
+   "word": "track,",
+   "start": 38.34,
+   "end": 38.68,
+   "probability": 0.998
+  },
+  {
+   "word": "even",
+   "start": 39.14,
+   "end": 39.38,
+   "probability": 0.999
+  },
+  {
+   "word": "in",
+   "start": 39.38,
+   "end": 39.6,
+   "probability": 0.998
+  },
+  {
+   "word": "brutal",
+   "start": 39.6,
+   "end": 39.9,
+   "probability": 0.995
+  },
+  {
+   "word": "mountain",
+   "start": 39.9,
+   "end": 40.28,
+   "probability": 0.996
+  },
+  {
+   "word": "wind.",
+   "start": 40.28,
+   "end": 40.68,
+   "probability": 0.997
+  },
+  {
+   "word": "The",
+   "start": 41.26,
+   "end": 41.5,
+   "probability": 0.996
+  },
+  {
+   "word": "line",
+   "start": 41.5,
+   "end": 41.76,
+   "probability": 0.965
+  },
+  {
+   "word": "climbs",
+   "start": 41.76,
+   "end": 42.14,
+   "probability": 0.999
+  },
+  {
+   "word": "1,635",
+   "start": 42.14,
+   "end": 43.48,
+   "probability": 1.0
+  },
+  {
+   "word": "metres",
+   "start": 43.48,
+   "end": 44.26,
+   "probability": 0.906
+  },
+  {
+   "word": "in",
+   "start": 44.26,
+   "end": 44.52,
+   "probability": 0.886
+  },
+  {
+   "word": "under",
+   "start": 44.52,
+   "end": 44.7,
+   "probability": 0.999
+  },
+  {
+   "word": "5",
+   "start": 44.7,
+   "end": 45.04,
+   "probability": 0.588
+  },
+  {
+   "word": "kilometres.",
+   "start": 45.04,
+   "end": 45.5,
+   "probability": 0.887
+  },
+  {
+   "word": "It",
+   "start": 46.18,
+   "end": 46.38,
+   "probability": 0.996
+  },
+  {
+   "word": "opened",
+   "start": 46.38,
+   "end": 46.66,
+   "probability": 0.999
+  },
+  {
+   "word": "in",
+   "start": 46.66,
+   "end": 46.84,
+   "probability": 0.998
+  },
+  {
+   "word": "1889,",
+   "start": 46.84,
+   "end": 47.64,
+   "probability": 0.997
+  },
+  {
+   "word": "still",
+   "start": 48.38,
+   "end": 48.62,
+   "probability": 0.999
+  },
+  {
+   "word": "uses",
+   "start": 48.62,
+   "end": 49.02,
+   "probability": 0.997
+  },
+  {
+   "word": "Locher's",
+   "start": 49.02,
+   "end": 49.58,
+   "probability": 0.617
+  },
+  {
+   "word": "system",
+   "start": 49.58,
+   "end": 49.8,
+   "probability": 0.935
+  },
+  {
+   "word": "today,",
+   "start": 49.8,
+   "end": 50.2,
+   "probability": 0.997
+  },
+  {
+   "word": "and",
+   "start": 50.54,
+   "end": 50.74,
+   "probability": 0.999
+  },
+  {
+   "word": "carries",
+   "start": 50.74,
+   "end": 51.08,
+   "probability": 0.998
+  },
+  {
+   "word": "46",
+   "start": 51.08,
+   "end": 51.7,
+   "probability": 0.994
+  },
+  {
+   "word": "passengers",
+   "start": 51.7,
+   "end": 52.34,
+   "probability": 0.999
+  },
+  {
+   "word": "per",
+   "start": 52.34,
+   "end": 52.64,
+   "probability": 0.998
+  },
+  {
+   "word": "car.",
+   "start": 52.64,
+   "end": 52.98,
+   "probability": 0.999
+  },
+  {
+   "word": "Other",
+   "start": 53.66,
+   "end": 53.86,
+   "probability": 0.997
+  },
+  {
+   "word": "trains",
+   "start": 53.86,
+   "end": 54.32,
+   "probability": 0.997
+  },
+  {
+   "word": "conquer",
+   "start": 54.32,
+   "end": 54.84,
+   "probability": 0.995
+  },
+  {
+   "word": "mountains",
+   "start": 54.84,
+   "end": 55.28,
+   "probability": 0.996
+  },
+  {
+   "word": "by",
+   "start": 55.28,
+   "end": 55.56,
+   "probability": 0.998
+  },
+  {
+   "word": "going",
+   "start": 55.56,
+   "end": 55.82,
+   "probability": 1.0
+  },
+  {
+   "word": "around",
+   "start": 55.82,
+   "end": 56.16,
+   "probability": 0.999
+  },
+  {
+   "word": "them.",
+   "start": 56.16,
+   "end": 56.46,
+   "probability": 0.998
+  },
+  {
+   "word": "This",
+   "start": 56.46,
+   "end": 57.52,
+   "probability": 0.917
+  },
+  {
+   "word": "one",
+   "start": 57.52,
+   "end": 57.74,
+   "probability": 0.993
+  },
+  {
+   "word": "just",
+   "start": 57.74,
+   "end": 57.92,
+   "probability": 0.987
+  },
+  {
+   "word": "bites",
+   "start": 57.92,
+   "end": 58.22,
+   "probability": 0.998
+  },
+  {
+   "word": "the",
+   "start": 58.22,
+   "end": 58.46,
+   "probability": 0.999
+  },
+  {
+   "word": "mountain",
+   "start": 58.46,
+   "end": 58.78,
+   "probability": 0.996
+  },
+  {
+   "word": "and",
+   "start": 58.78,
+   "end": 59.26,
+   "probability": 0.905
+  },
+  {
+   "word": "climbs",
+   "start": 59.26,
+   "end": 59.6,
+   "probability": 0.968
+  },
+  {
+   "word": "straight",
+   "start": 59.6,
+   "end": 59.96,
+   "probability": 0.987
+  },
+  {
+   "word": "up",
+   "start": 59.96,
+   "end": 60.12,
+   "probability": 0.998
+  },
+  {
+   "word": "its",
+   "start": 60.12,
+   "end": 60.3,
+   "probability": 0.974
+  },
+  {
+   "word": "face.",
+   "start": 60.3,
+   "end": 60.56,
+   "probability": 0.999
+  }
+ ]
+}

@@ -14,6 +14,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const BRIDGE_TANK_FRAMES = TOTAL;
 
@@ -109,36 +110,12 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
 // caption chunks timed to script beats until Kokoro word timings exist
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  ["The river stopped", 0, 1.2], ["the army.", 1.2, 2.0],
-  ["So this tank", 2.0, 2.9], ["unfolded a bridge.", 2.9, 4.2],
-  ["It sounds fake,", 4.2, 5.4], ["but this is an", 5.4, 6.3],
-  ["armoured vehicle-", 6.3, 7.4], ["launched bridge,", 7.4, 8.6],
-  ["or AVLB.", 8.6, 9.8],
-  ["Engineers took a tank,", 10, 11.4], ["removed its turret", 11.4, 12.7],
-  ["and gun,", 12.7, 13.5], ["and stacked a folding", 13.5, 14.9],
-  ["steel bridge on top", 14.9, 16.2], ["instead.", 16.2, 17.2],
-  ["At the gap,", 17.2, 18.1], ["the crew stays", 18.1, 19.1],
-  ["inside the armour.", 19.1, 20.5], ["A spade digs in,", 20.5, 21.8],
-  ["hydraulics lift,", 21.8, 23.0], ["and the bridge opens", 23.0, 24.4],
-  ["like a pocketknife.", 24.4, 25.8],
-  ["In under five minutes,", 26, 27.5], ["a twenty-six metre span", 27.5, 29.2],
-  ["drops across a ditch", 29.2, 30.6], ["up to twenty-four", 30.6, 31.8],
-  ["metres wide.", 31.8, 32.9],
-  ["Then seventy-ton tanks", 33, 34.5], ["roll over it,", 34.5, 35.6],
-  ["one after another,", 35.6, 37.0], ["while the bridge", 37.0, 38.1],
-  ["sits there", 38.1, 39.0], ["and takes it.", 39.0, 40.1],
-  ["When the army", 40.5, 41.5], ["is across,", 41.5, 42.4],
-  ["the bridge tank drives", 42.4, 43.8], ["over its own bridge,", 43.8, 45.2],
-  ["turns around,", 45.2, 46.2], ["and picks the whole", 46.2, 47.5],
-  ["thing back up.", 47.5, 48.6],
-  ["In under ten minutes,", 49, 50.5], ["the road is gone,", 50.5, 51.7],
-  ["and it is ready", 51.7, 52.8], ["for the next river.", 52.8, 54.2],
-  ["The strongest tank here", 54.5, 56.0], ["never fired a shot.", 56.0, 57.3],
-  ["It just carried", 57.3, 58.4], ["the way across.", 58.4, 59.6],
-  ["Subscribe for machines", 59.8, 61.0], ["that sound fake,", 61.0, 61.8],
-  ["but are real.", 61.8, 62],
-].map(([text, a, b]) => ({ text: text as string, a: a as number, b: b as number }));
+const WORDS = (wordsData as { words: { word: string; start: number; end: number }[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

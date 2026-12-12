@@ -19,6 +19,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const DD_FRAMES = TOTAL;
 
@@ -113,51 +114,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// TODO(voice): replace estimated chunk timings with faster-whisper words.json
-// once Kokoro voice is generated (Panama pattern). Text = script narration.
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  { text: "They raised a canvas wall", a: 0.1, b: 1.6 },
-  { text: "around a thirty-ton tank,", a: 1.6, b: 3.0 },
-  { text: "then drove it straight", a: 3.0, b: 4.2 },
-  { text: "into the sea.", a: 4.2, b: 5.2 },
-  { text: "It sounds fake, but", a: 5.2, b: 6.6 },
-  { text: "on D-Day, this Sherman", a: 6.6, b: 8.0 },
-  { text: "was built to swim.", a: 8.0, b: 9.2 },
-  { text: "Engineers called it Duplex Drive,", a: 9.2, b: 11.2 },
-  { text: "or DD for short.", a: 11.2, b: 12.4 },
-  { text: "A folding canvas screen", a: 12.4, b: 14.0 },
-  { text: "turned the tank into", a: 14.0, b: 15.2 },
-  { text: "a floating box.", a: 15.2, b: 16.4 },
-  { text: "Compressed air held", a: 16.4, b: 17.8 },
-  { text: "the screen up, while", a: 17.8, b: 19.2 },
-  { text: "two propellers pushed it", a: 19.2, b: 20.8 },
-  { text: "through the water at", a: 20.8, b: 22.2 },
-  { text: "about four knots.", a: 22.2, b: 23.4 },
-  { text: "Only the turret peeked", a: 23.4, b: 25.0 },
-  { text: "above the waves, so", a: 25.0, b: 26.4 },
-  { text: "the crew steered almost blind,", a: 26.4, b: 28.4 },
-  { text: "with the sea slapping", a: 28.4, b: 29.8 },
-  { text: "inches from the top.", a: 29.8, b: 31.0 },
-  { text: "At Utah Beach,", a: 31.0, b: 32.2 },
-  { text: "twenty-eight of thirty-two", a: 32.2, b: 34.0 },
-  { text: "reached the sand.", a: 34.0, b: 35.2 },
-  { text: "But off Omaha,", a: 35.2, b: 36.4 },
-  { text: "rough waves swamped", a: 36.4, b: 37.8 },
-  { text: "the screens, and twenty-seven", a: 37.8, b: 39.8 },
-  { text: "of twenty-nine launched tanks", a: 39.8, b: 41.8 },
-  { text: "sank.", a: 41.8, b: 42.8 },
-  { text: "When the survivors", a: 42.8, b: 44.2 },
-  { text: "touched land, the screen", a: 44.2, b: 45.8 },
-  { text: "dropped in seconds.", a: 45.8, b: 47.2 },
-  { text: "Suddenly, the boat became", a: 47.2, b: 49.0 },
-  { text: "a tank again.", a: 49.0, b: 50.2 },
-  { text: "The canvas was never armor.", a: 50.2, b: 52.2 },
-  { text: "It was the only thing", a: 52.2, b: 53.8 },
-  { text: "keeping thirty tons afloat.", a: 53.8, b: 55.6 },
-  { text: "Subscribe for machines", a: 55.6, b: 57.2 },
-  { text: "that sound fake,", a: 57.2, b: 58.4 },
-  { text: "but are real.", a: 58.4, b: 59.6 },
-];
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

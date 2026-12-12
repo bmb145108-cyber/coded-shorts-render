@@ -346,9 +346,9 @@ export class World {
     }
     // floating labels (48% face, 1,635 m climb)
     const mkLabel = (tex: THREE.Texture) => {
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(12, 6),
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(17, 8.5),
         new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
-      m.layers.set(NOINK); R.add(m); return m;
+      m.layers.set(NOINK); m.renderOrder = 10; R.add(m); return m;
     };
     this.label48 = mkLabel(labelTex("pil48", "48%"));
     this.label48.visible = false;
@@ -588,13 +588,13 @@ export class World {
     // labels face camera
     this.label48.visible = id === 2 || id === 3;
     if (this.label48.visible) {
-      const p = slopePt(15, st.carZ - 4, 7);
+      const p = slopePt(9, st.carZ - 6, 9);
       this.label48.position.set(p[0], p[1], p[2]);
       this.label48.lookAt(cam.position);
     }
     this.labelClimb.visible = id === 12;
     if (this.labelClimb.visible) {
-      const p = slopePt(17, st.carZ, 9);
+      const p = slopePt(6, st.carZ - 8, 13);
       this.labelClimb.position.set(p[0], p[1], p[2]);
       this.labelClimb.lookAt(cam.position);
     }

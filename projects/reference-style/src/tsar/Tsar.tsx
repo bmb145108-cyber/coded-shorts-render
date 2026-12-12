@@ -19,6 +19,7 @@ import { LensBlur, GrainEffect } from "../bridge/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../bridge/grade";
 import { Kit } from "../bridge/build";
 import { TOTAL, FLASH_AT, SHOTS, layersAt, dofAt } from "./story";
+import wordsData from "./words.json";
 
 export const TSAR_FRAMES = TOTAL;
 
@@ -113,54 +114,14 @@ const ShotView: React.FC<{ id: number; kit: Kit; alpha: number }> = ({ id, kit, 
 
 
 // ---- reference-spec overlay: 46px Archivo Black captions, NO logo/watermark ----
-// TODO(voice): replace estimated chunk timings with faster-whisper words.json
-// once Kokoro voice is generated (Panama pattern). Text = script narration.
-const CHUNKS: { text: string; a: number; b: number }[] = [
-  { text: "Russia built a tank", a: 0.1, b: 1.3 },
-  { text: "on bicycle wheels", a: 1.3, b: 2.5 },
-  { text: "taller than a house.", a: 2.5, b: 3.8 },
-  { text: "It got stuck", a: 3.8, b: 4.8 },
-  { text: "in minutes.", a: 4.8, b: 5.7 },
-  { text: "It sounds fake, but in", a: 5.7, b: 7.3 },
-  { text: "nineteen fifteen, this was", a: 7.3, b: 9.0 },
-  { text: "the Tsar Tank.", a: 9.0, b: 10.1 },
-  { text: "Engineer Nikolai Lebedenko", a: 10.1, b: 12.0 },
-  { text: "skipped tracks.", a: 12.0, b: 13.1 },
-  { text: "Two spoked wheels stood", a: 13.1, b: 14.7 },
-  { text: "nine metres tall, meant", a: 14.7, b: 16.3 },
-  { text: "to roll over trenches", a: 16.3, b: 17.8 },
-  { text: "and barbed wire.", a: 17.8, b: 19.0 },
-  { text: "Between them hung an", a: 19.0, b: 20.4 },
-  { text: "armoured hull, twelve metres", a: 20.4, b: 22.1 },
-  { text: "wide, about sixty tons.", a: 22.1, b: 23.8 },
-  { text: "Two Maybach engines,", a: 23.8, b: 25.2 },
-  { text: "two hundred forty horsepower", a: 25.2, b: 27.0 },
-  { text: "each, should have driven it", a: 27.0, b: 28.7 },
-  { text: "at seventeen kilometres", a: 28.7, b: 30.1 },
-  { text: "an hour.", a: 30.1, b: 30.9 },
-  { text: "But steering depended on", a: 30.9, b: 32.5 },
-  { text: "one tiny rear roller,", a: 32.5, b: 34.0 },
-  { text: "one and a half", a: 34.0, b: 35.1 },
-  { text: "metres high.", a: 35.1, b: 36.1 },
-  { text: "At its first test", a: 36.1, b: 37.5 },
-  { text: "near Moscow, that roller", a: 37.5, b: 39.1 },
-  { text: "sank into soft ground", a: 39.1, b: 40.6 },
-  { text: "almost immediately.", a: 40.6, b: 41.9 },
-  { text: "The giant wheels spun,", a: 41.9, b: 43.4 },
-  { text: "engines strained, and sixty", a: 43.4, b: 45.2 },
-  { text: "tons went nowhere.", a: 45.2, b: 46.6 },
-  { text: "The project was cancelled", a: 46.6, b: 48.2 },
-  { text: "within weeks. The tank", a: 48.2, b: 49.8 },
-  { text: "rusted in the forest until", a: 49.8, b: 51.5 },
-  { text: "nineteen twenty-three, then cut", a: 51.5, b: 53.3 },
-  { text: "up for scrap.", a: 53.3, b: 54.3 },
-  { text: "The biggest wheels ever", a: 54.3, b: 55.8 },
-  { text: "fitted to a tank were", a: 55.8, b: 57.3 },
-  { text: "defeated by the smallest one.", a: 57.3, b: 59.2 },
-  { text: "Subscribe for machines", a: 59.2, b: 60.4 },
-  { text: "that sound fake,", a: 60.4, b: 61.3 },
-  { text: "but are real.", a: 61.3, b: 62.0 },
-];
+// Caption chunks from faster-whisper word timings (words.json), Panama pattern: 3 words/chunk.
+type Word = { word: string; start: number; end: number };
+const WORDS = (wordsData as { words: Word[] }).words;
+const CHUNKS: { text: string; a: number; b: number }[] = [];
+for (let i = 0; i < WORDS.length; i += 3) {
+  const g = WORDS.slice(i, i + 3);
+  CHUNKS.push({ text: g.map((w) => w.word).join(" "), a: g[0].start, b: g[g.length - 1].end });
+}
 let fontHandle: number | null = null;
 const loadFont = () => {
   if (fontHandle !== null || typeof document === "undefined") return;

@@ -103,13 +103,13 @@ export class World {
   private dozer = new THREE.Group();
   private drill = new THREE.Group();
   private coins: THREE.Mesh[] = [];
-  private gapGlowM: THREE.Mesh;
+  private gapGlowM!: THREE.Mesh;
   private vibRings: THREE.Mesh[] = [];
   private floorRings: THREE.Mesh[] = [];
   private lift = new THREE.Group();
   private liftDoors: THREE.Mesh[] = [];
   private labelFloors: THREE.Mesh; private labelGap: THREE.Mesh; private labelDb: THREE.Mesh;
-  private glassWater: THREE.Mesh;
+  private glassWater!: THREE.Mesh;
   private frustum = new THREE.Frustum();
   private m4 = new THREE.Matrix4(); private v = new THREE.Vector3(); private sph = new THREE.Sphere();
 
@@ -265,11 +265,11 @@ export class World {
       m.layers.set(NOINK); R.add(m); return m;
     };
     this.labelFloors = mkLabel(labelTex("lizFloors", "6 · 7 · 8"), 13);
-    this.labelFloors.position.set(24, 15.5, 10);
-    this.labelGap = mkLabel(labelTex("lizGap", "20 cm", "THE GAP"), 7.5);
-    this.labelGap.position.set(9.5, BEAM_Y + 5.6, 8);
+    this.labelFloors.position.set(0, 21.5, 12);
+    this.labelGap = mkLabel(labelTex("lizGap", "20 cm", "THE GAP"), 5.2);
+    this.labelGap.position.set(6.5, BEAM_Y + 6.8, 10);
     this.labelDb = mkLabel(labelTex("lizDb", "60 dB", "A DISHWASHER"), 9);
-    this.labelDb.position.set(11, 28.5, 12);
+    this.labelDb.position.set(1, 29.5, 12);
   }
 
   private buildBuilding(M: Mats) {

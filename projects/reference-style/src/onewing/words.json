@@ -1,0 +1,946 @@
+{
+  "words": [
+    {
+      "word": "His",
+      "start": 0.02,
+      "end": 0.48,
+      "probability": 0.585
+    },
+    {
+      "word": "right",
+      "start": 0.48,
+      "end": 0.76,
+      "probability": 0.991
+    },
+    {
+      "word": "wing",
+      "start": 0.76,
+      "end": 1.08,
+      "probability": 0.989
+    },
+    {
+      "word": "was",
+      "start": 1.08,
+      "end": 1.32,
+      "probability": 0.996
+    },
+    {
+      "word": "gone.",
+      "start": 1.32,
+      "end": 1.66,
+      "probability": 0.997
+    },
+    {
+      "word": "He",
+      "start": 2.2,
+      "end": 2.28,
+      "probability": 0.993
+    },
+    {
+      "word": "didn't",
+      "start": 2.28,
+      "end": 2.5,
+      "probability": 0.994
+    },
+    {
+      "word": "know,",
+      "start": 2.5,
+      "end": 2.74,
+      "probability": 0.999
+    },
+    {
+      "word": "so",
+      "start": 2.88,
+      "end": 3.02,
+      "probability": 0.998
+    },
+    {
+      "word": "he",
+      "start": 3.02,
+      "end": 3.18,
+      "probability": 0.995
+    },
+    {
+      "word": "landed",
+      "start": 3.18,
+      "end": 3.48,
+      "probability": 0.998
+    },
+    {
+      "word": "anyway.",
+      "start": 3.48,
+      "end": 3.98,
+      "probability": 0.989
+    },
+    {
+      "word": "In",
+      "start": 5.02,
+      "end": 5.1,
+      "probability": 0.987
+    },
+    {
+      "word": "1983,",
+      "start": 5.1,
+      "end": 5.9,
+      "probability": 0.996
+    },
+    {
+      "word": "an",
+      "start": 6.76,
+      "end": 6.8,
+      "probability": 0.991
+    },
+    {
+      "word": "Israeli",
+      "start": 6.8,
+      "end": 7.22,
+      "probability": 0.997
+    },
+    {
+      "word": "F-15",
+      "start": 7.22,
+      "end": 8.08,
+      "probability": 0.976
+    },
+    {
+      "word": "collided",
+      "start": 8.08,
+      "end": 8.6,
+      "probability": 0.996
+    },
+    {
+      "word": "with",
+      "start": 8.6,
+      "end": 8.9,
+      "probability": 0.999
+    },
+    {
+      "word": "another",
+      "start": 8.9,
+      "end": 9.28,
+      "probability": 0.998
+    },
+    {
+      "word": "jet",
+      "start": 9.28,
+      "end": 9.56,
+      "probability": 0.993
+    },
+    {
+      "word": "during",
+      "start": 9.56,
+      "end": 9.9,
+      "probability": 0.993
+    },
+    {
+      "word": "training",
+      "start": 9.9,
+      "end": 10.32,
+      "probability": 0.996
+    },
+    {
+      "word": "over",
+      "start": 10.32,
+      "end": 10.62,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 10.62,
+      "end": 10.78,
+      "probability": 0.999
+    },
+    {
+      "word": "desert.",
+      "start": 10.78,
+      "end": 11.08,
+      "probability": 0.99
+    },
+    {
+      "word": "The",
+      "start": 12.06,
+      "end": 12.24,
+      "probability": 0.996
+    },
+    {
+      "word": "impact",
+      "start": 12.24,
+      "end": 12.6,
+      "probability": 0.992
+    },
+    {
+      "word": "tore",
+      "start": 12.6,
+      "end": 12.9,
+      "probability": 1.0
+    },
+    {
+      "word": "off",
+      "start": 12.9,
+      "end": 13.14,
+      "probability": 0.992
+    },
+    {
+      "word": "almost",
+      "start": 13.14,
+      "end": 13.5,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 13.5,
+      "end": 13.74,
+      "probability": 0.999
+    },
+    {
+      "word": "entire",
+      "start": 13.74,
+      "end": 14.2,
+      "probability": 0.994
+    },
+    {
+      "word": "right",
+      "start": 14.2,
+      "end": 14.48,
+      "probability": 0.997
+    },
+    {
+      "word": "wing,",
+      "start": 14.48,
+      "end": 14.9,
+      "probability": 0.997
+    },
+    {
+      "word": "just",
+      "start": 15.4,
+      "end": 15.52,
+      "probability": 0.998
+    },
+    {
+      "word": "two",
+      "start": 15.52,
+      "end": 15.8,
+      "probability": 0.879
+    },
+    {
+      "word": "feet",
+      "start": 15.8,
+      "end": 16.06,
+      "probability": 0.997
+    },
+    {
+      "word": "from",
+      "start": 16.06,
+      "end": 16.26,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 16.26,
+      "end": 16.38,
+      "probability": 0.999
+    },
+    {
+      "word": "body.",
+      "start": 16.38,
+      "end": 16.7,
+      "probability": 1.0
+    },
+    {
+      "word": "Fuel",
+      "start": 17.68,
+      "end": 17.92,
+      "probability": 0.935
+    },
+    {
+      "word": "streamed",
+      "start": 17.92,
+      "end": 18.34,
+      "probability": 0.997
+    },
+    {
+      "word": "out.",
+      "start": 18.34,
+      "end": 18.7,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 19.16,
+      "end": 19.32,
+      "probability": 0.997
+    },
+    {
+      "word": "jet",
+      "start": 19.32,
+      "end": 19.52,
+      "probability": 0.998
+    },
+    {
+      "word": "rolled",
+      "start": 19.52,
+      "end": 19.88,
+      "probability": 0.999
+    },
+    {
+      "word": "into",
+      "start": 19.88,
+      "end": 20.18,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 20.18,
+      "end": 20.36,
+      "probability": 0.999
+    },
+    {
+      "word": "spiral,",
+      "start": 20.36,
+      "end": 20.8,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 21.1,
+      "end": 21.22,
+      "probability": 0.999
+    },
+    {
+      "word": "his",
+      "start": 21.22,
+      "end": 21.36,
+      "probability": 0.997
+    },
+    {
+      "word": "instructor",
+      "start": 21.36,
+      "end": 21.84,
+      "probability": 0.999
+    },
+    {
+      "word": "ordered",
+      "start": 21.84,
+      "end": 22.3,
+      "probability": 0.997
+    },
+    {
+      "word": "him",
+      "start": 22.3,
+      "end": 22.56,
+      "probability": 0.999
+    },
+    {
+      "word": "to",
+      "start": 22.56,
+      "end": 22.74,
+      "probability": 0.999
+    },
+    {
+      "word": "eject.",
+      "start": 22.74,
+      "end": 23.1,
+      "probability": 0.999
+    },
+    {
+      "word": "Instead,",
+      "start": 24.14,
+      "end": 24.56,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 24.8,
+      "end": 24.86,
+      "probability": 0.999
+    },
+    {
+      "word": "pilot",
+      "start": 24.86,
+      "end": 25.1,
+      "probability": 0.935
+    },
+    {
+      "word": "slammed",
+      "start": 25.1,
+      "end": 25.6,
+      "probability": 0.998
+    },
+    {
+      "word": "both",
+      "start": 25.6,
+      "end": 25.96,
+      "probability": 0.998
+    },
+    {
+      "word": "afterburners",
+      "start": 25.96,
+      "end": 26.74,
+      "probability": 0.972
+    },
+    {
+      "word": "to",
+      "start": 26.74,
+      "end": 26.92,
+      "probability": 0.998
+    },
+    {
+      "word": "full",
+      "start": 26.92,
+      "end": 27.16,
+      "probability": 0.999
+    },
+    {
+      "word": "power.",
+      "start": 27.16,
+      "end": 27.58,
+      "probability": 0.994
+    },
+    {
+      "word": "Speed",
+      "start": 28.28,
+      "end": 28.8,
+      "probability": 0.386
+    },
+    {
+      "word": "did",
+      "start": 28.8,
+      "end": 29.06,
+      "probability": 0.979
+    },
+    {
+      "word": "what",
+      "start": 29.06,
+      "end": 29.22,
+      "probability": 0.992
+    },
+    {
+      "word": "the",
+      "start": 29.22,
+      "end": 29.38,
+      "probability": 0.995
+    },
+    {
+      "word": "missing",
+      "start": 29.38,
+      "end": 29.68,
+      "probability": 0.986
+    },
+    {
+      "word": "wing",
+      "start": 29.68,
+      "end": 29.98,
+      "probability": 0.995
+    },
+    {
+      "word": "could",
+      "start": 29.98,
+      "end": 30.2,
+      "probability": 0.996
+    },
+    {
+      "word": "not.",
+      "start": 30.2,
+      "end": 30.56,
+      "probability": 0.997
+    },
+    {
+      "word": "The",
+      "start": 31.26,
+      "end": 31.26,
+      "probability": 0.977
+    },
+    {
+      "word": "F-15's",
+      "start": 31.26,
+      "end": 32.14,
+      "probability": 0.902
+    },
+    {
+      "word": "wide,",
+      "start": 32.14,
+      "end": 32.56,
+      "probability": 0.995
+    },
+    {
+      "word": "flat",
+      "start": 32.78,
+      "end": 32.96,
+      "probability": 0.997
+    },
+    {
+      "word": "body",
+      "start": 32.96,
+      "end": 33.3,
+      "probability": 0.979
+    },
+    {
+      "word": "made",
+      "start": 33.3,
+      "end": 33.52,
+      "probability": 0.995
+    },
+    {
+      "word": "its",
+      "start": 33.52,
+      "end": 33.7,
+      "probability": 0.982
+    },
+    {
+      "word": "own",
+      "start": 33.7,
+      "end": 33.94,
+      "probability": 0.996
+    },
+    {
+      "word": "lift,",
+      "start": 33.94,
+      "end": 34.3,
+      "probability": 0.996
+    },
+    {
+      "word": "like",
+      "start": 34.6,
+      "end": 34.78,
+      "probability": 0.997
+    },
+    {
+      "word": "a",
+      "start": 34.78,
+      "end": 34.94,
+      "probability": 0.999
+    },
+    {
+      "word": "flying",
+      "start": 34.94,
+      "end": 35.32,
+      "probability": 0.997
+    },
+    {
+      "word": "brick",
+      "start": 35.32,
+      "end": 35.6,
+      "probability": 0.989
+    },
+    {
+      "word": "with",
+      "start": 35.6,
+      "end": 35.8,
+      "probability": 0.998
+    },
+    {
+      "word": "rockets.",
+      "start": 35.8,
+      "end": 36.22,
+      "probability": 0.994
+    },
+    {
+      "word": "Slow",
+      "start": 37.48,
+      "end": 37.5,
+      "probability": 0.928
+    },
+    {
+      "word": "down",
+      "start": 37.5,
+      "end": 37.82,
+      "probability": 0.989
+    },
+    {
+      "word": "and",
+      "start": 37.82,
+      "end": 37.98,
+      "probability": 0.8
+    },
+    {
+      "word": "it",
+      "start": 37.98,
+      "end": 38.1,
+      "probability": 0.985
+    },
+    {
+      "word": "spun,",
+      "start": 38.1,
+      "end": 38.42,
+      "probability": 0.996
+    },
+    {
+      "word": "stay",
+      "start": 38.9,
+      "end": 39.1,
+      "probability": 0.907
+    },
+    {
+      "word": "fast",
+      "start": 39.1,
+      "end": 39.54,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 39.54,
+      "end": 39.74,
+      "probability": 0.797
+    },
+    {
+      "word": "it",
+      "start": 39.74,
+      "end": 39.88,
+      "probability": 0.998
+    },
+    {
+      "word": "flew.",
+      "start": 39.88,
+      "end": 40.14,
+      "probability": 0.999
+    },
+    {
+      "word": "So",
+      "start": 41.06,
+      "end": 41.28,
+      "probability": 0.993
+    },
+    {
+      "word": "he",
+      "start": 41.28,
+      "end": 41.42,
+      "probability": 0.895
+    },
+    {
+      "word": "raced",
+      "start": 41.42,
+      "end": 41.7,
+      "probability": 0.998
+    },
+    {
+      "word": "10",
+      "start": 41.7,
+      "end": 42.02,
+      "probability": 0.714
+    },
+    {
+      "word": "miles",
+      "start": 42.02,
+      "end": 42.34,
+      "probability": 0.992
+    },
+    {
+      "word": "to",
+      "start": 42.34,
+      "end": 42.58,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 42.58,
+      "end": 42.72,
+      "probability": 0.999
+    },
+    {
+      "word": "nearest",
+      "start": 42.72,
+      "end": 42.98,
+      "probability": 0.999
+    },
+    {
+      "word": "runway,",
+      "start": 42.98,
+      "end": 43.38,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 43.86,
+      "end": 44.06,
+      "probability": 0.997
+    },
+    {
+      "word": "landed",
+      "start": 44.06,
+      "end": 44.36,
+      "probability": 0.997
+    },
+    {
+      "word": "at",
+      "start": 44.36,
+      "end": 44.6,
+      "probability": 0.974
+    },
+    {
+      "word": "twice",
+      "start": 44.6,
+      "end": 44.9,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 44.9,
+      "end": 45.16,
+      "probability": 0.998
+    },
+    {
+      "word": "normal",
+      "start": 45.16,
+      "end": 45.46,
+      "probability": 0.999
+    },
+    {
+      "word": "speed.",
+      "start": 45.46,
+      "end": 45.9,
+      "probability": 1.0
+    },
+    {
+      "word": "The",
+      "start": 46.86,
+      "end": 47.06,
+      "probability": 0.996
+    },
+    {
+      "word": "arresting",
+      "start": 47.06,
+      "end": 47.46,
+      "probability": 0.995
+    },
+    {
+      "word": "hook",
+      "start": 47.46,
+      "end": 47.76,
+      "probability": 0.913
+    },
+    {
+      "word": "tore",
+      "start": 47.76,
+      "end": 48.02,
+      "probability": 0.591
+    },
+    {
+      "word": "clean",
+      "start": 48.02,
+      "end": 48.36,
+      "probability": 0.998
+    },
+    {
+      "word": "off.",
+      "start": 48.36,
+      "end": 48.7,
+      "probability": 0.986
+    },
+    {
+      "word": "He",
+      "start": 49.12,
+      "end": 49.28,
+      "probability": 0.997
+    },
+    {
+      "word": "stopped",
+      "start": 49.28,
+      "end": 49.54,
+      "probability": 0.996
+    },
+    {
+      "word": "20",
+      "start": 49.54,
+      "end": 49.9,
+      "probability": 0.986
+    },
+    {
+      "word": "feet",
+      "start": 49.9,
+      "end": 50.18,
+      "probability": 0.979
+    },
+    {
+      "word": "from",
+      "start": 50.18,
+      "end": 50.38,
+      "probability": 0.997
+    },
+    {
+      "word": "the",
+      "start": 50.38,
+      "end": 50.52,
+      "probability": 0.999
+    },
+    {
+      "word": "runway's",
+      "start": 50.52,
+      "end": 51.02,
+      "probability": 0.988
+    },
+    {
+      "word": "end.",
+      "start": 51.02,
+      "end": 51.28,
+      "probability": 0.999
+    },
+    {
+      "word": "Only",
+      "start": 52.3,
+      "end": 52.54,
+      "probability": 0.997
+    },
+    {
+      "word": "then",
+      "start": 52.54,
+      "end": 52.76,
+      "probability": 0.996
+    },
+    {
+      "word": "did",
+      "start": 52.76,
+      "end": 52.9,
+      "probability": 0.984
+    },
+    {
+      "word": "he",
+      "start": 52.9,
+      "end": 53.06,
+      "probability": 0.999
+    },
+    {
+      "word": "climb",
+      "start": 53.06,
+      "end": 53.26,
+      "probability": 0.998
+    },
+    {
+      "word": "out,",
+      "start": 53.26,
+      "end": 53.56,
+      "probability": 0.998
+    },
+    {
+      "word": "look",
+      "start": 53.82,
+      "end": 53.98,
+      "probability": 0.997
+    },
+    {
+      "word": "back,",
+      "start": 53.98,
+      "end": 54.32,
+      "probability": 1.0
+    },
+    {
+      "word": "and",
+      "start": 54.6,
+      "end": 54.76,
+      "probability": 0.999
+    },
+    {
+      "word": "see",
+      "start": 54.76,
+      "end": 54.94,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 54.94,
+      "end": 55.12,
+      "probability": 0.996
+    },
+    {
+      "word": "wing",
+      "start": 55.12,
+      "end": 55.34,
+      "probability": 0.997
+    },
+    {
+      "word": "was",
+      "start": 55.34,
+      "end": 55.56,
+      "probability": 0.999
+    },
+    {
+      "word": "missing.",
+      "start": 55.56,
+      "end": 55.96,
+      "probability": 0.999
+    },
+    {
+      "word": "Engineers",
+      "start": 56.68,
+      "end": 57.28,
+      "probability": 0.873
+    },
+    {
+      "word": "later",
+      "start": 57.28,
+      "end": 57.86,
+      "probability": 0.998
+    },
+    {
+      "word": "gave",
+      "start": 57.86,
+      "end": 58.18,
+      "probability": 0.995
+    },
+    {
+      "word": "it",
+      "start": 58.18,
+      "end": 58.32,
+      "probability": 0.996
+    },
+    {
+      "word": "a",
+      "start": 58.32,
+      "end": 58.44,
+      "probability": 0.999
+    },
+    {
+      "word": "new",
+      "start": 58.44,
+      "end": 58.62,
+      "probability": 0.998
+    },
+    {
+      "word": "wing,",
+      "start": 58.62,
+      "end": 58.98,
+      "probability": 0.997
+    },
+    {
+      "word": "and",
+      "start": 59.32,
+      "end": 59.54,
+      "probability": 0.996
+    },
+    {
+      "word": "the",
+      "start": 59.54,
+      "end": 59.68,
+      "probability": 0.998
+    },
+    {
+      "word": "same",
+      "start": 59.68,
+      "end": 59.96,
+      "probability": 1.0
+    },
+    {
+      "word": "jet",
+      "start": 59.96,
+      "end": 60.22,
+      "probability": 0.989
+    },
+    {
+      "word": "returned",
+      "start": 60.22,
+      "end": 60.64,
+      "probability": 0.989
+    },
+    {
+      "word": "to",
+      "start": 60.64,
+      "end": 60.86,
+      "probability": 0.999
+    },
+    {
+      "word": "service.",
+      "start": 60.86,
+      "end": 61.2,
+      "probability": 0.997
+    }
+  ]
+}

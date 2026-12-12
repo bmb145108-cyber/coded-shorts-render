@@ -171,7 +171,7 @@ const dolly = (pos: V3, look: V3, k: number, rest: Partial<Cam> = {}): Shot =>
   ({ pos: [look[0] + (pos[0] - look[0]) * k, look[1] + (pos[1] - look[1]) * k, look[2] + (pos[2] - look[2]) * k], look, ...rest });
 
 // 1 hook: wide dry dock, ship in two halves, sky through the gap
-const C1 = (f: number) => dolly([52, 17, -34], [0, 9, 2], pushK(f, 0, 0.002), { fov: 44 });
+const C1 = (f: number) => dolly([86, 27, 32], [0, 9, 2], pushK(f, 0, 0.002), { fov: 46 });
 // 2 arrival: ship glides into dock, gates, water draining
 const C2 = (f: number) => { const t = T(f);
   return dolly([44, 13, -52], [0, 8, shipZ(t) + 6], pushK(f, S(3), 0.0018), { fov: 44 }); };
@@ -190,7 +190,7 @@ const C7 = (f: number) => { const t = T(f);
   return dolly([34, 8, -34], [0, 7, -18 - (16 - bowOff(t)) * 0.4], pushK(f, S(18), 0.0018), { fov: 42 }); };
 // 8 gap fly-through between open deck faces
 const C8 = (f: number) => { const u = glide((f - S(21)) / S(3));
-  return { pos: [30 - u * 46, 10.5, -2 + u * 3] as V3, look: [-30 + u * 10, 9, 0] as V3, fov: 46, roll: 0.02 }; };
+  return { pos: [80 - u * 6, 31 - u * 4, -38 + u * 50] as V3, look: [0, 9, 0] as V3, fov: 46, roll: 0.02 }; };
 // 9 midsection arrives on barge, tugs alongside
 const C9 = (f: number) => { const t = T(f);
   return dolly([midX(t) + 30, 15, -34], [midX(t), 8, 0], pushK(f, S(24), 0.0018), { fov: 44 }); };
@@ -201,7 +201,7 @@ const C11 = (f: number) => { const t = T(f), u = glide((f - S(30)) / S(3));
   return { pos: [44 + u * 14, 34 + u * 10, -44 - u * 8] as V3,
     look: [midX(t) * 0.7, 9, 0] as V3, fov: 44, roll: 0 }; };
 // 12 fit: section lowers into gap, seams meet
-const C12 = (f: number) => dolly([36, 14, 26], [0, 9, 0], pushK(f, S(33), 0.002), { fov: 42 });
+const C12 = (f: number) => dolly([64, 27, 48], [0, 9, 0], pushK(f, S(33), 0.002), { fov: 44 });
 // 13 laser alignment close: beams along decks, engineer thumbs-up
 const C13 = (f: number) => dolly([24, 12, -18], [9, 9, 0], pushK(f, S(36), 0.0024), { fov: 40 });
 // 14 weld stitch time-lapse, sparks both seams, golden dip
@@ -213,7 +213,7 @@ const C15 = (f: number) => dolly([27, 10, 14], [8.5, 8, 8], pushK(f, S(42), 0.00
 const C16 = (f: number) => dolly([DIAGRAM_C[0] - 4, DIAGRAM_C[1] + 6, DIAGRAM_C[2] - 38],
   [DIAGRAM_C[0], DIAGRAM_C[1] + 1, DIAGRAM_C[2]], pushK(f, S(45), 0.002), { fov: 40 });
 // 17 lock squeeze: whole ship in lock walls, tiny clearance
-const C17 = (f: number) => dolly([30, 16, -40], [0, 9, -4], pushK(f, S(48), 0.002), { fov: 42 });
+const C17 = (f: number) => dolly([-60, 28, 20], [0, 9, -4], pushK(f, S(48), 0.002), { fov: 44 });
 // 18 31 days: calendar fast flip, fresh paint, whole ship
 const C18 = (f: number) => dolly([54, 22, 36], [0, 9, 0], pushK(f, S(51), 0.0016), { fov: 44 });
 // 19 sail away golden: dock flooded, ship exits gate
@@ -221,9 +221,9 @@ const C19 = (f: number) => { const t = T(f);
   return dolly([46, 15, -58], [0, 9, shipZ(t) - 6], pushK(f, S(54), 0.0016), { fov: 44 }); };
 // 20 passengers deck + captain salute, golden tracking
 const C20 = (f: number) => { const t = T(f);
-  return { pos: [24, 19, shipZ(t) + 16] as V3, look: [0, 14.5, shipZ(t) + 30] as V3, fov: 42, roll: 0 }; };
+  return { pos: [54, 31, shipZ(t) - 20] as V3, look: [0, 14, shipZ(t) + 24] as V3, fov: 44, roll: 0 }; };
 // 21 loop frame: same as hook framing, cut ship again
-const C21 = (f: number) => dolly([52, 17, -34], [0, 9, 2], pushK(f, S(60), 0.002), { fov: 44 });
+const C21 = (f: number) => dolly([86, 27, 32], [0, 9, 2], pushK(f, S(60), 0.002), { fov: 46 });
 
 const CAMS: Record<number, Key[]> = Object.fromEntries(
   [C1, C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C19, C20, C21]

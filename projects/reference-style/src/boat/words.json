@@ -1,0 +1,940 @@
+{
+ "words": [
+  {
+   "word": "This",
+   "start": 0.05,
+   "end": 0.59,
+   "probability": 0.951
+  },
+  {
+   "word": "boat",
+   "start": 0.59,
+   "end": 0.81,
+   "probability": 0.999
+  },
+  {
+   "word": "just",
+   "start": 0.81,
+   "end": 1.01,
+   "probability": 0.996
+  },
+  {
+   "word": "left",
+   "start": 1.01,
+   "end": 1.25,
+   "probability": 0.999
+  },
+  {
+   "word": "the",
+   "start": 1.25,
+   "end": 1.45,
+   "probability": 0.997
+  },
+  {
+   "word": "water",
+   "start": 1.45,
+   "end": 1.77,
+   "probability": 0.999
+  },
+  {
+   "word": "and",
+   "start": 1.77,
+   "end": 1.99,
+   "probability": 0.979
+  },
+  {
+   "word": "climbed",
+   "start": 1.99,
+   "end": 2.25,
+   "probability": 0.996
+  },
+  {
+   "word": "a",
+   "start": 2.25,
+   "end": 2.43,
+   "probability": 0.99
+  },
+  {
+   "word": "hill",
+   "start": 2.43,
+   "end": 2.63,
+   "probability": 0.999
+  },
+  {
+   "word": "on",
+   "start": 2.63,
+   "end": 2.89,
+   "probability": 0.998
+  },
+  {
+   "word": "railway",
+   "start": 2.89,
+   "end": 3.33,
+   "probability": 0.989
+  },
+  {
+   "word": "tracks.",
+   "start": 3.33,
+   "end": 3.81,
+   "probability": 0.998
+  },
+  {
+   "word": "In",
+   "start": 4.47,
+   "end": 4.63,
+   "probability": 0.993
+  },
+  {
+   "word": "Canada,",
+   "start": 4.63,
+   "end": 5.01,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 5.01,
+   "end": 5.29,
+   "probability": 0.998
+  },
+  {
+   "word": "river",
+   "start": 5.29,
+   "end": 5.49,
+   "probability": 0.995
+  },
+  {
+   "word": "drops",
+   "start": 5.49,
+   "end": 5.87,
+   "probability": 0.998
+  },
+  {
+   "word": "fifty-eight",
+   "start": 5.87,
+   "end": 6.43,
+   "probability": 0.965
+  },
+  {
+   "word": "feet",
+   "start": 6.43,
+   "end": 6.73,
+   "probability": 0.97
+  },
+  {
+   "word": "over",
+   "start": 6.73,
+   "end": 7.01,
+   "probability": 0.998
+  },
+  {
+   "word": "granite.",
+   "start": 7.01,
+   "end": 7.45,
+   "probability": 0.635
+  },
+  {
+   "word": "A",
+   "start": 7.89,
+   "end": 8.13,
+   "probability": 0.998
+  },
+  {
+   "word": "normal",
+   "start": 8.13,
+   "end": 8.45,
+   "probability": 0.999
+  },
+  {
+   "word": "lock",
+   "start": 8.45,
+   "end": 8.77,
+   "probability": 0.992
+  },
+  {
+   "word": "would",
+   "start": 8.77,
+   "end": 8.99,
+   "probability": 0.998
+  },
+  {
+   "word": "fill",
+   "start": 8.99,
+   "end": 9.21,
+   "probability": 0.999
+  },
+  {
+   "word": "a",
+   "start": 9.21,
+   "end": 9.39,
+   "probability": 0.989
+  },
+  {
+   "word": "chamber,",
+   "start": 9.39,
+   "end": 9.79,
+   "probability": 0.999
+  },
+  {
+   "word": "lift",
+   "start": 9.97,
+   "end": 10.13,
+   "probability": 0.998
+  },
+  {
+   "word": "the",
+   "start": 10.13,
+   "end": 10.33,
+   "probability": 0.996
+  },
+  {
+   "word": "boat,",
+   "start": 10.33,
+   "end": 10.55,
+   "probability": 1.0
+  },
+  {
+   "word": "and",
+   "start": 10.67,
+   "end": 10.71,
+   "probability": 0.999
+  },
+  {
+   "word": "open",
+   "start": 10.71,
+   "end": 10.97,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 10.97,
+   "end": 11.15,
+   "probability": 0.999
+  },
+  {
+   "word": "gates.",
+   "start": 11.15,
+   "end": 11.43,
+   "probability": 0.997
+  },
+  {
+   "word": "But",
+   "start": 12.07,
+   "end": 12.19,
+   "probability": 0.992
+  },
+  {
+   "word": "here,",
+   "start": 12.19,
+   "end": 12.45,
+   "probability": 0.983
+  },
+  {
+   "word": "the",
+   "start": 12.55,
+   "end": 12.65,
+   "probability": 0.999
+  },
+  {
+   "word": "boat",
+   "start": 12.65,
+   "end": 12.87,
+   "probability": 1.0
+  },
+  {
+   "word": "drives",
+   "start": 12.87,
+   "end": 13.25,
+   "probability": 0.997
+  },
+  {
+   "word": "into",
+   "start": 13.25,
+   "end": 13.57,
+   "probability": 0.998
+  },
+  {
+   "word": "a",
+   "start": 13.57,
+   "end": 13.73,
+   "probability": 0.998
+  },
+  {
+   "word": "cradle",
+   "start": 13.73,
+   "end": 14.05,
+   "probability": 0.996
+  },
+  {
+   "word": "hiding",
+   "start": 14.05,
+   "end": 14.37,
+   "probability": 0.987
+  },
+  {
+   "word": "underwater.",
+   "start": 14.37,
+   "end": 15.09,
+   "probability": 0.996
+  },
+  {
+   "word": "straps",
+   "start": 15.37,
+   "end": 15.77,
+   "probability": 0.985
+  },
+  {
+   "word": "hug",
+   "start": 15.77,
+   "end": 15.99,
+   "probability": 0.98
+  },
+  {
+   "word": "its",
+   "start": 15.99,
+   "end": 16.21,
+   "probability": 0.983
+  },
+  {
+   "word": "hull,",
+   "start": 16.21,
+   "end": 16.49,
+   "probability": 0.998
+  },
+  {
+   "word": "cables",
+   "start": 17.39,
+   "end": 17.39,
+   "probability": 0.975
+  },
+  {
+   "word": "tighten,",
+   "start": 17.39,
+   "end": 17.77,
+   "probability": 0.446
+  },
+  {
+   "word": "and",
+   "start": 18.27,
+   "end": 18.49,
+   "probability": 0.998
+  },
+  {
+   "word": "the",
+   "start": 18.49,
+   "end": 18.61,
+   "probability": 0.999
+  },
+  {
+   "word": "boat",
+   "start": 18.61,
+   "end": 18.81,
+   "probability": 0.999
+  },
+  {
+   "word": "rises,",
+   "start": 18.81,
+   "end": 19.37,
+   "probability": 0.998
+  },
+  {
+   "word": "dripping",
+   "start": 19.49,
+   "end": 19.81,
+   "probability": 0.993
+  },
+  {
+   "word": "into",
+   "start": 19.81,
+   "end": 20.19,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 20.19,
+   "end": 20.37,
+   "probability": 0.999
+  },
+  {
+   "word": "air.",
+   "start": 20.37,
+   "end": 20.69,
+   "probability": 1.0
+  },
+  {
+   "word": "Now",
+   "start": 21.27,
+   "end": 21.51,
+   "probability": 0.999
+  },
+  {
+   "word": "it",
+   "start": 21.51,
+   "end": 21.67,
+   "probability": 0.709
+  },
+  {
+   "word": "is",
+   "start": 21.67,
+   "end": 21.83,
+   "probability": 0.996
+  },
+  {
+   "word": "riding",
+   "start": 21.83,
+   "end": 22.15,
+   "probability": 0.999
+  },
+  {
+   "word": "a",
+   "start": 22.15,
+   "end": 22.43,
+   "probability": 0.998
+  },
+  {
+   "word": "three-storey",
+   "start": 22.43,
+   "end": 23.05,
+   "probability": 0.94
+  },
+  {
+   "word": "railway",
+   "start": 23.05,
+   "end": 23.69,
+   "probability": 0.947
+  },
+  {
+   "word": "carriage",
+   "start": 23.69,
+   "end": 24.21,
+   "probability": 0.996
+  },
+  {
+   "word": "up",
+   "start": 24.21,
+   "end": 24.45,
+   "probability": 0.99
+  },
+  {
+   "word": "the",
+   "start": 24.45,
+   "end": 24.65,
+   "probability": 0.996
+  },
+  {
+   "word": "hill",
+   "start": 24.65,
+   "end": 24.93,
+   "probability": 0.998
+  },
+  {
+   "word": "across",
+   "start": 24.93,
+   "end": 25.35,
+   "probability": 0.837
+  },
+  {
+   "word": "a",
+   "start": 25.35,
+   "end": 25.61,
+   "probability": 0.997
+  },
+  {
+   "word": "road",
+   "start": 25.61,
+   "end": 25.91,
+   "probability": 0.999
+  },
+  {
+   "word": "with",
+   "start": 25.91,
+   "end": 26.19,
+   "probability": 0.955
+  },
+  {
+   "word": "no",
+   "start": 26.19,
+   "end": 26.45,
+   "probability": 0.999
+  },
+  {
+   "word": "water",
+   "start": 26.45,
+   "end": 26.81,
+   "probability": 1.0
+  },
+  {
+   "word": "underneath.",
+   "start": 26.81,
+   "end": 27.29,
+   "probability": 0.997
+  },
+  {
+   "word": "The",
+   "start": 27.29,
+   "end": 28.09,
+   "probability": 0.299
+  },
+  {
+   "word": "trick",
+   "start": 28.09,
+   "end": 28.33,
+   "probability": 0.963
+  },
+  {
+   "word": "is",
+   "start": 28.33,
+   "end": 28.53,
+   "probability": 0.994
+  },
+  {
+   "word": "two",
+   "start": 28.53,
+   "end": 28.79,
+   "probability": 0.956
+  },
+  {
+   "word": "sets",
+   "start": 28.79,
+   "end": 29.07,
+   "probability": 0.996
+  },
+  {
+   "word": "of",
+   "start": 29.07,
+   "end": 29.27,
+   "probability": 0.999
+  },
+  {
+   "word": "tracks.",
+   "start": 29.27,
+   "end": 29.69,
+   "probability": 0.989
+  },
+  {
+   "word": "Front",
+   "start": 30.93,
+   "end": 31.05,
+   "probability": 0.915
+  },
+  {
+   "word": "and",
+   "start": 31.05,
+   "end": 31.25,
+   "probability": 0.967
+  },
+  {
+   "word": "back",
+   "start": 31.25,
+   "end": 31.49,
+   "probability": 0.999
+  },
+  {
+   "word": "wheels",
+   "start": 31.49,
+   "end": 31.87,
+   "probability": 0.995
+  },
+  {
+   "word": "follow",
+   "start": 31.87,
+   "end": 32.29,
+   "probability": 0.996
+  },
+  {
+   "word": "different",
+   "start": 32.29,
+   "end": 32.63,
+   "probability": 0.998
+  },
+  {
+   "word": "rails,",
+   "start": 32.63,
+   "end": 33.03,
+   "probability": 0.998
+  },
+  {
+   "word": "keeping",
+   "start": 33.35,
+   "end": 33.53,
+   "probability": 0.996
+  },
+  {
+   "word": "the",
+   "start": 33.53,
+   "end": 33.73,
+   "probability": 0.999
+  },
+  {
+   "word": "boat",
+   "start": 33.73,
+   "end": 33.93,
+   "probability": 0.999
+  },
+  {
+   "word": "perfectly",
+   "start": 33.93,
+   "end": 34.51,
+   "probability": 0.998
+  },
+  {
+   "word": "level.",
+   "start": 34.51,
+   "end": 34.83,
+   "probability": 0.995
+  },
+  {
+   "word": "This",
+   "start": 35.59,
+   "end": 35.69,
+   "probability": 0.984
+  },
+  {
+   "word": "carriage",
+   "start": 35.69,
+   "end": 36.07,
+   "probability": 0.997
+  },
+  {
+   "word": "can",
+   "start": 36.07,
+   "end": 36.33,
+   "probability": 0.999
+  },
+  {
+   "word": "carry",
+   "start": 36.33,
+   "end": 36.69,
+   "probability": 0.999
+  },
+  {
+   "word": "boats",
+   "start": 36.69,
+   "end": 37.01,
+   "probability": 0.996
+  },
+  {
+   "word": "one hundred",
+   "start": 37.01,
+   "end": 37.61,
+   "probability": 0.916
+  },
+  {
+   "word": "feet",
+   "start": 37.61,
+   "end": 37.93,
+   "probability": 0.933
+  },
+  {
+   "word": "long,",
+   "start": 37.93,
+   "end": 38.39,
+   "probability": 0.997
+  },
+  {
+   "word": "weighing",
+   "start": 38.59,
+   "end": 38.75,
+   "probability": 0.995
+  },
+  {
+   "word": "one hundred",
+   "start": 38.75,
+   "end": 39.37,
+   "probability": 0.976
+  },
+  {
+   "word": "tons.",
+   "start": 39.37,
+   "end": 39.75,
+   "probability": 0.963
+  },
+  {
+   "word": "Why",
+   "start": 40.49,
+   "end": 40.63,
+   "probability": 0.995
+  },
+  {
+   "word": "not",
+   "start": 40.63,
+   "end": 40.85,
+   "probability": 1.0
+  },
+  {
+   "word": "build",
+   "start": 40.85,
+   "end": 41.07,
+   "probability": 0.997
+  },
+  {
+   "word": "a",
+   "start": 41.07,
+   "end": 41.27,
+   "probability": 0.999
+  },
+  {
+   "word": "lock?",
+   "start": 41.27,
+   "end": 41.55,
+   "probability": 0.974
+  },
+  {
+   "word": "Because",
+   "start": 42.09,
+   "end": 42.35,
+   "probability": 0.994
+  },
+  {
+   "word": "a",
+   "start": 42.35,
+   "end": 42.53,
+   "probability": 0.995
+  },
+  {
+   "word": "lock",
+   "start": 42.53,
+   "end": 42.79,
+   "probability": 0.999
+  },
+  {
+   "word": "would",
+   "start": 42.79,
+   "end": 42.99,
+   "probability": 0.996
+  },
+  {
+   "word": "open",
+   "start": 42.99,
+   "end": 43.29,
+   "probability": 0.999
+  },
+  {
+   "word": "a",
+   "start": 43.29,
+   "end": 43.47,
+   "probability": 0.994
+  },
+  {
+   "word": "water",
+   "start": 43.47,
+   "end": 43.79,
+   "probability": 0.997
+  },
+  {
+   "word": "highway",
+   "start": 43.79,
+   "end": 44.19,
+   "probability": 0.989
+  },
+  {
+   "word": "for",
+   "start": 44.19,
+   "end": 44.49,
+   "probability": 0.997
+  },
+  {
+   "word": "sea",
+   "start": 44.49,
+   "end": 44.73,
+   "probability": 0.993
+  },
+  {
+   "word": "lampreys,",
+   "start": 44.73,
+   "end": 45.35,
+   "probability": 0.929
+  },
+  {
+   "word": "parasites",
+   "start": 45.79,
+   "end": 46.17,
+   "probability": 0.997
+  },
+  {
+   "word": "that",
+   "start": 46.17,
+   "end": 46.49,
+   "probability": 0.997
+  },
+  {
+   "word": "attack",
+   "start": 46.49,
+   "end": 46.83,
+   "probability": 0.998
+  },
+  {
+   "word": "fish.",
+   "start": 46.83,
+   "end": 47.21,
+   "probability": 0.999
+  },
+  {
+   "word": "On",
+   "start": 47.93,
+   "end": 48.17,
+   "probability": 0.997
+  },
+  {
+   "word": "rails,",
+   "start": 48.17,
+   "end": 48.61,
+   "probability": 0.998
+  },
+  {
+   "word": "any",
+   "start": 48.81,
+   "end": 48.99,
+   "probability": 0.999
+  },
+  {
+   "word": "lamprey",
+   "start": 48.99,
+   "end": 49.45,
+   "probability": 0.985
+  },
+  {
+   "word": "stuck",
+   "start": 49.45,
+   "end": 49.71,
+   "probability": 0.996
+  },
+  {
+   "word": "to",
+   "start": 49.71,
+   "end": 49.93,
+   "probability": 0.999
+  },
+  {
+   "word": "the",
+   "start": 49.93,
+   "end": 50.01,
+   "probability": 0.999
+  },
+  {
+   "word": "hull",
+   "start": 50.01,
+   "end": 50.25,
+   "probability": 0.998
+  },
+  {
+   "word": "falls",
+   "start": 50.25,
+   "end": 50.63,
+   "probability": 0.997
+  },
+  {
+   "word": "off",
+   "start": 50.63,
+   "end": 50.93,
+   "probability": 0.997
+  },
+  {
+   "word": "before",
+   "start": 50.93,
+   "end": 51.23,
+   "probability": 0.998
+  },
+  {
+   "word": "the",
+   "start": 51.23,
+   "end": 51.47,
+   "probability": 1.0
+  },
+  {
+   "word": "top.",
+   "start": 51.47,
+   "end": 51.81,
+   "probability": 1.0
+  },
+  {
+   "word": "So",
+   "start": 52.31,
+   "end": 52.57,
+   "probability": 0.995
+  },
+  {
+   "word": "the",
+   "start": 52.57,
+   "end": 52.73,
+   "probability": 0.829
+  },
+  {
+   "word": "boat",
+   "start": 52.73,
+   "end": 52.93,
+   "probability": 0.999
+  },
+  {
+   "word": "crosses",
+   "start": 52.93,
+   "end": 53.39,
+   "probability": 0.997
+  },
+  {
+   "word": "the",
+   "start": 53.39,
+   "end": 53.67,
+   "probability": 0.999
+  },
+  {
+   "word": "hill,",
+   "start": 53.67,
+   "end": 53.95,
+   "probability": 0.997
+  },
+  {
+   "word": "splashes",
+   "start": 54.47,
+   "end": 54.71,
+   "probability": 0.999
+  },
+  {
+   "word": "back",
+   "start": 54.71,
+   "end": 55.05,
+   "probability": 1.0
+  },
+  {
+   "word": "in,",
+   "start": 55.05,
+   "end": 55.41,
+   "probability": 0.999
+  },
+  {
+   "word": "and",
+   "start": 55.41,
+   "end": 55.79,
+   "probability": 0.887
+  },
+  {
+   "word": "sails",
+   "start": 55.79,
+   "end": 56.21,
+   "probability": 0.979
+  },
+  {
+   "word": "away",
+   "start": 56.21,
+   "end": 56.59,
+   "probability": 0.998
+  },
+  {
+   "word": "like",
+   "start": 56.59,
+   "end": 56.87,
+   "probability": 0.993
+  },
+  {
+   "word": "nothing",
+   "start": 56.87,
+   "end": 57.21,
+   "probability": 0.999
+  },
+  {
+   "word": "happened.",
+   "start": 57.21,
+   "end": 57.67,
+   "probability": 0.997
+  }
+ ]
+}
